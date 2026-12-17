@@ -1,0 +1,16 @@
+---
+import { mapsEmbedUrl, siteConfig, addressLine } from "../data/site";
+---
+
+<section class="card-soft overflow-hidden">
+  <iframe
+    title={`Mapa: ${siteConfig.brandName}, ${addressLine()}`}
+    src={mapsEmbedUrl()}
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    class="h-72 w-full border-0"
+  ></iframe>
+  <p class="px-4 py-3 text-sm text-ink-muted">
+    {addressLine()}. Na mudança de consultório, este mapa e a ficha atual do Google serão atualizados no mesmo dia.
+  </p>
+</section>

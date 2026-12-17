@@ -1,0 +1,33 @@
+---
+import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "Quais áreas infantis o Guaciara Instituto atende além de amamentação?",
+    answer:
+      "O Instituto mantém sua atuação consolidada em desenvolvimento da fala, linguagem, motricidade orofacial, processamento auditivo e dificuldades de aprendizagem infantil.",
+  },
+];
+---
+
+<ServicePageLayout
+  title="Fonoaudiologia Infantil em Campinas | Guaciara Instituto"
+  description="Atendimento fonoaudiológico infantil em linguagem, fala, motricidade orofacial e desenvolvimento no Guaciara Instituto em Campinas."
+  h1="Outras Áreas do Instituto: Linguagem e Desenvolvimento Infantil"
+  answerFirst="Além da frente dedicada à amamentação e aos cuidados com recém-nascidos, o Guaciara Instituto de Fonoaudiologia mantém sua atuação em desenvolvimento infantil, atrasos de fala, linguagem, motricidade orofacial e comunicação social em Campinas. A avaliação observa os marcos de desenvolvimento e orienta a família com estratégias práticas para o dia a dia."
+  breadcrumbs={[
+    { name: "Início", href: "/" },
+    { name: "Linguagem e Desenvolvimento Infantil" },
+  ]}
+  faqs={faqs}
+  waOrigem="linguagem-infantil"
+  waMessage="Olá! Gostaria de informações sobre atendimento em fala e linguagem infantil no Guaciara Instituto."
+  foto="retrato-dra"
+>
+  <h2 class="text-2xl font-semibold text-ink">Acompanhando o crescimento da criança</h2>
+  <p>
+    Muitas famílias que iniciam conosco na amamentação continuam contando com o Instituto conforme
+    o bebê cresce e alcança novos marcos de fala, linguagem e aprendizagem escolar.
+  </p>
+</ServicePageLayout>

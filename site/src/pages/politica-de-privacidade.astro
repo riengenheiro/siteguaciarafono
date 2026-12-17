@@ -1,0 +1,56 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { addressLine, siteConfig } from "../data/site";
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Política de Privacidade" },
+];
+---
+
+<BaseLayout
+  title="Política de Privacidade (LGPD) | Guaciara Instituto"
+  description="Política de privacidade e tratamento de dados pessoais em saúde (LGPD) do Guaciara Instituto de Fonoaudiologia."
+  breadcrumbs={breadcrumbs}
+  waOrigem="lgpd"
+>
+  <article class="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
+    <div class="card-soft p-6 sm:p-8">
+    <Breadcrumbs items={breadcrumbs} />
+    <h1 class="text-3xl font-bold text-ink">Política de Privacidade (LGPD)</h1>
+    <div class="mt-6 space-y-4 text-sm leading-relaxed text-ink-muted sm:text-base">
+      <p>
+        O <strong>{siteConfig.brandName}</strong>, CNPJ {siteConfig.address.cnpj}, sob responsabilidade
+        técnica de {siteConfig.professionalName} ({siteConfig.crfa}), com atendimento em {addressLine()},
+        respeita a privacidade dos visitantes e cumpre a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).
+      </p>
+      <h2 class="pt-3 text-xl font-semibold text-ink">1. Dados coletados e finalidade</h2>
+      <p>
+        Este site institucional não armazena prontuários nem realiza diagnósticos online. Ao clicar
+        para iniciar conversa pelo WhatsApp, os dados informados voluntariamente (como nome, idade
+        do bebê ou semanas de gestação) são utilizados exclusivamente para triagem, agendamento e
+        envio de materiais solicitados pela família.
+      </p>
+      <h2 class="pt-3 text-xl font-semibold text-ink">2. Cookies e métricas</h2>
+      <p>
+        Google Analytics e Microsoft Clarity só são carregados depois do botão “Aceitar métricas”.
+        Se você escolher “Continuar sem métricas”, essas ferramentas não entram na página. O clique
+        no WhatsApp só é registrado no Analytics quando a métrica foi aceita e o identificador da
+        conta está configurado.
+      </p>
+      <h2 class="pt-3 text-xl font-semibold text-ink">3. WhatsApp e dados de saúde</h2>
+      <p>
+        Nome, idade do bebê ou semanas de gestação e a dificuldade relatada são usados para triagem
+        e agendamento. Lembretes e o checklist de gestante só seguem se a pessoa pedir o material
+        ou concordar com o contato. Não fazemos diagnóstico pelo site.
+      </p>
+      <h2 class="pt-3 text-xl font-semibold text-ink">4. Direitos do titular</h2>
+      <p>
+        Para solicitar acesso, correção ou exclusão de informações de contato, escreva para{" "}
+        <strong>{siteConfig.email}</strong>.
+      </p>
+    </div>
+    </div>
+  </article>
+</BaseLayout>

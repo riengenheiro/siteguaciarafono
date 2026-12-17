@@ -1,0 +1,41 @@
+---
+import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "A laserterapia resolve a fissura mamilar sozinha?",
+    answer:
+      "A laserterapia de baixa potência pode ajudar no conforto do tecido, mas a pega e a sucção do bebê precisam ser avaliadas. Sem isso, o trauma tende a voltar.",
+  },
+];
+---
+
+<ServicePageLayout
+  title="Laserterapia na Amamentação Campinas | Guaciara Instituto"
+  description="Laserterapia de baixa potência para fissuras e dor mamilar em Campinas associada ao manejo fonoaudiológico da pega."
+  h1="Laserterapia na Amamentação em Campinas"
+  answerFirst="A laserterapia de baixa potência entra como recurso coadjuvante no cuidado de fissuras e desconforto mamilar. No Guaciara Instituto, em Campinas, ela só é considerada junto com a avaliação da pega e da sucção do bebê, que é o que evita nova lesão."
+  breadcrumbs={[
+    { name: "Início", href: "/" },
+    { name: "Laserterapia na Amamentação" },
+  ]}
+  faqs={faqs}
+  waOrigem="laserterapia-amamentacao"
+  waMessage="Olá! Gostaria de saber mais sobre avaliação de amamentação e laserterapia em Campinas."
+  foto="detalhe-maos"
+>
+  <h2 class="text-2xl font-semibold text-ink">Quando o laser pode entrar</h2>
+  <p>
+    O recurso é considerado quando há fissura ou dor mamilar e a família já está em avaliação da
+    pega. Ele não substitui o ajuste da sucção. A indicação é individual e fica registrada junto
+    com o que foi observado na mamada.
+  </p>
+
+  <h2 class="text-2xl font-semibold text-ink">Cuidar do tecido e corrigir a causa</h2>
+  <p>
+    Aplicar laser sem investigar por que o mamilo está machucando traz apenas alívio temporário.
+    Por isso, associamos qualquer recurso cicatrizante à avaliação completa da sucção e do frênulo
+    lingual do recém-nascido.
+  </p>
+</ServicePageLayout>

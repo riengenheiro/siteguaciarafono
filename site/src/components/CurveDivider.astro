@@ -1,0 +1,17 @@
+---
+interface Props {
+  fill?: string;
+  className?: string;
+}
+
+const { fill = "#F6EFE8", className = "" } = Astro.props;
+---
+
+<div class={`curve-divider ${className}`.trim()} aria-hidden="true">
+  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" class="block h-12 w-full sm:h-16">
+    <path
+      d="M0 40c180 40 360 40 540 10s360-50 540-20 240 40 360 20V80H0Z"
+      fill={fill}
+    />
+  </svg>
+</div>

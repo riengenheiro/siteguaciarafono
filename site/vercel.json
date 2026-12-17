@@ -1,0 +1,11 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.guaciarainstituto.com.br" }],
+      "destination": "https://guaciarainstituto.com.br/:path*",
+      "permanent": true
+    }
+  ]
+}

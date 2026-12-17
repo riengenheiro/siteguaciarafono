@@ -1,0 +1,84 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import FaqSection, { type FaqItem } from "../components/FaqSection.astro";
+import ReembolsoInfo from "../components/ReembolsoInfo.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "Quando devo procurar consultoria de amamentação com fonoaudióloga?",
+    answer:
+      "Sempre que houver dor, fissuras mamilares, dificuldade na pega, estalos durante a mamada, engasgos, cansaço do bebê ou preocupação com o ganho de peso — ou preventivamente ainda na gestação.",
+  },
+  {
+    question: "O Guaciara Instituto realiza o Teste da Linguinha em Campinas?",
+    answer:
+      "Sim. Avaliamos a anatomia do frênulo lingual e a função da língua durante a sucção real, emitindo laudo fonoaudiológico detalhado.",
+  },
+  {
+    question: "Vocês atendem plano de saúde ou trabalham com reembolso?",
+    answer:
+      "O atendimento é particular, com emissão de nota fiscal e documentação clínica (laudo/relatório) para solicitação de reembolso junto ao seu plano de saúde.",
+  },
+  {
+    question: "É possível agendar atendimento pré-natal para gestantes?",
+    answer:
+      "Sim, indicamos especialmente entre 28 e 36 semanas de gestação para orientar a família antes da chegada do bebê.",
+  },
+  {
+    question: "Como funciona o agendamento pelo WhatsApp?",
+    answer:
+      "Ao clicar no botão de WhatsApp, nossa equipe realiza uma triagem inicial acolhedora para entender a idade do bebê (ou semanas de gestação) e buscar o melhor horário, com prioridade para recém-nascidos.",
+  },
+  {
+    question: "Qual é o registro profissional da Dra. Guaciara Fornaciari?",
+    answer:
+      "A responsável técnica é a fonoaudióloga Dra. Guaciara Fornaciari Marcos Alexandre, CRFa 2-6112-6, formada pela PUC-Campinas em 2004.",
+  },
+  {
+    question: "Onde fica o Guaciara Instituto em Campinas?",
+    answer:
+      "O atendimento presencial acontece na Rua Expedicionário Heitor Pires Barbosa, 55, Parque São Quirino, Campinas - SP, CEP 13088-330.",
+  },
+  {
+    question: "Há acompanhamento antes e depois da frenotomia?",
+    answer:
+      "Sim. A fonoaudiologia avalia a mamada antes do procedimento e acompanha a reabilitação da sucção depois, em diálogo com o pediatra e o odontopediatra.",
+  },
+  {
+    question: "Vocês fazem atendimento domiciliar ou online?",
+    answer:
+      "Sim, conforme a necessidade e a agenda. O domiciliar atende o pós-parto em Campinas e região. O online serve para orientação e pré-natal; Teste da Linguinha e dor intensa pedem avaliação presencial.",
+  },
+];
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Perguntas Frequentes" },
+];
+---
+
+<BaseLayout
+  title="Perguntas Frequentes | Guaciara Instituto"
+  description="Respostas às principais dúvidas sobre consultoria em amamentação, Teste da Linguinha, reembolso de convênio e atendimento em Campinas."
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  waOrigem="faq"
+>
+  <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <Breadcrumbs items={breadcrumbs} />
+    <div class="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+      <h1 class="text-3xl font-bold text-ink sm:text-4xl">
+        Perguntas Frequentes sobre Amamentação
+      </h1>
+      <PhotoFrame foto="hero-mae-bebe" eager variant="arch" className="mx-auto w-full max-w-sm" />
+    </div>
+    <FaqSection title="Dúvidas Comuns das Famílias" items={faqs} />
+    <ReembolsoInfo />
+    <div class="mt-8">
+      <WhatsAppCTA origem="faq-cta" />
+    </div>
+  </div>
+</BaseLayout>

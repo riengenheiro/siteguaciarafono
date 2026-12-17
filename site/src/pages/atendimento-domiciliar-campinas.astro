@@ -1,0 +1,45 @@
+---
+import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "Em quais regiões de Campinas realizam atendimento domiciliar?",
+    answer:
+      "Confirmar no momento do agendamento a disponibilidade de deslocamento para o seu bairro em Campinas ou cidades vizinhas da Região Metropolitana.",
+  },
+];
+---
+
+<ServicePageLayout
+  title="Amamentação Domiciliar em Campinas | Guaciara Instituto"
+  description="Atendimento domiciliar em amamentação em Campinas e região para conforto da mãe e do recém-nascido no pós-parto."
+  h1="Atendimento Domiciliar em Amamentação em Campinas"
+  answerFirst="O atendimento domiciliar em amamentação em Campinas permite avaliar a mamada no ambiente real da família, oferecendo conforto à mãe no resguardo e ao recém-nascido nos primeiros dias após a alta da maternidade. Durante a visita, observamos pega, sucção e conforto da dupla, com orientações práticas para os dias seguintes."
+  breadcrumbs={[
+    { name: "Início", href: "/" },
+    { name: "Atendimento Domiciliar" },
+  ]}
+  faqs={faqs}
+  waOrigem="domiciliar-amamentacao"
+  waMessage="Olá! Gostaria de verificar a disponibilidade de atendimento domiciliar em amamentação em Campinas."
+  foto="hero-mae-bebe"
+>
+  <h2 class="text-2xl font-semibold text-ink">Vantagens da avaliação no ambiente da família</h2>
+  <p>
+    Nos primeiros dias após o parto, deslocar-se com um recém-nascido pode ser desgastante. Na
+    visita domiciliar, ajustamos o posicionamento utilizando as próprias poltronas, almofadas e
+    rotina da casa.
+  </p>
+  <h2 class="text-2xl font-semibold text-ink">Regiões e dinâmica da visita</h2>
+  <p>
+    A visita é combinada para Campinas e, conforme a agenda, para cidades da Região Metropolitana.
+    A disponibilidade do bairro é confirmada no WhatsApp antes do agendamento. Na casa, a consulta
+    observa a mamada real, a pega e o conforto da mãe, e a família sai com orientações para os
+    próximos dias. O laudo, quando necessário, segue o mesmo padrão do atendimento no consultório.
+  </p>
+  <p>
+    Veja bairros e cidades na página de
+    <a href="/regioes-atendidas-campinas/" class="font-semibold text-clay underline">regiões atendidas</a>.
+  </p>
+</ServicePageLayout>

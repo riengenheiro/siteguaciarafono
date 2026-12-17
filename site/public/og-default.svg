@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FBF6F1"/>
+  <circle cx="980" cy="120" r="220" fill="#F8EBE6"/>
+  <circle cx="180" cy="540" r="180" fill="#F3E9DF"/>
+  <text x="80" y="220" font-family="Georgia, serif" font-size="42" fill="#B86B54">Guaciara Instituto</text>
+  <text x="80" y="310" font-family="Georgia, serif" font-size="56" fill="#2A2421">Amamentação com acolhimento</text>
+  <text x="80" y="380" font-family="Georgia, serif" font-size="40" fill="#2A2421">em Campinas</text>
+  <text x="80" y="460" font-family="sans-serif" font-size="24" fill="#6B5E57">Dra. Guaciara Fornaciari • CRFa 2-6112-6</text>
+</svg>

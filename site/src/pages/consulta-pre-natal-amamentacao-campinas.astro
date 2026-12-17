@@ -1,0 +1,52 @@
+---
+import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "Qual a melhor semana de gestação para fazer a consulta pré-natal?",
+    answer:
+      "O período ideal costuma ser entre 28 e 36 semanas de gestação, quando a família já consegue absorver com tranquilidade as orientações práticas antes da chegada do bebê.",
+  },
+];
+---
+
+<ServicePageLayout
+  title="Consulta Pré-Natal de Amamentação | Guaciara Instituto"
+  description="Prepare-se para amamentar antes do parto em Campinas. Consulta pré-natal de amamentação para gestantes no Guaciara Instituto."
+  h1="Consulta Pré-Natal de Amamentação em Campinas"
+  answerFirst="A consulta pré-natal de amamentação no Guaciara Instituto prepara gestantes e acompanhantes em Campinas durante o terceiro trimestre. Explicamos como funciona a primeira mamada na maternidade, sinais de pega efetiva, apojadura e prevenção de fissuras, trazendo segurança antes mesmo do nascimento."
+  breadcrumbs={[
+    { name: "Início", href: "/" },
+    { name: "Consulta Pré-Natal de Amamentação" },
+  ]}
+  faqs={faqs}
+  waOrigem="pre-natal-amamentacao"
+  waMessage="Olá! Estou gestante e gostaria de agendar uma consulta pré-natal de amamentação em Campinas."
+  foto="gestante"
+>
+  <h2 class="text-2xl font-semibold text-ink">Quando fazer a consulta</h2>
+  <p>
+    O melhor momento costuma ser entre 28 e 36 semanas. Ainda dá tempo de treinar posição, combinar
+    a rede de apoio e chegar à maternidade sabendo o que observar nas primeiras horas.
+  </p>
+
+  <h2 class="text-2xl font-semibold text-ink">O que a família aprende na gestação</h2>
+  <p>
+    A consulta mostra como reconhecer uma pega profunda, o que é esperado nas primeiras 72 horas e
+    em que momento pedir avaliação depois da alta. A gestante e o acompanhante saem com um roteiro
+    para a maternidade, sem uma lista de manobras para treinar sozinhos em casa.
+  </p>
+  <ul class="list-disc space-y-2 pl-6">
+    <li>Como reconhecer uma pega profunda e confortável desde a sala de parto;</li>
+    <li>O que é esperado nas primeiras 72 horas (colostro, apojadura e sinais de saciedade);</li>
+    <li>Como prevenir machucados nos mamilos e o que evitar nos primeiros dias;</li>
+    <li>Quando acionar avaliação fonoaudiológica após a alta da maternidade.</li>
+  </ul>
+  <p>
+    O material de apoio desta consulta está no
+    <a href="/guia-gestantes-amamentacao/" class="font-semibold text-clay underline">
+      guia das primeiras 72 horas na maternidade
+    </a>.
+  </p>
+</ServicePageLayout>

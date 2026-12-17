@@ -1,0 +1,94 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import PhotoFrame from "../../components/PhotoFrame.astro";
+import { categoryFotoKey } from "../../data/fotos";
+
+const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
+  (a, b) => new Date(b.data.pubDate).getTime() - new Date(a.data.pubDate).getTime()
+);
+
+const categories = ["Gestação", "Primeiros Dias", "Língua Presa", "Transição Alimentar"] as const;
+
+function categoryId(category: string): string {
+  return category
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replaceAll(" ", "-");
+}
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Guia e Artigos sobre Amamentação" },
+];
+---
+
+<BaseLayout
+  title="Guia e Artigos de Amamentação | Guaciara Instituto"
+  description="Conteúdos educativos baseados em evidências sobre pega, dor ao amamentar, Teste da Linguinha e cuidados iniciais com o bebê em Campinas."
+  breadcrumbs={breadcrumbs}
+  waOrigem="blog-index"
+>
+  <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <Breadcrumbs items={breadcrumbs} />
+    <div class="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+      <div>
+        <h1 class="text-3xl font-bold text-ink sm:text-4xl">
+          Guia de Amamentação e Cuidados com o Bebê
+        </h1>
+        <p class="mt-3 max-w-2xl text-base text-ink-muted">
+          Orientações claras e educativas preparadas pelo Guaciara Instituto de Fonoaudiologia em
+          Campinas ({posts.length} artigos publicados). Conteúdo informativo que não substitui
+          avaliação clínica individualizada.
+        </p>
+        <nav class="mt-4 flex flex-wrap gap-2" aria-label="Categorias do guia">
+          {categories.map((category) => (
+            <a
+              href={`#${categoryId(category)}`}
+              class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-clay"
+            >
+              {category}
+            </a>
+          ))}
+        </nav>
+      </div>
+      <PhotoFrame foto="hero-mae-bebe" eager variant="arch" className="mx-auto w-full max-w-sm" />
+    </div>
+
+    {categories.map((category) => {
+      const grouped = posts.filter((post) => post.data.category === category);
+      return (
+        <section id={categoryId(category)} class="mt-12">
+          <h2 class="text-2xl font-semibold text-ink">{category}</h2>
+          <div class="mt-6 grid gap-6 md:grid-cols-3">
+            {grouped.map((post) => (
+              <a
+                href={`/blog/${post.id}/`}
+                class="card-soft group flex flex-col justify-between overflow-hidden transition hover:-translate-y-0.5"
+              >
+                <PhotoFrame
+                  foto={categoryFotoKey(post.data.category)}
+                  variant="soft"
+                  className="h-40 rounded-none"
+                />
+                <div class="flex flex-1 flex-col justify-between p-6">
+                  <div>
+                    <h3 class="text-xl font-semibold text-ink group-hover:text-clay">
+                      {post.data.title}
+                    </h3>
+                    <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+                      {post.data.description}
+                    </p>
+                  </div>
+                  <span class="mt-5 text-xs font-semibold text-clay">Ler artigo completo →</span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      );
+    })}
+  </section>
+</BaseLayout>

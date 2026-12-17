@@ -1,0 +1,32 @@
+---
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  title?: string;
+  items: FaqItem[];
+}
+
+const { title = "Perguntas Frequentes", items } = Astro.props;
+---
+
+<section class="py-10">
+  <h2 class="text-2xl font-semibold text-ink sm:text-3xl">{title}</h2>
+  <div class="mt-6 space-y-3">
+    {items.map((item) => (
+      <details class="card-soft group p-5">
+        <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 font-semibold text-ink">
+          <span>{item.question}</span>
+          <span class="text-xl text-clay transition group-open:rotate-45" aria-hidden="true">
+            +
+          </span>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
+          {item.answer}
+        </p>
+      </details>
+    ))}
+  </div>
+</section>

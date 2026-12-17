@@ -1,0 +1,40 @@
+---
+import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "Quando procurar uma fonoaudióloga na introdução alimentar?",
+    answer:
+      "Quando houver dúvidas sobre sinais de prontidão aos 6 meses, engasgos frequentes, recusa alimentar persistente ou dificuldade para aceitar diferentes texturas.",
+  },
+];
+---
+
+<ServicePageLayout
+  title="Introdução Alimentar em Campinas | Guaciara Instituto"
+  description="Avaliação e orientação fonoaudiológica na introdução alimentar e dificuldades alimentares infantis em Campinas."
+  h1="Introdução Alimentar e Dificuldades Alimentares em Campinas"
+  answerFirst="A transição do aleitamento materno para os primeiros alimentos envolve coordenação motora oral e conforto sensorial. No Guaciara Instituto, em Campinas, acompanhamos bebês e famílias na introdução alimentar e no manejo respeitoso de seletividade ou recusa alimentar, sempre em diálogo com o pediatra da criança."
+  breadcrumbs={[
+    { name: "Início", href: "/" },
+    { name: "Introdução Alimentar" },
+  ]}
+  faqs={faqs}
+  waOrigem="introducao-alimentar"
+  waMessage="Olá! Gostaria de agendar orientação fonoaudiológica para introdução alimentar em Campinas."
+  foto="detalhe-maos"
+>
+  <h2 class="text-2xl font-semibold text-ink">Continuidade do cuidado após a amamentação</h2>
+  <p>
+    O mesmo olhar integral que acompanha o bebê nas primeiras mamadas apoia a família por volta dos
+    6 meses, observando postura, sinais de prontidão, reflexo de gag versus engasgo e evolução da
+    mastigação.
+  </p>
+  <h2 class="text-2xl font-semibold text-ink">Sinais de prontidão e mastigação</h2>
+  <p>
+    A família costuma chegar com dúvidas sobre sentar com pouco apoio, interesse pela comida,
+    engasgos, recusa de texturas ou seletividade. A orientação acompanha mastigação, deglutição e
+    a transição, sem pressa e em diálogo com o pediatra.
+  </p>
+</ServicePageLayout>

@@ -1,0 +1,51 @@
+---
+import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "O atendimento online substitui o Teste da Linguinha?",
+    answer:
+      "Não. A avaliação do frênulo lingual e a observação fina da sucção pedem o bebê presente. O online serve para orientação, preparo da gestante e revisão de dúvidas quando a mamada já foi avaliada presencialmente.",
+  },
+  {
+    question: "O que funciona bem por vídeo?",
+    answer:
+      "Consulta pré-natal, revisão de posicionamento quando a família consegue mostrar a mamada com boa luz, e orientação sobre ordenha na volta ao trabalho. Dor intensa, fissura e suspeita de língua presa seguem para a consulta presencial ou domiciliar.",
+  },
+];
+---
+
+<ServicePageLayout
+  title="Consultoria de Amamentação Online | Guaciara Instituto"
+  description="Orientação online em amamentação e preparo pré-natal com a Dra. Guaciara Fornaciari."
+  h1="Atendimento Online em Amamentação"
+  answerFirst="O atendimento online do Guaciara Instituto, em Campinas, orienta gestantes e famílias quando a conversa e a imagem da mamada bastam. Exame do frênulo, dor intensa e recém-nascido com dificuldade de ganho de peso continuam no consultório ou na visita domiciliar, com a Dra. Guaciara Fornaciari (CRFa 2-6112-6)."
+  breadcrumbs={[
+    { name: "Início", href: "/" },
+    { name: "Atendimento Online" },
+  ]}
+  faqs={faqs}
+  waOrigem="atendimento-online"
+  waMessage="Olá! Gostaria de saber se o meu caso pode ser orientado no atendimento online de amamentação."
+  foto="retrato-dra"
+>
+  <h2 class="text-2xl font-semibold text-ink">Quando o online ajuda</h2>
+  <p>
+    O vídeo serve quando a família precisa de orientação e consegue mostrar a mamada com luz boa.
+    Preparo da gestante, revisão depois de uma consulta presencial e a rotina de ordenha na volta
+    ao trabalho cabem nesse formato. Exame de frênulo e dor intensa continuam presenciais.
+  </p>
+  <ul class="list-disc space-y-2 pl-6">
+    <li>Preparo de gestantes no terceiro trimestre, inclusive quem mora fora de Campinas;</li>
+    <li>Revisão de posição e de dúvidas depois de uma consulta presencial;</li>
+    <li>Organização da ordenha e da rotina na volta ao trabalho.</li>
+  </ul>
+
+  <h2 class="text-2xl font-semibold text-ink">Quando a consulta precisa ser presencial</h2>
+  <p>
+    Se há fissura, dor que não cede, engasgos, suspeita de língua presa ou bebê nos primeiros dias
+    com dificuldade na mamada, a avaliação é no consultório do Parque São Quirino ou em domicílio,
+    conforme a agenda. Pelo vídeo não se emite laudo de frênulo nem diagnóstico.
+  </p>
+</ServicePageLayout>

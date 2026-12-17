@@ -1,0 +1,115 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import AnswerFirst from "../components/AnswerFirst.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
+import { siteConfig } from "../data/site";
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Guia para Gestantes: Primeiras 72h" },
+];
+---
+
+<BaseLayout
+  title="Guia para Gestantes: Primeiras 72h | Guaciara Instituto"
+  description="Checklist das primeiras 72h de amamentação na maternidade, preparado pelo Guaciara Instituto de Fonoaudiologia em Campinas."
+  breadcrumbs={breadcrumbs}
+  waOrigem="guia-gestantes-72h"
+  waMessage="Olá! Estou gestante e quero receber gratuitamente o Checklist das Primeiras 72h na Maternidade."
+>
+  <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <Breadcrumbs items={breadcrumbs} />
+    <div class="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+      <div>
+    <p class="text-xs font-bold uppercase tracking-wider text-clay">
+      Material Gratuito para Gestantes (28 a 36 semanas)
+    </p>
+    <h1 class="mt-2 text-3xl font-bold text-ink sm:text-4xl">
+      Guia Gratuito para Gestantes: Primeiras 72h na Maternidade
+    </h1>
+
+    <AnswerFirst summary="Preparar-se antes do parto reduz a ansiedade e evita que pequenas dificuldades iniciais virem dor ou desmame precoce. Preparamos um checklist prático com o que observar nas primeiras 72 horas com o recém-nascido — entregue gratuitamente pelo nosso WhatsApp. Salve também o contato da nossa equipe antes de ir para a maternidade." />
+      </div>
+      <PhotoFrame foto="gestante" eager variant="arch" className="mx-auto w-full max-w-md" />
+    </div>
+
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      <div class="card-soft p-6">
+        <h2 class="text-xl font-semibold text-ink">O que você encontra no checklist</h2>
+        <ul class="mt-4 list-disc space-y-2 pl-5 text-sm text-ink-muted">
+          <li>Sinais reais de que a pega está profunda e sem atrito;</li>
+          <li>Como identificar se o bebê está engolindo leite com eficiência;</li>
+          <li>O que esperar de fraldas e comportamento nos dias 1, 2 e 3;</li>
+          <li>Sinais de alerta para pedir avaliação fonoaudiológica logo na volta para casa.</li>
+        </ul>
+      </div>
+      <div class="card-soft bg-terracotta-soft/70 p-6">
+        <h2 class="text-xl font-semibold text-ink">Quer um lembrete perto do parto?</h2>
+        <p class="mt-3 text-sm leading-relaxed text-ink-muted">
+          O checklist completo está nesta página. Pelo WhatsApp você pode pedir uma cópia e, se
+          quiser, deixar a data provável do parto para um contato na chegada do bebê.
+        </p>
+        <div class="mt-5">
+          <WhatsAppCTA
+            origem="guia-gestantes-cta"
+            message="Olá! Estou gestante e quero receber o Checklist gratuito das Primeiras 72h de Amamentação."
+            label="Receber Checklist no WhatsApp"
+          />
+        </div>
+        <p class="mt-3 text-xs text-ink-muted">
+          {siteConfig.brandName} • {siteConfig.crfa}
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-10 space-y-8 text-base leading-relaxed text-ink-muted">
+      <section>
+        <h2 class="text-2xl font-semibold text-ink">Nas primeiras horas</h2>
+        <p class="mt-3">
+          Nas primeiras horas, o volume de colostro é pequeno e isso é esperado. A pega profunda e
+          a dor que atravessa a mamada inteira são os dois pontos que a família consegue observar
+          ainda na maternidade, com a equipe do hospital por perto. O checklist abaixo organiza o
+          que olhar antes de ir para casa.
+        </p>
+        <ul class="mt-3 list-disc space-y-2 pl-6">
+          <li>O colostro sai em pequeno volume. Isso é esperado no primeiro e no segundo dia.</li>
+          <li>Peça para o bebê ir ao peito ainda na primeira hora, se o parto e a equipe permitirem.</li>
+          <li>Boca bem aberta, lábio inferior virado para fora e mais aréola dentro da boca do que só o mamilo.</li>
+          <li>Dor que atravessa a mamada inteira é sinal para pedir ajuda. Um incômodo só nos primeiros segundos pode ser adaptação.</li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="text-2xl font-semibold text-ink">Como perceber que o bebê está recebendo leite</h2>
+        <p class="mt-3">
+          O bebê que recebe leite faz pausas para engolir e, em algum momento, solta o peito
+          relaxado. Sucção rápida o tempo todo e sono no primeiro minuto podem ser cansaço, não
+          saciedade. Fraldas e peso são interpretados pelo pediatra, não por um número único neste
+          guia.
+        </p>
+        <ul class="mt-3 list-disc space-y-2 pl-6">
+          <li>Há pausas com deglutição, e não só sucção rápida o tempo todo.</li>
+          <li>O bebê solta o peito relaxado em algum momento, em vez de dormir no primeiro minuto por cansaço.</li>
+          <li>As fraldas molhadas aumentam ao longo dos três primeiros dias. O pediatra é quem interpreta peso e fraldas do seu bebê.</li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="text-2xl font-semibold text-ink">Quando pedir avaliação ainda na volta para casa</h2>
+        <p class="mt-3">
+          Vale chamar a fonoaudiologia logo na volta para casa se a dor não cede, se há fissura ou
+          se a mamada não se sustenta. Dúvida sobre língua presa também entra nesse grupo. O
+          checklist não substitui a avaliação do bebê na maternidade nem a consulta com o pediatra.
+        </p>
+        <ul class="mt-3 list-disc space-y-2 pl-6">
+          <li>Fissura, sangramento ou dor que não cede depois de ajustar a posição.</li>
+          <li>Estalos, engasgos frequentes ou bebê que não sustenta a mamada.</li>
+          <li>Dúvida sobre língua presa ou orientação que já mencionou frenotomia.</li>
+        </ul>
+        <p class="mt-3">
+          Este checklist é informativo. Ele não substitui a avaliação do bebê na maternidade nem a consulta com o pediatra.
+        </p>
+      </section>
+    </div>
+  </article>
+</BaseLayout>

@@ -1,0 +1,47 @@
+---
+import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "Por que a fonoaudiologia é importante depois da frenotomia?",
+    answer:
+      "Mesmo após a liberação do frênulo, o bebê mantém padrões musculares compensatórios adquiridos antes do procedimento. A reabilitação fonoaudiológica ajuda a conquistar elevação lingual e sucção eficiente.",
+  },
+];
+---
+
+<ServicePageLayout
+  title="Pós-Frenotomia em Campinas | Guaciara Instituto"
+  description="Acompanhamento fonoaudiológico antes e após a frenotomia lingual em Campinas para recuperação da sucção, pega efetiva e ganho de peso."
+  h1="Acompanhamento Pré e Pós-Frenotomia em Campinas"
+  answerFirst="O acompanhamento pós-frenotomia no Guaciara Instituto, em Campinas, auxilia o recém-nascido a reaprender os movimentos da língua após a liberação do frênulo lingual. Trabalhamos em sintonia com o pediatra e o odontopediatra para consolidar uma mamada confortável, efetiva e com ganho de peso adequado."
+  breadcrumbs={[
+    { name: "Início", href: "/" },
+    { name: "Pós-Frenotomia em Campinas" },
+  ]}
+  faqs={faqs}
+  waOrigem="pos-frenotomia"
+  waMessage="Olá! Meu bebê fez ou vai fazer frenotomia e gostaria de agendar acompanhamento fonoaudiológico em Campinas."
+  foto="dra-atendimento"
+>
+  <h2 class="text-2xl font-semibold text-ink">Reabilitação da sucção</h2>
+  <p>
+    A liberação do frênulo muda a anatomia. O bebê ainda pode repetir o padrão antigo: pega rasa,
+    cansaço rápido ou língua que não sobe o bastante para ordenhar. Na consulta, observamos a
+    mamada e orientamos a família sobre postura, ritmo e pausas, para a língua passar a participar
+    da sucção no dia a dia.
+  </p>
+  <p>
+    O objetivo funcional é uma mamada em que a mãe sinta menos dor e o bebê consiga transferir
+    leite com menos esforço. O ganho de peso continua sendo acompanhado pelo pediatra. Não há
+    número fixo de sessões: a indicação depende do que a mamada mostra.
+  </p>
+
+  <h2 class="text-2xl font-semibold text-ink">Parceria com pediatra e odontopediatra</h2>
+  <p>
+    O procedimento em si é do cirurgião-dentista ou do médico. A fonoaudiologia entra antes, com
+    laudo funcional da mamada, e depois, com a reabilitação. O relatório descreve o que foi
+    observado na sucção para a equipe que acompanha o bebê, sem substituir a decisão clínica deles.
+  </p>
+</ServicePageLayout>

@@ -1,0 +1,359 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import AnswerFirst from "../components/AnswerFirst.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+import ReembolsoInfo from "../components/ReembolsoInfo.astro";
+import FaqSection, { type FaqItem } from "../components/FaqSection.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
+import TrustStrip from "../components/TrustStrip.astro";
+import CurveDivider from "../components/CurveDivider.astro";
+import { siteConfig } from "../data/site";
+
+const faqs: FaqItem[] = [
+  {
+    question: "Quando procurar uma fonoaudióloga para amamentação em Campinas?",
+    answer:
+      "Procure avaliação ao perceber dor ou fissura ao amamentar, dificuldade de pega, estalos durante a mamada, engasgos, cansaço excessivo do bebê, suspeita de língua presa ou baixo ganho de peso, além do preparo preventivo durante a gestação.",
+  },
+  {
+    question: "Qual o diferencial da avaliação do Guaciara Instituto?",
+    answer:
+      "A Dra. Guaciara Fornaciari (CRFa 2-6112-6) possui mais de 20 anos de experiência clínica pela PUC-Campinas. O atendimento avalia o bebê por inteiro — e não apenas a boca isoladamente — com transparência ética e laudo detalhado para o pediatra ou odontopediatra.",
+  },
+  {
+    question: "Vocês aceitam plano de saúde ou trabalham com reembolso?",
+    answer:
+      "O atendimento é particular, com tempo adequado para o cuidado de mãe e bebê. Emitimos nota fiscal e relatório fonoaudiológico para que você solicite reembolso junto ao seu plano de saúde, conforme a cobertura contratada.",
+  },
+  {
+    question: "Atendem apenas gestantes e bebês ou também crianças maiores?",
+    answer:
+      "Nossa prioridade clínica é o apoio à amamentação, avaliação do frênulo lingual e cuidados iniciais com o bebê, mantendo também o acompanhamento de introdução alimentar, fala, linguagem e desenvolvimento infantil do Instituto.",
+  },
+];
+
+const journey = [
+  {
+    step: "01",
+    title: "Gestação",
+    desc: "Preparo no 3º trimestre para chegar aos primeiros dias com mais segurança.",
+    href: "/consulta-pre-natal-amamentacao-campinas/",
+  },
+  {
+    step: "02",
+    title: "Primeiras 72 horas",
+    desc: "Checklist da maternidade: pega, colostro e quando pedir ajuda.",
+    href: "/guia-gestantes-amamentacao/",
+  },
+  {
+    step: "03",
+    title: "Amamentação",
+    desc: "Avaliação da mamada, da pega e do conforto da mãe e do bebê.",
+    href: "/consultoria-amamentacao-campinas/",
+  },
+  {
+    step: "04",
+    title: "Depois do colo",
+    desc: "Continuidade na introdução alimentar e no desenvolvimento da fala.",
+    href: "/introducao-alimentar-campinas/",
+  },
+];
+
+const mainServices = [
+  {
+    title: "Consultoria em Amamentação",
+    href: "/consultoria-amamentacao-campinas/",
+    desc: "Avaliação da pega, posicionamento, conforto materno e eficiência na transferência de leite.",
+    foto: "hero-mae-bebe" as const,
+  },
+  {
+    title: "Teste da Linguinha",
+    href: "/teste-da-linguinha-campinas/",
+    desc: "Avaliação anatômica e funcional do frênulo lingual durante a mamada, com laudo embasado.",
+    foto: "dra-atendimento" as const,
+  },
+  {
+    title: "Pós-Frenotomia",
+    href: "/pos-frenotomia-campinas/",
+    desc: "Reabilitação da mobilidade lingual e da sucção após o procedimento para mamada efetiva.",
+    foto: "detalhe-olhar" as const,
+  },
+  {
+    title: "Pré-Natal de Amamentação",
+    href: "/consulta-pre-natal-amamentacao-campinas/",
+    desc: "Preparação prática no 3º trimestre da gestação para chegar segura aos primeiros dias.",
+    foto: "gestante" as const,
+  },
+  ...(siteConfig.conditionalServices.domiciliar
+    ? [
+        {
+          title: "Atendimento Domiciliar",
+          href: "/atendimento-domiciliar-campinas/",
+          desc: "Suporte no conforto de casa em Campinas e região no período do puerpério.",
+          foto: "detalhe-maos" as const,
+        },
+      ]
+    : []),
+  ...(siteConfig.conditionalServices.laserterapia
+    ? [
+        {
+          title: "Laserterapia Mamilar",
+          href: "/laserterapia-amamentacao-campinas/",
+          desc: "Recurso coadjuvante para conforto da fissura, sempre junto com o ajuste da pega.",
+          foto: "detalhe-maos" as const,
+        },
+      ]
+    : []),
+  ...(siteConfig.conditionalServices.online
+    ? [
+        {
+          title: "Atendimento Online",
+          href: "/atendimento-online/",
+          desc: "Orientação à distância quando a mamada pode ser observada por vídeo e o exame presencial não é o primeiro passo.",
+          foto: "retrato-dra" as const,
+        },
+      ]
+    : []),
+];
+---
+
+<BaseLayout
+  title="Amamentação e Fonoaudiologia Campinas | Guaciara Instituto"
+  description="Apoio à amamentação e teste da linguinha em Campinas no Guaciara Instituto de Fonoaudiologia, com a Dra. Guaciara Fornaciari (CRFa 2-6112-6)."
+  faqs={faqs}
+  waOrigem="home"
+  waMessage="Olá! Visitei o site do Guaciara Instituto e gostaria de agendar uma avaliação de amamentação em Campinas."
+>
+  <section class="bg-gradient-to-b from-blush-soft via-cream to-cream py-12 sm:py-20">
+    <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr]">
+      <div>
+        <span class="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-xs font-semibold text-clay shadow-[var(--shadow-warm-sm)]">
+          {siteConfig.googleReviews.rating} ★ ({siteConfig.googleReviews.count} avaliações no Google) • Campinas e Região
+        </span>
+        <h1 class="mt-4 text-3xl font-bold leading-tight text-ink sm:text-4xl xl:text-[2.7rem]">
+          Guaciara Instituto de Fonoaudiologia — Amamentação em Campinas
+        </h1>
+        <p class="mt-3 font-serif text-xl leading-snug text-ink sm:text-2xl">
+          Esse momento de encanto com o seu bebê merece uma amamentação confortável
+        </p>
+        <p class="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">
+          Acolhimento técnico e humano para gestantes, puérperas e recém-nascidos com a
+          <strong> {siteConfig.shortName}</strong> ({siteConfig.crfa}), formada pela PUC-Campinas há
+          mais de 20 anos.
+        </p>
+
+        <PhotoFrame foto="hero-mae-bebe" eager variant="arch" className="mt-6 h-72 w-full lg:hidden" />
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <WhatsAppCTA
+            origem="home-hero"
+            message="Olá! Visitei a página inicial do Guaciara Instituto e preciso de apoio com amamentação em Campinas."
+            label="Agendar Avaliação pelo WhatsApp"
+          />
+          <WhatsAppCTA
+            origem="home-gestantes-hero"
+            message="Olá! Estou gestante e gostaria de receber o Checklist gratuito das Primeiras 72h na Maternidade."
+            label="Baixar Guia para Gestantes"
+            variant="secondary"
+          />
+        </div>
+
+      </div>
+
+      <PhotoFrame foto="hero-mae-bebe" eager variant="arch" className="mx-auto hidden w-full max-w-md lg:block" />
+    </div>
+
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <AnswerFirst summary="No Guaciara Instituto de Fonoaudiologia, em Campinas, a Dra. Guaciara Fornaciari (CRFa 2-6112-6) realiza avaliação global do recém-nascido, consultoria em amamentação, Teste da Linguinha e acompanhamento pós-frenotomia, unindo olhar clínico preciso, laudo detalhado e acolhimento humano à mãe e ao bebê." />
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+    <div class="grid gap-6 md:grid-cols-3">
+      <div class="card-soft p-6">
+        <p class="text-xs font-bold uppercase tracking-wider text-clay">Olhar Integral</p>
+        <h2 class="mt-2 text-xl font-semibold text-ink">Avaliação do bebê por inteiro</h2>
+        <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+          Não olhamos apenas a boca isoladamente: avaliamos postura, sucção, deglutição,
+          coordenação e conforto materno durante a mamada.
+        </p>
+      </div>
+      <div class="card-soft p-6">
+        <p class="text-xs font-bold uppercase tracking-wider text-clay">Raciocínio Clínico</p>
+        <h2 class="mt-2 text-xl font-semibold text-ink">Laudo detalhado e transparência</h2>
+        <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+          Conduta ética baseada em evidências: indicamos apenas o acompanhamento realmente
+          necessário, com laudos claros para o pediatra e odontopediatra.
+        </p>
+      </div>
+      <div class="card-soft p-6">
+        <p class="text-xs font-bold uppercase tracking-wider text-clay">Prova Social Real</p>
+        <h2 class="mt-2 text-xl font-semibold text-ink">
+          Nota {siteConfig.googleReviews.rating} ★ em {siteConfig.googleReviews.count} avaliações
+        </h2>
+        <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+          Famílias de Campinas destacam o cuidado com recém-nascidos, a paciência para ensinar e a
+          experiência clínica de mais de duas décadas.
+        </p>
+        <a
+          href={siteConfig.googleReviews.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-3 inline-block text-xs font-semibold text-clay underline"
+        >
+          Ver avaliações públicas no Google →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <CurveDivider fill="#F3E9DF" />
+
+  <section class="bg-cream-dark py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <p class="text-xs font-bold uppercase tracking-wider text-clay">Jornada da família</p>
+      <h2 class="mt-1 text-2xl font-bold text-ink sm:text-3xl">
+        Da gestação aos primeiros meses, no seu tempo
+      </h2>
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {journey.map((item) => (
+          <a href={item.href} class="card-soft group p-5 transition hover:-translate-y-0.5">
+            <p class="font-serif text-2xl text-clay">{item.step}</p>
+            <h3 class="mt-2 text-lg font-semibold text-ink group-hover:text-clay">{item.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-muted">{item.desc}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[0.85fr_1.15fr]">
+    <PhotoFrame foto="retrato-dra" variant="arch" className="mx-auto w-full max-w-sm" />
+    <div>
+      <p class="text-xs font-bold uppercase tracking-wider text-clay">Quem acolhe você</p>
+      <h2 class="mt-2 text-3xl font-semibold text-ink">{siteConfig.shortName}</h2>
+      <p class="mt-2 text-base text-ink-muted">{siteConfig.roleTitle}</p>
+      <p class="mt-4 text-base leading-relaxed text-ink-muted">
+        {siteConfig.education}. O atendimento une rigor clínico e presença: a mãe é ouvida, o bebê
+        é observado por inteiro e a família sai com um plano claro — não com pressa.
+      </p>
+      <a
+        href="/sobre-dra-guaciara/"
+        class="mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-clay underline"
+      >
+        Conhecer a Dra. Guaciara →
+      </a>
+    </div>
+  </section>
+
+  <section class="bg-blush-soft/50 py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="max-w-2xl">
+        <p class="text-xs font-bold uppercase tracking-wider text-clay">Frente Prioritária</p>
+        <h2 class="mt-1 text-2xl font-bold text-ink sm:text-3xl">
+          Como ajudamos você e seu bebê na amamentação
+        </h2>
+      </div>
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {mainServices.map((service) => (
+          <a href={service.href} class="card-soft group overflow-hidden transition hover:-translate-y-0.5">
+            <PhotoFrame foto={service.foto} variant="soft" className="h-44 rounded-none" />
+            <div class="p-6">
+              <h3 class="text-lg font-semibold text-ink group-hover:text-clay">{service.title}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-muted">{service.desc}</p>
+              <span class="mt-4 inline-block text-xs font-semibold text-clay">
+                Saiba como funciona →
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl space-y-8 px-4 py-14 sm:px-6">
+    <TrustStrip />
+    <ReembolsoInfo />
+
+    <div class="grid gap-6 md:grid-cols-2">
+      <div class="card-soft bg-terracotta-soft/80 p-6 sm:p-8">
+        <p class="text-xs font-bold uppercase tracking-wider text-clay">
+          Para Gestantes (28 a 36 semanas)
+        </p>
+        <h2 class="mt-1 text-2xl font-semibold text-ink">
+          Checklist gratuito: Primeiras 72h na Maternidade
+        </h2>
+        <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+          Prepare-se antes do nascimento do bebê para reconhecer sinais de pega efetiva, apojadura e
+          o momento certo de pedir ajuda.
+        </p>
+        <a
+          href="/guia-gestantes-amamentacao/"
+          class="mt-4 inline-flex min-h-11 items-center rounded-full bg-clay-dark px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#7f4636]"
+        >
+          Acessar Guia para Gestantes
+        </a>
+      </div>
+
+      <div class="card-soft p-6 sm:p-8">
+        <p class="text-xs font-bold uppercase tracking-wider text-sage">
+          Rede de Cuidado em Campinas
+        </p>
+        <h2 class="mt-1 text-2xl font-semibold text-ink">
+          Para Pediatras, Odontopediatras, Neuropediatras e Obstetras
+        </h2>
+        <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+          Trabalhamos com contrarreferência clínica e laudos funcionais detalhados em anquiloglossia,
+          sucção neonatal e dificuldades alimentares.
+        </p>
+        <a
+          href="/para-profissionais/"
+          class="mt-4 inline-flex min-h-11 items-center rounded-full border border-sage px-5 py-2.5 text-sm font-semibold text-sage-dark transition hover:bg-sage-soft"
+        >
+          Canal para Profissionais de Saúde
+        </a>
+      </div>
+    </div>
+
+    <div class="card-soft p-6 sm:p-8">
+      <p class="text-xs font-bold uppercase tracking-wider text-clay">Outras Áreas do Instituto</p>
+      <div class="mt-2 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+        <p class="max-w-2xl text-sm text-ink-muted sm:text-base">
+          Além do cuidado com amamentação e recém-nascidos, o {siteConfig.brandName} acompanha a
+          família na <a href="/introducao-alimentar-campinas/" class="font-semibold text-clay underline">introdução alimentar</a> e no
+          <a href="/linguagem-e-desenvolvimento-infantil/" class="font-semibold text-clay underline">desenvolvimento da fala e linguagem infantil</a>.
+        </p>
+      </div>
+    </div>
+
+    <section class="card-soft p-6 sm:p-8">
+      <h2 class="text-2xl font-semibold text-ink">Onde encontrar cada orientação</h2>
+      <ul class="mt-4 grid gap-2 text-sm sm:grid-cols-2">
+        <li><a href="/faq/" class="font-semibold text-clay underline">Perguntas frequentes, inclusive reembolso</a></li>
+        <li><a href="/regioes-atendidas-campinas/" class="font-semibold text-clay underline">Bairros de Campinas e cidades da RMC</a></li>
+        <li><a href="/contato/" class="font-semibold text-clay underline">Endereço, horários e agendamento</a></li>
+        <li><a href="/blog/" class="font-semibold text-clay underline">Guia e artigos de amamentação</a></li>
+        <li><a href="/blog/guia-completo-amamentacao-em-campinas/" class="font-semibold text-clay underline">Guia completo de amamentação em Campinas</a></li>
+        <li><a href="/mapa-do-site/" class="font-semibold text-clay underline">Mapa do site</a></li>
+      </ul>
+    </section>
+
+    <FaqSection items={faqs} />
+
+    <section class="card-soft bg-blush-soft p-8 sm:p-10">
+      <h2 class="text-2xl font-semibold text-ink sm:text-3xl">
+        Se a mamada está difícil, você não precisa atravessar isso sozinha
+      </h2>
+      <p class="mt-3 max-w-2xl text-sm leading-relaxed text-ink-muted sm:text-base">
+        Um WhatsApp basta para contar a idade do bebê e o que está acontecendo. A equipe orienta o
+        próximo passo com calma.
+      </p>
+      <div class="mt-6">
+        <WhatsAppCTA
+          origem="home-bottom"
+          message="Olá! Visitei o site do Guaciara Instituto e gostaria de agendar uma avaliação de amamentação em Campinas."
+        />
+      </div>
+    </section>
+  </section>
+</BaseLayout>

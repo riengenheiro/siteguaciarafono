@@ -1,0 +1,66 @@
+---
+import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "Quantas sessões costumam ser necessárias na consultoria?",
+    answer:
+      "Depende da avaliação individual. Em vários casos, uma única avaliação com orientações detalhadas já resolve o ajuste de pega e posicionamento; quando há disfunção motora oral ou pós-frenotomia, indicamos com transparência o acompanhamento necessário.",
+  },
+  {
+    question: "Vocês orientam sobre relactação e redução segura de complemento?",
+    answer:
+      "Sim, avaliamos a eficiência da sucção e planejamos os ajustes fonoaudiológicos em diálogo com o pediatra que acompanha o peso do bebê.",
+  },
+];
+---
+
+<ServicePageLayout
+  title="Consultoria em Amamentação em Campinas | Guaciara Instituto"
+  description="Consultoria em amamentação em Campinas para dor, fissuras, ajuste de pega, engasgos e ganho de peso do bebê no Guaciara Instituto."
+  h1="Consultoria em Amamentação em Campinas"
+  answerFirst="A consultoria em amamentação do Guaciara Instituto de Fonoaudiologia, em Campinas, oferece avaliação clínica presencial (ou domiciliar, quando aplicável) para corrigir a pega, aliviar dores e fissuras, melhorar a transferência de leite e acolher mães e bebês nos primeiros meses de vida."
+  breadcrumbs={[
+    { name: "Início", href: "/" },
+    { name: "Consultoria em Amamentação em Campinas" },
+  ]}
+  faqs={faqs}
+  waOrigem="consultoria-amamentacao"
+  waMessage="Olá! Vi a página de Consultoria em Amamentação em Campinas e gostaria de verificar horários disponíveis."
+  foto="hero-mae-bebe"
+>
+  <h2 class="text-2xl font-semibold text-ink">Quando procurar a consultoria</h2>
+  <p>
+    Vale agendar se a mamada dói durante o tempo todo, se há fissura, estalos, engasgos, mamadas
+    que não terminam ou preocupação com o ganho de peso. Gestantes no terceiro trimestre também
+    podem começar pelo preparo pré-natal, antes de a dificuldade aparecer.
+  </p>
+
+  <h2 class="text-2xl font-semibold text-ink">O que é avaliado</h2>
+  <p>
+    Observamos uma mamada real: postura da mãe e do bebê, abertura da boca, selamento labial,
+    movimento da língua, ritmo de sucção e sinais de transferência de leite. Quando o quadro pede,
+    a avaliação do frênulo lingual entra na mesma consulta.
+  </p>
+
+  <h2 class="text-2xl font-semibold text-ink">O que resolvemos na consultoria de amamentação</h2>
+  <ul class="list-disc space-y-2 pl-6">
+    <li>Ajuste fino da pega profunda e posicionamento confortável para mãe e bebê;</li>
+    <li>Prevenção e manejo de fissuras mamilares, ingurgitamento e desconfortos na mama;</li>
+    <li>Avaliação de engasgos, fluxo forte (hiperlactação) ou sucção pouco efetiva;</li>
+    <li>Orientações sobre transição de bicos, uso de copinho/colher dosadora e volta ao trabalho.</li>
+  </ul>
+  <p>
+    Todo o atendimento é conduzido com calma, escuta sem julgamentos e suporte claro para que a
+    família saia segura de cada próximo passo em casa.
+  </p>
+
+  <h2 class="text-2xl font-semibold text-ink">Depois da consulta</h2>
+  <p>
+    A família sai com orientações para as mamadas seguintes e, quando fizer diferença para o
+    pediatra ou o odontopediatra, com relatório fonoaudiológico. Se uma única avaliação já
+    organizar a pega, não indicamos sessões extras. O retorno é combinado só quando a sucção ou o
+    pós-procedimento pedem acompanhamento.
+  </p>
+</ServicePageLayout>

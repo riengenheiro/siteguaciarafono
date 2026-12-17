@@ -1,0 +1,228 @@
+---
+import { siteConfig } from "../data/site";
+import { serviceCatalog } from "../data/seo";
+import type { BreadcrumbItem } from "./Breadcrumbs.astro";
+import type { FaqItem } from "./FaqSection.astro";
+
+interface ArticleData {
+  headline: string;
+  description: string;
+  datePublished: string;
+  dateModified?: string;
+  url: string;
+}
+
+interface ServiceData {
+  name: string;
+  description: string;
+}
+
+interface Props {
+  pageTitle: string;
+  pageDescription: string;
+  pageUrl: string;
+  breadcrumbs?: BreadcrumbItem[];
+  faqs?: FaqItem[];
+  article?: ArticleData;
+  service?: ServiceData;
+}
+
+const { pageTitle, pageDescription, pageUrl, breadcrumbs, faqs, article, service } = Astro.props;
+const baseUrl = siteConfig.domain;
+const imageUrl = `${baseUrl}/og-default.png`;
+
+const graph: Record<string, unknown>[] = [
+  {
+    "@type": "WebSite",
+    "@id": `${baseUrl}/#website`,
+    url: `${baseUrl}/`,
+    name: siteConfig.brandName,
+    alternateName: siteConfig.tagline,
+    inLanguage: "pt-BR",
+    publisher: { "@id": `${baseUrl}/#clinic` },
+  },
+  {
+    "@type": "MedicalBusiness",
+    "@id": `${baseUrl}/#clinic`,
+    name: siteConfig.brandName,
+    url: `${baseUrl}/`,
+    description:
+      "O Guaciara Instituto de Fonoaudiologia, em Campinas, liderado pela fonoaudióloga Dra. Guaciara Fornaciari (CRFa 2-6112-6, PUC-Campinas), é referência em apoio à amamentação, teste da linguinha e acompanhamento de bebês.",
+    hasMap: siteConfig.googleReviews.url,
+    telephone: siteConfig.whatsappSchema,
+    email: siteConfig.email,
+    image: imageUrl,
+    logo: `${baseUrl}/logo.svg`,
+    taxID: siteConfig.address.cnpj,
+    identifier: [
+      { "@type": "PropertyValue", name: "CNES", value: siteConfig.cnes },
+      { "@type": "PropertyValue", name: "CRFa", value: siteConfig.crfa },
+    ],
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: siteConfig.address.street,
+      addressLocality: siteConfig.address.city,
+      addressRegion: siteConfig.address.state,
+      postalCode: siteConfig.address.postalCode,
+      addressCountry: siteConfig.address.country,
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: siteConfig.geo.latitude,
+      longitude: siteConfig.geo.longitude,
+    },
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "08:00",
+      closes: "18:00",
+    },
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        telephone: siteConfig.whatsappSchema,
+        contactType: "appointments",
+        availableLanguage: "Portuguese",
+      },
+      {
+        "@type": "ContactPoint",
+        telephone: siteConfig.phoneSchema,
+        contactType: "customer service",
+        availableLanguage: "Portuguese",
+      },
+    ],
+    areaServed: [
+      { "@type": "City", name: siteConfig.address.city },
+      ...siteConfig.rmcCities.map((city) => ({ "@type": "City", name: city })),
+    ],
+    medicalSpecialty: "SpeechPathology",
+    founder: { "@id": `${baseUrl}/#person` },
+    employee: { "@id": `${baseUrl}/#person` },
+    sameAs: [...siteConfig.sameAs],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Serviços de amamentação e fonoaudiologia",
+      itemListElement: serviceCatalog.map((item) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: item.name,
+          url: `${baseUrl}${item.href}`,
+          provider: { "@id": `${baseUrl}/#clinic` },
+          areaServed: { "@type": "City", name: siteConfig.address.city },
+        },
+      })),
+    },
+  },
+  {
+    "@type": "Person",
+    "@id": `${baseUrl}/#person`,
+    name: siteConfig.legalName,
+    alternateName: siteConfig.shortName,
+    url: `${baseUrl}/sobre-dra-guaciara/`,
+    description:
+      "Fonoaudióloga pela PUC-Campinas (2004, CRFa 2-6112-6) com mais de 20 anos de clínica e atuação em amamentação, sucção neonatal e Teste da Linguinha em Campinas.",
+    jobTitle: "Fonoaudióloga",
+    identifier: siteConfig.crfa,
+    worksFor: { "@id": `${baseUrl}/#clinic` },
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "Pontifícia Universidade Católica de Campinas (PUC-Campinas)",
+    },
+    knowsAbout: [
+      "Aleitamento Materno",
+      "Consultoria em Amamentação",
+      "Teste da Linguinha",
+      "Anquiloglossia",
+      "Acompanhamento Pós-Frenotomia",
+      "Motricidade Orofacial",
+      "Sucção e Deglutição Neonatal",
+    ],
+    sameAs: [...siteConfig.personSameAs],
+  },
+  {
+    "@type": article ? "WebPage" : service ? "MedicalWebPage" : "WebPage",
+    "@id": `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: pageTitle,
+    description: pageDescription,
+    inLanguage: "pt-BR",
+    isPartOf: { "@id": `${baseUrl}/#website` },
+    about: { "@id": `${baseUrl}/#clinic` },
+    primaryImageOfPage: {
+      "@type": "ImageObject",
+      url: imageUrl,
+      width: 1200,
+      height: 630,
+    },
+    ...(breadcrumbs && breadcrumbs.length > 0 ? { breadcrumb: { "@id": `${pageUrl}#breadcrumb` } } : {}),
+  },
+];
+
+if (breadcrumbs && breadcrumbs.length > 0) {
+  graph.push({
+    "@type": "BreadcrumbList",
+    "@id": `${pageUrl}#breadcrumb`,
+    itemListElement: breadcrumbs.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: item.href ? `${baseUrl}${item.href}` : pageUrl,
+    })),
+  });
+}
+
+if (service) {
+  graph.push({
+    "@type": "Service",
+    "@id": `${pageUrl}#service`,
+    name: service.name,
+    description: service.description,
+    url: pageUrl,
+    provider: { "@id": `${baseUrl}/#clinic` },
+    areaServed: [
+      { "@type": "City", name: siteConfig.address.city },
+      ...siteConfig.rmcCities.map((city) => ({ "@type": "City", name: city })),
+    ],
+    serviceType: service.name,
+  });
+}
+
+if (faqs && faqs.length > 0) {
+  graph.push({
+    "@type": "FAQPage",
+    "@id": `${pageUrl}#faq`,
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  });
+}
+
+if (article) {
+  graph.push({
+    "@type": ["Article", "BlogPosting"],
+    "@id": `${pageUrl}#article`,
+    headline: article.headline,
+    description: article.description,
+    image: imageUrl,
+    inLanguage: "pt-BR",
+    datePublished: article.datePublished,
+    dateModified: article.dateModified ?? article.datePublished,
+    mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
+    author: { "@id": `${baseUrl}/#person` },
+    publisher: { "@id": `${baseUrl}/#clinic` },
+  });
+}
+
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": graph,
+});
+---
+
+<script type="application/ld+json" set:html={jsonLd} />

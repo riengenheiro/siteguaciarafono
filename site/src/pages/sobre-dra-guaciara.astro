@@ -1,0 +1,108 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import AnswerFirst from "../components/AnswerFirst.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
+import TrustStrip from "../components/TrustStrip.astro";
+import { siteConfig } from "../data/site";
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Sobre a Dra. Guaciara" },
+];
+---
+
+<BaseLayout
+  title="Dra. Guaciara Fornaciari | Guaciara Instituto Campinas"
+  description="Conheça a Dra. Guaciara Fornaciari (CRFa 2-6112-6), fonoaudióloga pela PUC-Campinas há mais de 20 anos, à frente do Guaciara Instituto."
+  breadcrumbs={breadcrumbs}
+  waOrigem="sobre"
+  waMessage="Olá! Gostaria de saber mais sobre os atendimentos com a Dra. Guaciara Fornaciari em Campinas."
+>
+  <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <Breadcrumbs items={breadcrumbs} />
+    <div class="grid items-center gap-10 lg:grid-cols-[0.85fr_1.15fr]">
+      <PhotoFrame foto="retrato-dra" eager variant="arch" className="order-2 mx-auto w-full max-w-sm lg:order-1" />
+      <div class="order-1 lg:order-2">
+        <p class="text-xs font-bold uppercase tracking-wider text-clay">
+          Responsável Técnica • {siteConfig.crfa}
+        </p>
+        <h1 class="mt-2 text-3xl font-bold text-ink sm:text-4xl">
+          Dra. Guaciara Fornaciari e o Guaciara Instituto de Fonoaudiologia
+        </h1>
+        <p class="mt-2 text-base font-medium text-ink-muted">
+          {siteConfig.roleTitle} • {siteConfig.education}
+        </p>
+        <AnswerFirst summary="A Dra. Guaciara Fornaciari Marcos Alexandre (CRFa 2-6112-6) é fonoaudióloga graduada pela PUC-Campinas em 2004 e fundadora do Guaciara Instituto de Fonoaudiologia, em Campinas. Com mais de 20 anos de experiência clínica, dedica sua atuação ao cuidado integral do bebê, apoio à amamentação, avaliação do frênulo lingual e desenvolvimento infantil." />
+      </div>
+    </div>
+
+    <div class="mt-8">
+      <TrustStrip />
+    </div>
+
+    <div class="mx-auto mt-8 max-w-3xl space-y-6 text-base leading-relaxed text-ink-muted">
+      <h2 class="text-2xl font-semibold text-ink">Trajetória e Formação</h2>
+      <p>
+        Graduada em Fonoaudiologia pela <strong>PUC-Campinas (2004)</strong>, a Dra. Guaciara
+        construiu uma carreira de mais de duas décadas em Campinas unindo rigor clínico e
+        sensibilidade no acolhimento às famílias. Sua trajetória inclui atuação acadêmica e prática
+        ligada à assistência fonoaudiológica na amamentação, motricidade orofacial e
+        neurodesenvolvimento infantil.
+      </p>
+
+      <h2 class="text-2xl font-semibold text-ink">Como é o olhar clínico no Instituto</h2>
+      <p>
+        As famílias atendidas no {siteConfig.brandName} destacam três pilares presentes em cada
+        consulta:
+      </p>
+      <ul class="list-disc space-y-2 pl-6">
+        <li>
+          <strong>Avaliação global do bebê:</strong> compreensão da sucção em conjunto com postura,
+          respiração, tônus e rotina da mamada — e não apenas um olhar isolado para a boca.
+        </li>
+        <li>
+          <strong>Laudo claro e diálogo multidisciplinar:</strong> relatórios detalhados que apoiam
+          pediatras, odontopediatras, neuropediatras e obstetras na tomada de decisão.
+        </li>
+        <li>
+          <strong>Transparência ética:</strong> orientação honesta sobre a real necessidade ou não
+          de sessões contínuas, respeitando o momento da família e o Código de Ética do CFFa.
+        </li>
+      </ul>
+
+      <h2 class="text-2xl font-semibold text-ink">Registro profissional</h2>
+      <p>
+        {siteConfig.professionalName} é fonoaudióloga, registro {siteConfig.crfa}, com atuação em
+        amamentação, avaliação do frênulo lingual e desenvolvimento infantil em Campinas.
+      </p>
+
+      <h2 class="text-2xl font-semibold text-ink">Perfis públicos</h2>
+      <ul class="list-disc space-y-2 pl-6">
+        <li>
+          <a href={siteConfig.googleReviews.url} class="font-semibold text-clay underline" rel="noopener noreferrer" target="_blank">
+            Ficha do Guaciara Instituto no Google Maps
+          </a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com/105603731478821" class="font-semibold text-clay underline" rel="noopener noreferrer" target="_blank">
+            Página do Instituto no Facebook
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/guaciara-fornaciari-b38761213" class="font-semibold text-clay underline" rel="noopener noreferrer" target="_blank">
+            LinkedIn da Dra. Guaciara Fornaciari
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="mt-10">
+      <WhatsAppCTA
+        origem="sobre-cta"
+        message="Olá! Gostaria de agendar uma avaliação com a Dra. Guaciara Fornaciari em Campinas."
+      />
+    </div>
+  </article>
+</BaseLayout>

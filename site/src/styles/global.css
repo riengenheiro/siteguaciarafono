@@ -1,0 +1,79 @@
+@import "@fontsource-variable/fraunces/wght.css";
+@import "@fontsource-variable/plus-jakarta-sans/wght.css";
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FBF6F1;
+  --color-cream-dark: #F3E9DF;
+  --color-sand: #E9D8C8;
+  --color-blush: #E8C4B8;
+  --color-blush-soft: #F8EBE6;
+  --color-rose: #C48B7A;
+  --color-clay: #9A5744;
+  --color-clay-dark: #7F4636;
+  --color-sage: #5C7A6E;
+  --color-sage-dark: #3F5A50;
+  --color-sage-soft: #E8EFEA;
+  --color-terracotta: #B86B54;
+  --color-terracotta-soft: #F6E6DE;
+  --color-ink: #2A2421;
+  --color-ink-muted: #6B5E57;
+
+  --font-serif: "Fraunces Variable", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans Variable", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --shadow-warm: 0 18px 40px -24px rgb(90 52 36 / 0.28);
+  --shadow-warm-sm: 0 10px 24px -18px rgb(90 52 36 / 0.22);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    padding-bottom: 5.5rem;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+    font-optical-sizing: auto;
+    color: var(--color-ink);
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid var(--color-clay);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .card-soft {
+    border-radius: 2rem;
+    background: #fffdfb;
+    box-shadow: var(--shadow-warm-sm);
+  }
+
+  .photo-arch {
+    overflow: hidden;
+    border-radius: 12rem 12rem 2rem 2rem;
+    background: var(--color-blush-soft);
+    box-shadow: var(--shadow-warm);
+  }
+
+  .photo-placeholder {
+    min-height: 18rem;
+    background: linear-gradient(180deg, #f8ebe6 0%, #f3e4d8 100%);
+  }
+
+  .curve-divider {
+    line-height: 0;
+  }
+}

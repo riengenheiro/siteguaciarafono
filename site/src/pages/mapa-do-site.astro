@@ -1,0 +1,103 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { siteConfig } from "../data/site";
+
+const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort((a, b) =>
+  a.data.title.localeCompare(b.data.title, "pt-BR")
+);
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Mapa do site" },
+];
+
+const groups = [
+  {
+    title: "Amamentação e bebês",
+    links: [
+      { href: "/", label: "Página inicial" },
+      { href: "/fonoaudiologa-amamentacao-campinas/", label: "Fonoaudióloga em amamentação" },
+      { href: "/consultoria-amamentacao-campinas/", label: "Consultoria em amamentação" },
+      { href: "/teste-da-linguinha-campinas/", label: "Teste da Linguinha" },
+      { href: "/pos-frenotomia-campinas/", label: "Pós-frenotomia" },
+      { href: "/consulta-pre-natal-amamentacao-campinas/", label: "Consulta pré-natal de amamentação" },
+      { href: "/guia-gestantes-amamentacao/", label: "Guia para gestantes" },
+      ...(siteConfig.conditionalServices.domiciliar
+        ? [{ href: "/atendimento-domiciliar-campinas/", label: "Atendimento domiciliar" }]
+        : []),
+      ...(siteConfig.conditionalServices.laserterapia
+        ? [{ href: "/laserterapia-amamentacao-campinas/", label: "Laserterapia na amamentação" }]
+        : []),
+      ...(siteConfig.conditionalServices.online
+        ? [{ href: "/atendimento-online/", label: "Atendimento online" }]
+        : []),
+      ...(siteConfig.conditionalServices.introducaoAlimentar
+        ? [{ href: "/introducao-alimentar-campinas/", label: "Introdução alimentar" }]
+        : []),
+    ],
+  },
+  {
+    title: "Instituto",
+    links: [
+      { href: "/sobre-dra-guaciara/", label: "Sobre a Dra. Guaciara Fornaciari" },
+      { href: "/para-profissionais/", label: "Para profissionais de saúde" },
+      { href: "/linguagem-e-desenvolvimento-infantil/", label: "Linguagem e desenvolvimento infantil" },
+      { href: "/regioes-atendidas-campinas/", label: "Regiões atendidas em Campinas e RMC" },
+      { href: "/faq/", label: "Perguntas frequentes" },
+      { href: "/contato/", label: "Contato e agendamento" },
+      { href: "/blog/", label: "Guia e artigos" },
+    ],
+  },
+  {
+    title: "Privacidade",
+    links: [
+      { href: "/politica-de-privacidade/", label: "Política de privacidade" },
+      { href: "/termos-de-uso/", label: "Termos de uso" },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Mapa do Site | Guaciara Instituto"
+  description="Lista das páginas do Guaciara Instituto de Fonoaudiologia em Campinas: serviços de amamentação, artigos, contato e políticas."
+  breadcrumbs={breadcrumbs}
+  waOrigem="mapa-do-site"
+>
+  <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <Breadcrumbs items={breadcrumbs} />
+    <h1 class="text-3xl font-bold text-ink sm:text-4xl">Mapa do site</h1>
+    <p class="mt-3 max-w-2xl text-base text-ink-muted">
+      Todas as páginas públicas do {siteConfig.brandName}, em Campinas, para famílias, gestantes e
+      profissionais de saúde.
+    </p>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2">
+      {groups.map((group) => (
+        <section class="card-soft p-6">
+          <h2 class="text-xl font-semibold text-ink">{group.title}</h2>
+          <ul class="mt-4 space-y-2 text-sm">
+            {group.links.map((link) => (
+              <li>
+                <a href={link.href} class="font-semibold text-clay underline">{link.label}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    <section class="card-soft mt-6 p-6">
+      <h2 class="text-xl font-semibold text-ink">Artigos</h2>
+      <ul class="mt-4 space-y-2 text-sm">
+        {posts.map((post) => (
+          <li>
+            <a href={`/blog/${post.id}/`} class="font-semibold text-clay underline">{post.data.title}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </section>
+</BaseLayout>

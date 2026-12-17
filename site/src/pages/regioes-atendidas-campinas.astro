@@ -1,0 +1,90 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import AnswerFirst from "../components/AnswerFirst.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+import MapEmbed from "../components/MapEmbed.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
+import { addressLine, siteConfig } from "../data/site";
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Regiões Atendidas em Campinas e RMC" },
+];
+---
+
+<BaseLayout
+  title="Regiões Atendidas em Campinas e RMC | Guaciara Instituto"
+  description="Atendimento fonoaudiológico em amamentação em Campinas (Cambuí, Taquaral, Barão Geraldo, Nova Campinas, Swiss Park) e Região Metropolitana."
+  breadcrumbs={breadcrumbs}
+  waOrigem="regioes-campinas"
+  waMessage="Olá! Gostaria de confirmar localização e atendimento em amamentação na minha região em Campinas."
+>
+  <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <Breadcrumbs items={breadcrumbs} />
+    <div class="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+      <div>
+    <h1 class="text-3xl font-bold text-ink sm:text-4xl">
+      Localização e Regiões Atendidas em Campinas
+    </h1>
+
+    <AnswerFirst summary="O Guaciara Instituto de Fonoaudiologia atende famílias de toda a cidade de Campinas e Região Metropolitana (Valinhos, Vinhedo, Paulínia, Indaiatuba, Sumaré e Hortolândia), com suporte acolhedor para recém-nascidos, gestantes e pós-alta hospitalar. O atendimento acontece no consultório do Parque São Quirino, em domicílio ou online, conforme a necessidade de cada família." />
+      </div>
+      <PhotoFrame foto="hero-mae-bebe" eager variant="arch" className="mx-auto w-full max-w-sm" />
+    </div>
+
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      <div class="card-soft p-6">
+        <h2 class="text-xl font-semibold text-ink">Principais Bairros de Campinas</h2>
+        <ul class="mt-4 flex flex-wrap gap-2">
+          {siteConfig.campinasNeighborhoods.map((b) => (
+            <li class="rounded-full bg-blush-soft px-3 py-1 text-xs font-medium text-clay">
+              {b}
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="card-soft p-6">
+        <h2 class="text-xl font-semibold text-ink">Região Metropolitana de Campinas (RMC)</h2>
+        <ul class="mt-4 flex flex-wrap gap-2">
+          {siteConfig.rmcCities.map((c) => (
+            <li class="rounded-full bg-terracotta-soft px-3 py-1 text-xs font-medium text-ink">
+              {c}
+            </li>
+          ))}
+        </ul>
+        <p class="mt-4 text-xs text-ink-muted">
+          Maternidades de Campinas de onde as famílias costumam sair com o recém-nascido:{" "}
+          {siteConfig.maternitiesNearby.join(", ")}.
+        </p>
+        <p class="mt-3 text-sm text-ink-muted">
+          Famílias que buscam fonoaudióloga de amamentação no Cambuí, Taquaral, Barão Geraldo, Nova
+          Campinas, Swiss Park ou Alphaville, e também em Valinhos, Vinhedo, Paulínia, Indaiatuba,
+          Sumaré ou Hortolândia, são atendidas no consultório do Parque São Quirino. Não há páginas
+          separadas por cidade: o conteúdo e o endereço ficam concentrados aqui para evitar páginas
+          rasas.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-8 space-y-4">
+      <h2 class="text-xl font-semibold text-ink">Endereço de atendimento</h2>
+      <p class="text-sm text-ink-muted">{addressLine()}</p>
+      <MapEmbed />
+    </div>
+
+    <div class="card-soft mt-8 p-6">
+      <h2 class="text-xl font-semibold text-ink">Como chegar</h2>
+      <p class="mt-2 text-sm text-ink-muted">
+        O consultório fica no Parque São Quirino. Famílias de outros bairros de Campinas e da RMC são atendidas neste endereço, e o domiciliar depende de agenda.
+      </p>
+      <div class="mt-5">
+        <WhatsAppCTA
+          origem="regioes-cta"
+          message="Olá! Gostaria de saber o endereço e horários disponíveis para atendimento de amamentação em Campinas."
+        />
+      </div>
+    </div>
+  </article>
+</BaseLayout>

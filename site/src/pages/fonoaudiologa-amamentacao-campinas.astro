@@ -1,0 +1,54 @@
+---
+import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "Qual a diferença entre uma fonoaudióloga e outros profissionais na amamentação?",
+    answer:
+      "A fonoaudióloga possui formação específica em anatomia e fisiologia da sucção, deglutição, respiração e motricidade orofacial do recém-nascido, permitindo investigar a causa motora ou funcional por trás de dores, estalos ou baixa transferência de leite.",
+  },
+  {
+    question: "A partir de quantos dias de vida posso levar o bebê?",
+    answer:
+      "Desde os primeiros dias após a alta da maternidade, assim que houver qualquer dúvida, dor ou sinal de dificuldade na mamada.",
+  },
+];
+---
+
+<ServicePageLayout
+  title="Fonoaudióloga em Amamentação Campinas | Guaciara Instituto"
+  description="Avaliação global do bebê, pega, sucção e apoio à amamentação em Campinas com laudo detalhado e atendimento acolhedor."
+  h1="Fonoaudióloga para Amamentação em Campinas"
+  answerFirst="No Guaciara Instituto de Fonoaudiologia, em Campinas, a Dra. Guaciara Fornaciari (CRFa 2-6112-6) realiza avaliação fonoaudiológica da sucção, da deglutição e da dinâmica da mamada. O atendimento acolhe a mãe com dor ou insegurança, observa o bebê por inteiro e entrega laudo detalhado para o pediatra."
+  breadcrumbs={[
+    { name: "Início", href: "/" },
+    { name: "Fonoaudióloga em Amamentação em Campinas" },
+  ]}
+  faqs={faqs}
+  waOrigem="fono-amamentacao"
+  waMessage="Olá! Vi a página de Fonoaudióloga em Amamentação em Campinas e gostaria de agendar uma avaliação."
+  foto="detalhe-olhar"
+>
+  <h2 class="text-2xl font-semibold text-ink">Quando buscar uma fonoaudióloga na amamentação?</h2>
+  <p>
+    Amamentar pede coordenação entre sucção, deglutição e respiração. Quando essa coordenação falha,
+    a mãe sente dor ou fissura e o bebê estala, engasga, cansa ou não transfere leite o bastante.
+    A avaliação em Campinas observa a mamada inteira, e não um único sinal isolado. Estes são os
+    motivos mais comuns para marcar a consulta:
+  </p>
+  <ul class="list-disc space-y-2 pl-6">
+    <li>Dor ao amamentar, ardência ou fissuras nos mamilos;</li>
+    <li>Bebê que estala a língua, solta o peito com frequência ou engasga;</li>
+    <li>Mamadas exaustivas ou bebê que dorme logo ao iniciar por cansaço;</li>
+    <li>Suspeita de língua presa ou acompanhamento pós-frenotomia;</li>
+    <li>Ganho de peso abaixo do esperado ou necessidade de complemento sem causa esclarecida.</li>
+  </ul>
+
+  <h2 class="text-2xl font-semibold text-ink">Como conduzimos a avaliação em Campinas</h2>
+  <p>
+    Observamos o bebê em sua totalidade — postura, reflexos orais, mobilidade de lábios, língua e
+    mandíbula — e acompanhamos uma mamada real para ajustar o posicionamento e a pega na prática,
+    respeitando o ritmo da mãe e do recém-nascido.
+  </p>
+</ServicePageLayout>

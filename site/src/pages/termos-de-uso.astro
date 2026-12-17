@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { siteConfig } from "../data/site";
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Termos de Uso" },
+];
+---
+
+<BaseLayout
+  title="Termos de Uso | Guaciara Instituto"
+  description="Termos de uso e caráter informativo dos conteúdos publicados pelo Guaciara Instituto de Fonoaudiologia."
+  breadcrumbs={breadcrumbs}
+  waOrigem="termos"
+>
+  <article class="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
+    <div class="card-soft p-6 sm:p-8">
+    <Breadcrumbs items={breadcrumbs} />
+    <h1 class="text-3xl font-bold text-ink">Termos de Uso</h1>
+    <div class="mt-6 space-y-4 text-sm leading-relaxed text-ink-muted sm:text-base">
+      <p>
+        Todo o conteúdo publicado neste site pelo <strong>{siteConfig.brandName}</strong> ({siteConfig.crfa})
+        possui caráter exclusivamente educativo e informativo, em conformidade com as normas do
+        Conselho Federal de Fonoaudiologia (CFFa).
+      </p>
+      <p>
+        As orientações disponibilizadas nas páginas e artigos não substituem consulta, avaliação
+        clínica presencial ou acompanhamento individualizado por fonoaudiólogo ou médico pediatra.
+      </p>
+    </div>
+    </div>
+  </article>
+</BaseLayout>

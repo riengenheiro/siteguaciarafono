@@ -1,0 +1,105 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+import ReembolsoInfo from "../components/ReembolsoInfo.astro";
+import MapEmbed from "../components/MapEmbed.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
+import TrustStrip from "../components/TrustStrip.astro";
+import { addressLine, siteConfig } from "../data/site";
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Contato e Agendamento" },
+];
+---
+
+<BaseLayout
+  title="Contato e Agendamento | Guaciara Instituto Campinas"
+  description="Agende sua consulta de amamentação ou Teste da Linguinha em Campinas com o Guaciara Instituto de Fonoaudiologia pelo WhatsApp."
+  breadcrumbs={breadcrumbs}
+  waOrigem="contato"
+>
+  <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <Breadcrumbs items={breadcrumbs} />
+    <div class="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+      <div>
+    <h1 class="text-3xl font-bold text-ink sm:text-4xl">Agendamento e Contato</h1>
+    <p class="mt-3 text-base text-ink-muted">
+      Para agilizar seu atendimento em Campinas — especialmente em casos de dor ou dificuldade com
+      recém-nascidos — entre em contato diretamente pelo WhatsApp.
+    </p>
+      </div>
+      <PhotoFrame foto="retrato-dra" eager variant="arch" className="mx-auto w-full max-w-sm" />
+    </div>
+    <div class="mt-8">
+      <TrustStrip />
+    </div>
+
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      <div class="card-soft p-6">
+        <h2 class="text-xl font-semibold text-ink">Canais Oficiais</h2>
+        <dl class="mt-4 space-y-3 text-sm text-ink-muted">
+          <div>
+            <dt class="font-semibold text-ink">Clínica</dt>
+            <dd>{siteConfig.brandName}</dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-ink">Responsável Técnica</dt>
+            <dd>{siteConfig.professionalName} ({siteConfig.crfa})</dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-ink">WhatsApp</dt>
+            <dd class="font-semibold text-clay">{siteConfig.whatsappDisplay}</dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-ink">Telefone fixo</dt>
+            <dd>{siteConfig.phoneDisplay}</dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-ink">E-mail</dt>
+            <dd>{siteConfig.email}</dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-ink">CNPJ</dt>
+            <dd>{siteConfig.address.cnpj}</dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-ink">Localização</dt>
+            <dd>{addressLine()}</dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-ink">Horários</dt>
+            <dd>{siteConfig.hours}</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="card-soft flex flex-col justify-between bg-blush-soft p-6 sm:p-8">
+        <div>
+          <h2 class="font-serif text-2xl font-semibold text-ink">Agendamento Rápido</h2>
+          <p class="mt-3 text-sm leading-relaxed text-ink-muted">
+            Nossa triagem inicial no WhatsApp funciona 24h para registrar sua solicitação (nome,
+            idade do bebê ou semanas de gestação e principal necessidade) e encaminhar para o
+            horário mais próximo disponível.
+          </p>
+        </div>
+        <div class="mt-6">
+          <WhatsAppCTA
+            origem="contato-box"
+            message="Olá! Estou na página de contato do site e gostaria de agendar uma consulta."
+            label="Iniciar Atendimento no WhatsApp"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-8">
+      <MapEmbed />
+    </div>
+
+    <div class="mt-8">
+      <ReembolsoInfo />
+    </div>
+  </section>
+</BaseLayout>

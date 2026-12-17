@@ -1,0 +1,292 @@
+---
+import "../styles/global.css";
+import { siteConfig } from "../data/site";
+import { fotoOgPath } from "../data/fotos";
+import Schema from "../components/Schema.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+import CookieBanner from "../components/CookieBanner.astro";
+import BrandMark from "../components/BrandMark.astro";
+import type { BreadcrumbItem } from "../components/Breadcrumbs.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+interface ArticleSchemaInput {
+  headline: string;
+  description: string;
+  datePublished: string;
+  dateModified?: string;
+  url: string;
+}
+
+interface ServiceSchemaInput {
+  name: string;
+  description: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  breadcrumbs?: BreadcrumbItem[];
+  faqs?: FaqItem[];
+  article?: ArticleSchemaInput;
+  service?: ServiceSchemaInput;
+  waOrigem?: string;
+  waMessage?: string;
+  robots?: string;
+}
+
+const {
+  title,
+  description,
+  canonicalPath = Astro.url.pathname,
+  breadcrumbs,
+  faqs,
+  article,
+  service,
+  waOrigem = "floating",
+  waMessage = "Olá! Visitei o site do Guaciara Instituto de Fonoaudiologia e gostaria de agendar uma avaliação em Campinas.",
+  robots = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+} = Astro.props;
+
+const canonicalUrl = `${siteConfig.domain}${canonicalPath}`;
+const ogImagePath = fotoOgPath();
+const ogImageUrl = ogImagePath.startsWith("http")
+  ? ogImagePath
+  : `${siteConfig.domain}${ogImagePath.startsWith("/") ? ogImagePath : `/${ogImagePath}`}`;
+
+const navLinks = [
+  { label: "Amamentação", href: "/fonoaudiologa-amamentacao-campinas/" },
+  { label: "Teste da Linguinha", href: "/teste-da-linguinha-campinas/" },
+  { label: "Gestantes", href: "/guia-gestantes-amamentacao/" },
+  { label: "Para Médicos", href: "/para-profissionais/" },
+  { label: "Guia / Blog", href: "/blog/" },
+  { label: "Sobre", href: "/sobre-dra-guaciara/" },
+  { label: "Contato", href: "/contato/" },
+];
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robots} />
+    <meta name="author" content={`${siteConfig.shortName}, ${siteConfig.crfa}`} />
+    <meta name="theme-color" content="#FBF6F1" />
+    <meta name="geo.region" content="BR-SP" />
+    <meta name="geo.placename" content="Campinas" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" hreflang="pt-BR" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+    <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Guia de Amamentação" href="/rss.xml" />
+    <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
+
+    <meta property="og:type" content={article ? "article" : "website"} />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content={siteConfig.brandName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="Guaciara Instituto de Fonoaudiologia — amamentação em Campinas" />
+    {article && <meta property="article:published_time" content={article.datePublished} />}
+    {article && <meta property="article:modified_time" content={article.dateModified ?? article.datePublished} />}
+    {article && <meta property="article:author" content={siteConfig.professionalName} />}
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+
+    <Schema
+      pageTitle={title}
+      pageDescription={description}
+      pageUrl={canonicalUrl}
+      breadcrumbs={breadcrumbs}
+      faqs={faqs}
+      article={article}
+      service={service}
+    />
+  </head>
+
+  <body class="flex min-h-screen flex-col bg-cream text-ink antialiased">
+    <a
+      href="#conteudo-principal"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-clay focus:px-4 focus:py-2 focus:text-white"
+    >
+      Pular para o conteúdo principal
+    </a>
+
+    <header class="sticky top-0 z-30 border-b border-blush/40 bg-cream/95 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+        <a href="/" class="flex min-w-0 items-center gap-3">
+          <BrandMark className="h-11 w-11 shrink-0" />
+          <span class="flex min-w-0 flex-col">
+            <span class="font-serif text-sm font-bold leading-tight text-ink xl:text-base">
+              Guaciara Instituto
+            </span>
+            <span class="truncate text-xs text-ink-muted">
+              {siteConfig.shortName} • {siteConfig.crfa}
+            </span>
+          </span>
+        </a>
+
+        <nav class="hidden items-center gap-3 xl:flex" aria-label="Navegação principal">
+          {navLinks.map((link) => (
+            <a
+              href={link.href}
+              class="whitespace-nowrap text-sm font-medium text-ink-muted transition hover:text-clay"
+            >
+              {link.label}
+            </a>
+          ))}
+          <WhatsAppCTA
+            origem="header"
+            message={waMessage}
+            label="Agendar"
+            variant="primary"
+            className="px-4 py-2 text-xs"
+          />
+        </nav>
+
+        <details class="relative xl:hidden">
+          <summary class="min-h-11 cursor-pointer list-none rounded-full border border-clay/20 bg-white px-4 py-2 text-xs font-semibold text-clay">
+            Menu
+          </summary>
+          <div class="absolute right-0 mt-2 w-64 rounded-[1.75rem] bg-white p-4 shadow-[var(--shadow-warm)]">
+            <nav class="flex flex-col gap-3" aria-label="Menu móvel">
+              {navLinks.map((link) => (
+                <a
+                  href={link.href}
+                  class="min-h-11 text-sm font-medium text-ink hover:text-clay"
+                >
+                  {link.label}
+                </a>
+              ))}
+              <WhatsAppCTA
+                origem="menu-mobile"
+                message={waMessage}
+                label="Agendar pelo WhatsApp"
+                variant="primary"
+                className="mt-2 w-full"
+              />
+            </nav>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="mt-16 border-t border-blush/40 bg-white">
+      <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
+        <div>
+          <div class="flex items-center gap-3">
+            <BrandMark className="h-10 w-10" />
+            <p class="font-serif text-lg font-bold text-ink">{siteConfig.brandName}</p>
+          </div>
+          <p class="mt-2 text-sm text-ink-muted">{siteConfig.tagline}</p>
+          <p class="mt-3 text-xs font-semibold text-ink">
+            {siteConfig.professionalName}
+            <br />
+            Fonoaudióloga • {siteConfig.crfa}
+          </p>
+        </div>
+
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-clay">Serviços em Amamentação</p>
+          <ul class="mt-3 space-y-2 text-sm text-ink-muted">
+            <li><a href="/fonoaudiologa-amamentacao-campinas/" class="hover:text-clay">Fonoaudióloga em Amamentação</a></li>
+            <li><a href="/consultoria-amamentacao-campinas/" class="hover:text-clay">Consultoria em Amamentação</a></li>
+            <li><a href="/teste-da-linguinha-campinas/" class="hover:text-clay">Teste da Linguinha</a></li>
+            <li><a href="/pos-frenotomia-campinas/" class="hover:text-clay">Pós-Frenotomia</a></li>
+            <li><a href="/consulta-pre-natal-amamentacao-campinas/" class="hover:text-clay">Pré-Natal de Amamentação</a></li>
+            {siteConfig.conditionalServices.domiciliar && (
+              <li><a href="/atendimento-domiciliar-campinas/" class="hover:text-clay">Atendimento Domiciliar</a></li>
+            )}
+            {siteConfig.conditionalServices.laserterapia && (
+              <li><a href="/laserterapia-amamentacao-campinas/" class="hover:text-clay">Laserterapia Mamilar</a></li>
+            )}
+            {siteConfig.conditionalServices.online && (
+              <li><a href="/atendimento-online/" class="hover:text-clay">Atendimento Online</a></li>
+            )}
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-clay">Institucional e Apoio</p>
+          <ul class="mt-3 space-y-2 text-sm text-ink-muted">
+            <li><a href="/guia-gestantes-amamentacao/" class="hover:text-clay">Guia Gestantes (Primeiras 72h)</a></li>
+            <li><a href="/para-profissionais/" class="hover:text-clay">Para Pediatras e Profissionais</a></li>
+            {siteConfig.conditionalServices.introducaoAlimentar && (
+              <li><a href="/introducao-alimentar-campinas/" class="hover:text-clay">Introdução Alimentar</a></li>
+            )}
+            <li><a href="/linguagem-e-desenvolvimento-infantil/" class="hover:text-clay">Linguagem Infantil</a></li>
+            <li><a href="/regioes-atendidas-campinas/" class="hover:text-clay">Regiões em Campinas e RMC</a></li>
+            <li><a href="/faq/" class="hover:text-clay">Perguntas Frequentes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-clay">Contato e Ética</p>
+          <p class="mt-3 text-sm text-ink-muted">
+            {siteConfig.address.street}<br />
+            {siteConfig.address.neighborhood}, {siteConfig.address.city} - {siteConfig.address.state}<br />
+            CEP {siteConfig.address.postalCode}
+          </p>
+          <p class="mt-2 text-sm text-ink">
+            WhatsApp: <span class="font-semibold">{siteConfig.whatsappDisplay}</span>
+          </p>
+          <p class="mt-1 text-sm text-ink-muted">Fixo: {siteConfig.phoneDisplay}</p>
+          <p class="mt-1 text-sm text-ink-muted">{siteConfig.email}</p>
+          <div class="mt-4 flex flex-wrap gap-3 text-xs text-ink-muted">
+            <a href="/politica-de-privacidade/" class="underline hover:text-clay">Privacidade (LGPD)</a>
+            <a href="/termos-de-uso/" class="underline hover:text-clay">Termos de Uso</a>
+            <a href="/mapa-do-site/" class="underline hover:text-clay">Mapa do site</a>
+            <a href="/rss.xml" class="underline hover:text-clay">RSS</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-blush/40 bg-cream/70 py-4 text-center text-xs text-ink-muted">
+        <div class="mx-auto max-w-6xl px-4">
+          © {new Date().getFullYear()} {siteConfig.brandName} • {siteConfig.professionalName} • {siteConfig.crfa}.
+          Conteúdo informativo em conformidade com o Conselho Federal de Fonoaudiologia (CFFa).
+        </div>
+      </div>
+    </footer>
+
+    <WhatsAppCTA
+      origem={waOrigem}
+      message={waMessage}
+      label="WhatsApp"
+      variant="floating"
+    />
+
+    <CookieBanner />
+
+    <script is:inline>
+      document.addEventListener("click", function (event) {
+        var target = event.target;
+        if (!target || !target.closest) return;
+        var link = target.closest("[data-wa-origem]");
+        if (link && typeof window.gtag === "function") {
+          window.gtag("event", "click_whatsapp", {
+            origem: link.getAttribute("data-wa-origem"),
+            page_path: window.location.pathname,
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

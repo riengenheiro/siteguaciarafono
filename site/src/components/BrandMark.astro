@@ -1,0 +1,31 @@
+---
+interface Props {
+  className?: string;
+}
+
+const { className = "h-10 w-10" } = Astro.props;
+---
+
+<svg
+  class={className}
+  viewBox="0 0 64 64"
+  role="img"
+  aria-label="Símbolo do Guaciara Instituto: curvas de abraço entre mãe e bebê"
+>
+  <rect width="64" height="64" rx="20" fill="#F6E4DC" />
+  <path
+    d="M22 42c0-12 6-22 14-24 6-1.5 12 2 13 8 .8 5-2 9-6 10"
+    fill="none"
+    stroke="#B86B54"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M42 22c0 12-6 22-14 24-6 1.5-12-2-13-8-.8-5 2-9 6-10"
+    fill="none"
+    stroke="#7A8F82"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+  <circle cx="40" cy="24" r="3.2" fill="#C48B7A" />
+</svg>

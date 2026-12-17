@@ -1,0 +1,27 @@
+---
+import { siteConfig } from "../data/site";
+import PhotoFrame from "./PhotoFrame.astro";
+---
+
+<aside class="card-soft grid items-center gap-5 p-5 sm:p-6 md:grid-cols-[170px_1fr] lg:grid-cols-[190px_1fr_auto]">
+  <PhotoFrame foto="detalhe-olhar" variant="soft" className="h-40 w-full" />
+  <div>
+    <p class="text-xs font-bold uppercase tracking-wider text-clay-dark">Confiança das famílias</p>
+    <p class="mt-1 font-serif text-xl text-ink">
+      Nota {siteConfig.googleReviews.rating} ★ em {siteConfig.googleReviews.count} avaliações no Google
+    </p>
+    <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+      Nas avaliações públicas, famílias de Campinas destacam o cuidado com recém-nascidos, a
+      paciência para ensinar e a experiência clínica de mais de duas décadas.
+      {siteConfig.shortName} • {siteConfig.crfa} • {siteConfig.experienceYears} anos de clínica em Campinas.
+    </p>
+  </div>
+  <a
+    href={siteConfig.googleReviews.url}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="inline-flex min-h-11 items-center text-sm font-semibold text-clay-dark underline"
+  >
+    Ver avaliações públicas →
+  </a>
+</aside>

@@ -1,0 +1,123 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import Breadcrumbs, { type BreadcrumbItem } from "../components/Breadcrumbs.astro";
+import AnswerFirst from "../components/AnswerFirst.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+import ReembolsoInfo from "../components/ReembolsoInfo.astro";
+import FaqSection, { type FaqItem } from "../components/FaqSection.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
+import TrustStrip from "../components/TrustStrip.astro";
+import RelatedLinks from "../components/RelatedLinks.astro";
+import { siteConfig } from "../data/site";
+import { relatedByPath } from "../data/seo";
+import { serviceFotoKey, type FotoKey } from "../data/fotos";
+
+interface Props {
+  title: string;
+  description: string;
+  h1: string;
+  eyebrow?: string;
+  answerFirst: string;
+  breadcrumbs: BreadcrumbItem[];
+  faqs: FaqItem[];
+  waOrigem: string;
+  waMessage: string;
+  waLabel?: string;
+  showReembolso?: boolean;
+  foto?: FotoKey;
+}
+
+const {
+  title,
+  description,
+  h1,
+  eyebrow = "Atendimento em Campinas e Região",
+  answerFirst,
+  breadcrumbs,
+  faqs,
+  waOrigem,
+  waMessage,
+  waLabel = "Agendar pelo WhatsApp",
+  showReembolso = true,
+  foto,
+} = Astro.props;
+
+const fotoKey = foto ?? serviceFotoKey(waOrigem);
+const related = relatedByPath[Astro.url.pathname] ?? [];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  service={{ name: h1, description }}
+  waOrigem={waOrigem}
+  waMessage={waMessage}
+>
+  <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <Breadcrumbs items={breadcrumbs} />
+
+    <div class="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-clay">{eyebrow}</p>
+        <h1 class="mt-2 text-3xl font-bold leading-tight text-ink sm:text-4xl lg:text-5xl">
+          {h1}
+        </h1>
+        <p class="mt-3 text-sm text-ink-muted">
+          {siteConfig.brandName} • {siteConfig.shortName} ({siteConfig.crfa})
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <WhatsAppCTA origem={`${waOrigem}-top`} message={waMessage} label={waLabel} />
+          <WhatsAppCTA
+            origem={`${waOrigem}-gestante`}
+            message="Olá! Estou gestante e gostaria de conhecer o preparo pré-natal e o checklist das primeiras 72h."
+            label="Sou gestante"
+            variant="secondary"
+          />
+        </div>
+
+      </div>
+
+      <PhotoFrame foto={fotoKey} eager variant="arch" className="mx-auto w-full max-w-md" />
+    </div>
+
+    <AnswerFirst summary={answerFirst} />
+
+    <div class="mt-10">
+      <TrustStrip />
+    </div>
+
+    <div class="mx-auto mt-10 max-w-3xl space-y-6 text-base leading-relaxed text-ink-muted">
+      <slot />
+    </div>
+
+    {showReembolso && (
+      <div class="mt-12">
+        <ReembolsoInfo />
+      </div>
+    )}
+
+    {faqs.length > 0 && <FaqSection items={faqs} />}
+
+    <RelatedLinks title="Páginas relacionadas" links={related} />
+
+    <section class="card-soft mt-8 bg-blush-soft p-8 sm:p-10">
+      <h2 class="font-serif text-2xl font-semibold text-ink sm:text-3xl">
+        Precisa de acolhimento e avaliação para você e seu bebê?
+      </h2>
+      <p class="mt-3 max-w-2xl text-sm leading-relaxed text-ink-muted sm:text-base">
+        Nossa equipe responde pelo WhatsApp para orientar os primeiros passos do agendamento e
+        verificar horários prioritários para recém-nascidos em Campinas.
+      </p>
+      <div class="mt-6">
+        <WhatsAppCTA
+          origem={`${waOrigem}-bottom`}
+          message={waMessage}
+          label={waLabel}
+        />
+      </div>
+    </section>
+  </article>
+</BaseLayout>

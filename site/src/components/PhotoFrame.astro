@@ -1,0 +1,68 @@
+---
+import { Image } from "astro:assets";
+import { resolveFoto, type FotoKey } from "../data/fotos";
+
+interface Props {
+  foto: FotoKey;
+  alt?: string;
+  eager?: boolean;
+  variant?: "arch" | "soft";
+  className?: string;
+}
+
+const {
+  foto,
+  alt,
+  eager = false,
+  variant = "arch",
+  className = "",
+} = Astro.props;
+
+const { meta, image } = resolveFoto(foto);
+const label = alt ?? meta.alt;
+const placeholderLabel =
+  "Ilustração abstrata em curvas terracota e verde sobre fundo bege, ocupando o lugar da foto real que será publicada neste espaço";
+const frameClass =
+  variant === "arch"
+    ? "photo-arch"
+    : "overflow-hidden rounded-[2rem]";
+---
+
+<figure class={`${frameClass} ${className}`.trim()}>
+  {image ? (
+    <Image
+      src={image}
+      alt={label}
+      widths={[480, 768, 1200]}
+      sizes="(max-width: 768px) 92vw, 520px"
+      loading={eager ? "eager" : "lazy"}
+      decoding="async"
+      fetchpriority={eager ? "high" : "auto"}
+      class="h-full w-full object-cover"
+    />
+  ) : (
+    <div class="photo-placeholder" role="img" aria-label={placeholderLabel}>
+      <svg viewBox="0 0 420 520" class="h-full w-full" aria-hidden="true">
+        <rect width="420" height="520" fill="#F3E4D8" />
+        <ellipse cx="210" cy="250" rx="150" ry="190" fill="#F8EBE6" />
+        <path
+          d="M120 340c20-90 70-150 130-148 40 1 78 36 86 82 8 48-18 92-58 110"
+          fill="none"
+          stroke="#C48B7A"
+          stroke-width="10"
+          stroke-linecap="round"
+        />
+        <path
+          d="M292 168c-18 78-70 140-132 150-42 6-78-20-86-58"
+          fill="none"
+          stroke="#7A8F82"
+          stroke-width="10"
+          stroke-linecap="round"
+        />
+        <circle cx="268" cy="188" r="18" fill="#B86B54" opacity="0.85" />
+        <circle cx="196" cy="292" r="28" fill="#E8C4B8" />
+      </svg>
+    </div>
+  )}
+  <figcaption class="sr-only">{image ? label : placeholderLabel}</figcaption>
+</figure>

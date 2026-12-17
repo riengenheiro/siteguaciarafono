@@ -1,0 +1,23 @@
+{
+  "name": "guaciara-instituto-site",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "postbuild": "node scripts/generate-seo-files.mjs && node scripts/audit-seo.mjs && node scripts/indexnow.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "preview": "astro preview",
+    "astro": "astro",
+    "indexnow": "node scripts/indexnow.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.3.0",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@tailwindcss/vite": "^4.1.0",
+    "astro": "^5.7.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

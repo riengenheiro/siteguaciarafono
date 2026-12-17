@@ -1,0 +1,60 @@
+---
+import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import type { FaqItem } from "../components/FaqSection.astro";
+
+const faqs: FaqItem[] = [
+  {
+    question: "O Teste da Linguinha dói ou machuca o bebê?",
+    answer:
+      "Não. Trata-se de uma avaliação clínica não invasiva, realizada com toque suave, respeitando o conforto e o ritmo do recém-nascido.",
+  },
+  {
+    question: "O Instituto emite laudo após o Teste da Linguinha?",
+    answer:
+      "Sim. Entregamos um laudo fonoaudiológico detalhado descrevendo os achados anatômicos e funcionais da sucção para o pediatra ou odontopediatra.",
+  },
+];
+---
+
+<ServicePageLayout
+  title="Teste da Linguinha em Campinas | Guaciara Instituto"
+  description="Avaliação funcional e anatômica do frênulo lingual do bebê (Teste da Linguinha) em Campinas com laudo embasado no Guaciara Instituto."
+  h1="Teste da Linguinha em Campinas"
+  answerFirst="No Guaciara Instituto de Fonoaudiologia, em Campinas, o Teste da Linguinha avalia tanto a anatomia do frênulo lingual quanto o funcionamento real da língua durante a mamada. O exame identifica restrições que causam dor, estalos ou baixo ganho de peso e gera um laudo clínico detalhado para a equipe médica."
+  breadcrumbs={[
+    { name: "Início", href: "/" },
+    { name: "Teste da Linguinha em Campinas" },
+  ]}
+  faqs={faqs}
+  waOrigem="teste-linguinha"
+  waMessage="Olá! Vi a página de Teste da Linguinha em Campinas no site e gostaria de agendar para meu bebê."
+  foto="dra-atendimento"
+>
+  <h2 class="text-2xl font-semibold text-ink">Sinais que merecem o Teste da Linguinha</h2>
+  <p>
+    Dor na mãe, estalos, cansaço do bebê e dúvida trazida da maternidade justificam olhar a língua
+    em função, durante a mamada. A triagem neonatal não substitui essa observação. Anatomia visível
+    e sucção eficiente nem sempre contam a mesma história, e o laudo registra as duas.
+  </p>
+  <ul class="list-disc space-y-2 pl-6">
+    <li>Dor, fissura ou mamilos que saem achatados depois da mamada;</li>
+    <li>Estalos, perda frequente da pega ou língua que não consegue se elevar;</li>
+    <li>Bebê que cansa, dorme no peito e o ganho de peso preocupa a família;</li>
+    <li>Dúvida levantada na maternidade, no pediatra ou no odontopediatra.</li>
+  </ul>
+  <p>
+    A lei do Teste da Linguinha pede a triagem neonatal. Aqui a avaliação também olha a função da
+    língua durante a mamada, porque anatomia e sucção nem sempre contam a mesma história.
+  </p>
+
+  <h2 class="text-2xl font-semibold text-ink">Por que avaliar anatomia e função juntas?</h2>
+  <p>
+    A observação superficial nem sempre detecta frênulos posteriores que restringem a elevação da
+    língua. Por isso, avaliamos a mobilidade lingual, o selamento labial, a canulação da língua e a
+    coordenação sucção-deglutição-respiração durante a mamada.
+  </p>
+  <p>
+    Caso haja indicação de frenotomia, encaminhamos o laudo completo ao pediatra ou odontopediatra
+    e realizamos o acompanhamento necessário para preservar a função oral do bebê.
+  </p>
+</ServicePageLayout>
