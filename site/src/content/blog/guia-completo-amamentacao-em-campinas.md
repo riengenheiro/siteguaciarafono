@@ -1,11 +1,11 @@
 ---
 title: "Guia completo: rede de apoio, dúvidas e amamentação em Campinas"
-seoTitle: "Guia de amamentação em Campinas | Guaciara"
-description: "Panorama prático para gestantes e mães em Campinas sobre quando procurar fonoaudióloga, preparo pré-natal, reembolso e apoio pós-parto."
+seoTitle: "Rede de apoio e bancos de leite | Guaciara"
+description: "Bancos de leite, maternidades e o que organizar na gestação em Campinas antes de precisar de consulta."
 pubDate: "2026-12-17"
 category: "Gestação"
 draft: false
-answerFirst: "Em Campinas, o Guaciara Instituto de Fonoaudiologia (CRFa 2-6112-6) acompanha a amamentação da gestação à introdução alimentar, com laudo para o pediatra, documentação para reembolso e acolhimento de bebês que recebem alta nas maternidades da cidade. Este guia reúne os serviços, contatos e sinais de alerta para montar sua rede de apoio."
+answerFirst: "Este guia reúne a rede de apoio em Campinas: o que organizar na gestação, os bancos de leite humano e os sinais para pedir ajuda depois da alta. A consulta com a fonoaudióloga e o agendamento da consultoria ficam em páginas separadas do Guaciara Instituto (CRFa 2-6112-6)."
 waMessage: "Olá! Li o Guia Completo de Amamentação em Campinas e gostaria de informações sobre atendimento."
 faqs:
   - question: "Quais regiões de Campinas e RMC o Guaciara Instituto atende?"
@@ -21,7 +21,7 @@ Ter uma rede de apoio definida **antes** de surgirem dificuldades faz toda a dif
 Ainda na gestação dá para montar a rede de apoio e chegar ao parto sabendo a quem recorrer. O preparo combina informação prática, um contato salvo para os primeiros dias e profissionais que conversem entre si por laudo. Estes são os três passos que organizamos com as famílias em Campinas.
 
 1. **Informação confiável:** participe de uma [consulta pré-natal de amamentação](/consulta-pre-natal-amamentacao-campinas/) e salve nosso [Checklist das Primeiras 72h](/guia-gestantes-amamentacao/);
-2. **Contato salvo para urgências:** tenha o WhatsApp de uma fonoaudióloga com atuação em amamentação salvo para não precisar pesquisar no desespero da madrugada;
+2. **Contato salvo para urgências:** guarde a página da [fonoaudióloga em amamentação](/fonoaudiologa-amamentacao-campinas/) e o agendamento da [consultoria](/consultoria-amamentacao-campinas/), para não pesquisar de madrugada;
 3. **Rede integrada:** alinhe pediatra, obstetra e, se necessário, odontopediatra que dialoguem por meio de laudos técnicos claros — conheça nosso [canal para médicos e profissionais](/para-profissionais/).
 
 ## Bancos de leite humano em Campinas

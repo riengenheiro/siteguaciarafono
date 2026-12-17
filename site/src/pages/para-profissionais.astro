@@ -6,6 +6,8 @@ import WhatsAppCTA from "../components/WhatsAppCTA.astro";
 import PhotoFrame from "../components/PhotoFrame.astro";
 import { siteConfig } from "../data/site";
 
+const citation = `${siteConfig.brandName}, em Campinas, com a ${siteConfig.shortName} (${siteConfig.crfa}). ${siteConfig.domain}/para-profissionais/`;
+
 const breadcrumbs = [
   { name: "Início", href: "/" },
   { name: "Para Médicos e Profissionais de Saúde" },
@@ -84,6 +86,35 @@ const breadcrumbs = [
         <li>Função de língua, lábios e vedamento, quando o Teste da Linguinha faz parte da consulta;</li>
         <li>Impressão funcional e o que a família foi orientada a observar em casa;</li>
         <li>Pedido de retorno do diálogo com pediatra, odontopediatra, neuropediatra ou obstetra.</li>
+      </ul>
+    </section>
+
+    <section class="card-soft mt-10 p-6">
+      <h2 class="text-xl font-semibold text-ink">Como citar o Instituto</h2>
+      <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+        Um link de pediatra, obstetra, banco de leite ou da universidade vale mais do que dezenas de
+        menções soltas. A frase abaixo pode ir na página de rede de apoio do consultório parceiro.
+        O instituto ainda não publica lista de parceiros: o nome só entra aqui quando o link existir
+        no site de quem indica.
+      </p>
+      <p class="mt-4 rounded-2xl bg-blush-soft p-4 text-sm font-medium text-ink">{citation}</p>
+      <ul class="mt-4 list-disc space-y-2 pl-5 text-sm text-ink-muted">
+        <li>
+          Registro profissional:
+          <a href="https://fonoaudiologia.org.br/" class="font-semibold text-clay underline" rel="noopener noreferrer" target="_blank">Conselho Federal de Fonoaudiologia</a>
+          e
+          <a href="https://fonosp.org.br/" class="font-semibold text-clay underline" rel="noopener noreferrer" target="_blank">CREFONO 2ª Região (FonoSP)</a>.
+        </li>
+        <li>
+          Formação:
+          <a href="https://www.puc-campinas.edu.br/" class="font-semibold text-clay underline" rel="noopener noreferrer" target="_blank">PUC-Campinas</a>.
+          Uma página da universidade apontando para o instituto seria uma citação acadêmica. Ela ainda não existe.
+        </li>
+        <li>
+          Bancos de leite citados no
+          <a href="/blog/guia-completo-amamentacao-em-campinas/" class="font-semibold text-clay underline">guia de rede de apoio</a>:
+          CAISM/UNICAMP e Maternidade de Campinas, com telefone nas páginas oficiais.
+        </li>
       </ul>
     </section>
 
