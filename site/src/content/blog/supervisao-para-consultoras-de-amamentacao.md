@@ -3,6 +3,7 @@ title: "Supervisão para consultoras de amamentação"
 seoTitle: "Supervisão para consultoras de amamentação | Guaciara"
 description: "Supervisão para consultoras de amamentação com discussão de casos clínicos, conduta e limites de atuação junto à família e à equipe."
 pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
 category: "Mentoria e Supervisão"
 draft: false
 answerFirst: "A supervisão para consultoras de amamentação discute um caso concreto: o que a consultora observou, quais hipóteses cabem e qual o próximo passo seguro. Serve para consultoras de lactação que precisam de um segundo olhar clínico, sem transferir o atendimento da família."
@@ -12,6 +13,11 @@ faqs:
     answer: "Sim. A supervisão parte do que você observou: idade do bebê, queixa, pega, dor, ganho de peso informado pela família e o que já foi tentado. Dados que identifiquem a família devem ser combinados com cuidado ético."
   - question: "A supervisão substitui o encaminhamento da família?"
     answer: "Não. Se o caso pede avaliação presencial do bebê, o caminho continua sendo o serviço de saúde responsável. A supervisão apoia a consultora; não assume o paciente."
+references:
+  - title: "Conselho Federal de Fonoaudiologia"
+    url: "https://fonoaudiologia.org.br/"
+  - title: "Ministério da Saúde. Aleitamento materno e alimentação complementar. Cadernos de Atenção Básica nº 23 (2015)"
+    url: "https://bvsms.saude.gov.br/bvs/publicacoes/saude_crianca_aleitamento_materno_cab23.pdf"
 ---
 
 A supervisão para consultoras, também buscada como supervisão para consultoras de lactação, é o encontro em que o caso sai do improviso. A consultora apresenta o atendimento e recebe um olhar sobre conduta, limite e encaminhamento.

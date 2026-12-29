@@ -5,6 +5,7 @@ import FaqSection, { type FaqItem } from "../components/FaqSection.astro";
 import ReembolsoInfo from "../components/ReembolsoInfo.astro";
 import WhatsAppCTA from "../components/WhatsAppCTA.astro";
 import PhotoFrame from "../components/PhotoFrame.astro";
+import AnswerFirst from "../components/AnswerFirst.astro";
 
 const faqs: FaqItem[] = [
   {
@@ -52,6 +53,41 @@ const faqs: FaqItem[] = [
     answer:
       "Sim, conforme a necessidade e a agenda. O domiciliar atende o pós-parto em Campinas e região. O online serve para orientação e pré-natal; Teste da Linguinha e dor intensa pedem avaliação presencial.",
   },
+  {
+    question: "O que fazer quando dói amamentar?",
+    answer:
+      "Dor que continua durante a mamada não é normal. As causas mais comuns estão no artigo “Dor ao amamentar não é normal”, no guia do site.",
+  },
+  {
+    question: "Como saber se a pega do bebê está correta?",
+    answer:
+      "Na pega adequada o bebê abre bem a boca, o lábio inferior fica virado para fora e o queixo encosta na mama. O guia visual está no artigo sobre pega correta.",
+  },
+  {
+    question: "O bebê não consegue sugar no peito. O que avaliar?",
+    answer:
+      "Vale observar pega, sucção, deglutição e se o bebê engasga ou cansa. A avaliação da fonoaudióloga em amamentação e o artigo sobre engasgos explicam o que olhar.",
+  },
+  {
+    question: "Estou com pouco leite?",
+    answer:
+      "A sensação de pouco leite muitas vezes vem da retirada pouco eficiente na mamada. O melhor sinal é o ganho de peso acompanhado pelo pediatra. O artigo sobre baixa produção detalha isso.",
+  },
+  {
+    question: "Onde avaliar língua presa em Campinas?",
+    answer:
+      "O Teste da Linguinha avalia anatomia e função da língua durante a mamada, em Campinas, com a Guaciara Fonoaudióloga. Há página do serviço e artigo sobre língua presa.",
+  },
+  {
+    question: "Onde encontrar fonoaudióloga para amamentação em Campinas?",
+    answer:
+      "Na Guaciara Fonoaudióloga, com a Dra. Guaciara Fornaciari (CRFa 2-6112-6). A página do atendimento descreve a avaliação da sucção, da pega e da mamada.",
+  },
+  {
+    question: "Dá para ter consultoria de amamentação online?",
+    answer:
+      "Sim, quando a conversa e a imagem da mamada bastam. Exame de frênulo, dor intensa e recém-nascido com dificuldade de ganho de peso continuam presenciais. A página de atendimento online explica os limites.",
+  },
 ];
 
 const breadcrumbs = [
@@ -75,6 +111,7 @@ const breadcrumbs = [
       </h1>
       <PhotoFrame foto="hero-mae-bebe" eager variant="arch" className="mx-auto w-full max-w-sm" />
     </div>
+    <AnswerFirst summary="Aqui estão as respostas sobre consultoria, Teste da Linguinha, reembolso, agendamento e as dúvidas mais comuns das mães: dor, pega, sucção, pouco leite, língua presa e atendimento em Campinas." />
     <FaqSection title="Dúvidas Comuns das Famílias" items={faqs} />
     <ReembolsoInfo />
     <div class="mt-8">

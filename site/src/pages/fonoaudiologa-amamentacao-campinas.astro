@@ -1,6 +1,7 @@
 ---
 import ServicePageLayout from "../layouts/ServicePageLayout.astro";
 import type { FaqItem } from "../components/FaqSection.astro";
+import { fontesClinicasPadrao } from "../data/fontes";
 
 const faqs: FaqItem[] = [
   {
@@ -29,6 +30,7 @@ const faqs: FaqItem[] = [
   waOrigem="fono-amamentacao"
   waMessage="Olá! Vi a página de Fonoaudióloga em Amamentação em Campinas e gostaria de agendar uma avaliação."
   foto="detalhe-olhar"
+  fontes={fontesClinicasPadrao}
 >
   <h2 class="text-2xl font-semibold text-ink">Quando buscar uma fonoaudióloga na amamentação?</h2>
   <p>
@@ -45,7 +47,7 @@ const faqs: FaqItem[] = [
     <li>Ganho de peso abaixo do esperado ou necessidade de complemento sem causa esclarecida.</li>
   </ul>
 
-  <h2 class="text-2xl font-semibold text-ink">Como conduzimos a avaliação em Campinas</h2>
+  <h2 class="text-2xl font-semibold text-ink">Como é a avaliação em Campinas?</h2>
   <p>
     Observamos o bebê em sua totalidade — postura, reflexos orais, mobilidade de lábios, língua e
     mandíbula — e acompanhamos uma mamada real para ajustar o posicionamento e a pega na prática,

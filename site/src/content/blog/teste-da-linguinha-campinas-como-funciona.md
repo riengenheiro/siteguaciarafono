@@ -23,11 +23,11 @@ references:
 
 Uma dúvida comum de pais em Campinas: por que o bebê continua com dor na mamada, estalos ou pouco ganho de peso se ouviram na maternidade que *"a linguinha parecia normal"*?
 
-## Anatomia e função
+## Por que olhar anatomia e função juntas?
 
 Olhar embaixo da língua com o bebê chorando não basta. Alguns frênulos chamam pouca atenção numa inspeção rápida, e outros aparentes não atrapalham nada. Por isso o Ministério da Saúde orienta considerar a anatomia **e** a função, principalmente a interferência na amamentação.
 
-## O que diz o Ministério da Saúde
+## O que o Ministério da Saúde orienta sobre o Teste da Linguinha?
 
 A Lei nº 13.002/2014 tornou obrigatória a avaliação do frênulo lingual nos hospitais e maternidades. O Ministério recomenda o **Protocolo Bristol**, aplicado por profissional qualificado junto com a observação da mamada. Ele pontua quatro itens (ponta da língua, fixação do frênulo, elevação e protrusão), de 0 a 8:
 
@@ -37,13 +37,13 @@ A Lei nº 13.002/2014 tornou obrigatória a avaliação do frênulo lingual nos 
 
 A cirurgia pode ser considerada em casos de pontuação baixa (3 ou menos) com interferência confirmada na amamentação, depois de afastadas outras causas. O próprio Ministério ressalta que **não há evidências conclusivas** de que a cirurgia melhore a amamentação ou reduza a dor. A decisão é informada e da família, junto com a equipe.
 
-## Sinais que pedem avaliação
+## Quais sinais pedem avaliação da língua?
 
 - **No bebê:** estalos frequentes, escape de leite pelos cantos da boca, cansaço rápido, mamadas muito longas ou ganho de peso abaixo do esperado.
 - **Na mãe:** dor que não passa, fissuras repetidas ou mamilo achatado depois da mamada.
 
 Esses sinais também podem ter outras causas, como pega inadequada. Por isso a avaliação é feita com a mamada acontecendo.
 
-## Como é o atendimento na Guaciara Fonoaudióloga
+## Como é o atendimento na Guaciara Fonoaudióloga?
 
 A avaliação observa a anatomia oral e a **função da língua durante a mamada**, junto com o bebê por inteiro. Ao final, a família recebe orientação e, quando necessário, um relatório para o pediatra ou o odontopediatra. Veja como funciona o [Teste da Linguinha em Campinas](/teste-da-linguinha-campinas/).

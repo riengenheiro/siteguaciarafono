@@ -1,0 +1,57 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import AnswerFirst from "../components/AnswerFirst.astro";
+import { siteConfig } from "../data/site";
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Política editorial" },
+];
+---
+
+<BaseLayout
+  title="Política Editorial | Guaciara Fonoaudióloga"
+  description="Como a Guaciara Fonoaudióloga escreve, revisa e cita fontes nos conteúdos de amamentação deste site."
+  breadcrumbs={breadcrumbs}
+  waOrigem="politica-editorial"
+>
+  <article class="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
+    <div class="card-soft p-6 sm:p-8">
+      <Breadcrumbs items={breadcrumbs} />
+      <h1 class="text-3xl font-bold text-ink">Política editorial</h1>
+      <div class="mt-6 space-y-4 text-sm leading-relaxed text-ink-muted sm:text-base">
+        <AnswerFirst summary="Os textos de amamentação deste site são informativos, assinados pela Dra. Guaciara Fornaciari (CRFa 2-6112-6) e revisados com fontes oficiais. Eles não substituem a consulta com o pediatra, o obstetra ou a avaliação presencial." />
+
+        <h2 class="pt-3 text-xl font-semibold text-ink">Quem escreve</h2>
+        <p>
+          A responsável técnica é {siteConfig.professionalName}, {siteConfig.crfa}, fonoaudióloga
+          formada pela PUC-Campinas em 2004. A página
+          <a href="/sobre-dra-guaciara/" class="font-semibold text-clay underline">Sobre a Dra. Guaciara</a>
+          reúne formação e registro. Não usamos o título “especialista” sem título registrado no CFFa.
+        </p>
+
+        <h2 class="pt-3 text-xl font-semibold text-ink">O que este site afirma</h2>
+        <p>
+          Os artigos e as páginas clínicas explicam sinais, cuidados e o que a avaliação fonoaudiológica
+          observa. Sempre que houver dado clínico, citamos fonte conferível, em geral Ministério da Saúde,
+          Organização Mundial da Saúde, Sociedade Brasileira de Pediatria, notas técnicas oficiais ou a lei.
+        </p>
+
+        <h2 class="pt-3 text-xl font-semibold text-ink">O que este site não faz</h2>
+        <ul class="list-disc space-y-2 pl-6">
+          <li>Não faz diagnóstico pelo site, pelo WhatsApp ou pelas IAs.</li>
+          <li>Não promete resultado clínico, cura ou número fixo de sessões.</li>
+          <li>Não inventa estudo, DOI, curso ou data de revisão.</li>
+          <li>Não declara nota própria de avaliações no schema. As notas ficam na ficha pública do Google.</li>
+        </ul>
+
+        <h2 class="pt-3 text-xl font-semibold text-ink">Revisão e correção</h2>
+        <p>
+          A data de atualização só muda quando o texto é revisado de verdade, por exemplo ao incluir
+          fontes ou corrigir uma informação. Se encontrar erro, escreva para {siteConfig.email}.
+        </p>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

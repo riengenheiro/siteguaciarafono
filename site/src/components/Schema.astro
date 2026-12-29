@@ -1,8 +1,10 @@
 ---
 import { siteConfig } from "../data/site";
 import { serviceCatalog } from "../data/seo";
+import { fotoOgPath, resolveFoto } from "../data/fotos";
 import type { BreadcrumbItem } from "./Breadcrumbs.astro";
 import type { FaqItem } from "./FaqSection.astro";
+import type { Fonte } from "../data/fontes";
 
 interface ArticleData {
   headline: string;
@@ -10,6 +12,8 @@ interface ArticleData {
   datePublished: string;
   dateModified?: string;
   url: string;
+  image?: string;
+  citations?: Fonte[];
 }
 
 interface ServiceData {
@@ -29,7 +33,16 @@ interface Props {
 
 const { pageTitle, pageDescription, pageUrl, breadcrumbs, faqs, article, service } = Astro.props;
 const baseUrl = siteConfig.domain;
-const imageUrl = `${baseUrl}/og-default.png`;
+
+function absoluteUrl(pathOrUrl: string): string {
+  if (pathOrUrl.startsWith("http")) return pathOrUrl;
+  return `${baseUrl}${pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`}`;
+}
+
+const ogImagePath = fotoOgPath();
+const imageUrl = absoluteUrl(ogImagePath.startsWith("http") || ogImagePath.startsWith("/") ? ogImagePath : `/${ogImagePath}`);
+const personPhoto = resolveFoto("retrato-dra").image;
+const personImageUrl = personPhoto ? absoluteUrl(personPhoto.src) : imageUrl;
 
 const graph: Record<string, unknown>[] = [
   {
@@ -123,6 +136,7 @@ const graph: Record<string, unknown>[] = [
     description:
       "Fonoaudióloga pela PUC-Campinas (2004, CRFa 2-6112-6) com mais de 20 anos de clínica e atuação em amamentação, sucção neonatal e Teste da Linguinha em Campinas.",
     jobTitle: "Fonoaudióloga",
+    image: personImageUrl,
     identifier: siteConfig.crfa,
     worksFor: { "@id": `${baseUrl}/#clinic` },
     alumniOf: {
@@ -204,18 +218,28 @@ if (faqs && faqs.length > 0) {
 }
 
 if (article) {
+  const articleImage = article.image ? absoluteUrl(article.image) : imageUrl;
   graph.push({
     "@type": ["Article", "BlogPosting"],
     "@id": `${pageUrl}#article`,
     headline: article.headline,
     description: article.description,
-    image: imageUrl,
+    image: articleImage,
     inLanguage: "pt-BR",
     datePublished: article.datePublished,
     dateModified: article.dateModified ?? article.datePublished,
     mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
     author: { "@id": `${baseUrl}/#person` },
     publisher: { "@id": `${baseUrl}/#clinic` },
+    ...(article.citations && article.citations.length > 0
+      ? {
+          citation: article.citations.map((fonte) => ({
+            "@type": "CreativeWork",
+            name: fonte.title,
+            url: fonte.url,
+          })),
+        }
+      : {}),
   });
 }
 

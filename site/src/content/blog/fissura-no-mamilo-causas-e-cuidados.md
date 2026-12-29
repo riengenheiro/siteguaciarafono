@@ -22,13 +22,13 @@ references:
 
 Os machucados no mamilo estão entre os motivos importantes de desmame precoce. São comuns, mas não são normais: pedem intervenção. Quando o mamilo é comprimido a cada mamada, o trauma se repete sobre o mesmo tecido.
 
-## Causas mais frequentes
+## Por que a fissura no mamilo aparece?
 
 - **Pega rasa:** comum quando a mama está muito cheia e a aréola fica tensa.
 - **Posição inadequada:** o bebê começa bem, mas escorrega para a ponta do mamilo por falta de apoio.
 - **Dificuldade oral do bebê:** como disfunção de sucção ou frênulo lingual curto.
 
-## Como prevenir
+## Como prevenir a fissura no mamilo?
 
 - Cuide da posição e da [pega](/blog/pega-correta-amamentacao-guia-pratico/) em todas as mamadas.
 - Mantenha os mamilos secos e troque os absorventes de seio quando molharem.
@@ -37,7 +37,7 @@ Os machucados no mamilo estão entre os motivos importantes de desmame precoce. 
 - Para interromper a mamada, coloque o dedo mínimo limpo no canto da boca do bebê.
 - Evite protetores (intermediários) de mamilo: eles podem causar o próprio trauma.
 
-## Se a fissura já apareceu
+## O que fazer se a fissura já apareceu?
 
 - Enxágue o mamilo com água limpa após cada mamada, para evitar infecção.
 - Comece pela mama menos machucada e varie as posições.

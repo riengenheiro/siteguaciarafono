@@ -33,17 +33,17 @@ Segundo o Ministério da Saúde, a causa mais comum de dor são lesões no mamil
 6. **Mama muito cheia (ingurgitamento):** a aréola fica tensa e o bebê não consegue abocanhar.
 7. **Bicos artificiais, protetores de mamilo, bombas mal ajustadas ou cremes que irritam a pele.**
 
-## O que ajuda até a avaliação
+## O que ajuda até a avaliação?
 
 - Comece a mamada pela mama menos dolorida.
 - Retire um pouco de leite antes, para o bebê não precisar sugar tão forte no início.
 - Varie as posições, para mudar o ponto de pressão.
 - Não precisa encurtar as mamadas: limitar o tempo não previne nem trata as lesões.
 
-## Quando procurar o médico
+## Quando procurar o médico?
 
 Mama vermelha, quente e dolorida, febre, calafrios ou mal-estar podem indicar mastite. Dor em queimação ou em agulhadas que continua depois da mamada pode ter relação com infecção por fungo. Nesses casos, procure atendimento médico sem esperar.
 
-## O que a avaliação fonoaudiológica observa
+## O que a avaliação fonoaudiológica observa?
 
 Com a **Guaciara Fonoaudióloga**, em Campinas, a avaliação não olha só a boca: observa o **bebê por inteiro**, a postura da mãe, os reflexos orais, o movimento da língua e a transferência de leite durante a mamada. Quando for útil, a família recebe um relatório para conversar com o pediatra ou o odontopediatra.

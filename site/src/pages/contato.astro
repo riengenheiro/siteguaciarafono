@@ -6,6 +6,7 @@ import ReembolsoInfo from "../components/ReembolsoInfo.astro";
 import MapEmbed from "../components/MapEmbed.astro";
 import PhotoFrame from "../components/PhotoFrame.astro";
 import TrustStrip from "../components/TrustStrip.astro";
+import AnswerFirst from "../components/AnswerFirst.astro";
 import { addressLine, siteConfig } from "../data/site";
 
 const breadcrumbs = [
@@ -32,6 +33,7 @@ const breadcrumbs = [
       </div>
       <PhotoFrame foto="retrato-dra" eager variant="arch" className="mx-auto w-full max-w-sm" />
     </div>
+    <AnswerFirst summary={`Para agendar, fale pelo WhatsApp ${siteConfig.whatsappDisplay}. ${siteConfig.hours} O atendimento presencial é em ${addressLine()}.`} />
     <div class="mt-8">
       <TrustStrip />
     </div>

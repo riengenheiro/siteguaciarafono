@@ -22,17 +22,17 @@ references:
 
 Poucas frases abalam tanto uma mãe quanto *"acho que meu leite é fraco ou insuficiente"*. Antes de concluir que o corpo não produz, vale entender como a produção funciona.
 
-## A lei da oferta e da demanda
+## Como funciona a produção de leite?
 
 Nos primeiros dias, os hormônios comandam a produção, e a "descida do leite" costuma ocorrer até o terceiro ou quarto dia. Depois disso, a produção depende principalmente do esvaziamento da mama: quantas vezes o bebê mama e com que eficiência retira o leite.
 
-## Nem todo choro é falta de leite
+## Todo choro significa pouco leite?
 
 Mamar de 8 a 12 vezes por dia, sem horário fixo, é um comportamento esperado em quem mama só no peito nos primeiros meses. Choro e mamadas frequentes, sozinhos, não provam que o leite é pouco.
 
 Sinais indiretos que merecem atenção: urinar menos de 6 a 8 vezes por dia, evacuar pouco, com fezes secas, ficar muito tempo no peito sem saciar e, principalmente, **não ganhar peso** no acompanhamento com o pediatra.
 
-## O que costuma atrapalhar o esvaziamento
+## O que atrapalha o esvaziamento da mama?
 
 - Pega inadequada, a principal causa de retirada ineficiente.
 - Mamadas curtas, espaçadas ou com horários marcados, e ausência de mamadas à noite.
@@ -41,7 +41,7 @@ Sinais indiretos que merecem atenção: urinar menos de 6 a 8 vezes por dia, eva
 
 Há também causas do bebê (como frênulo lingual curto ou sucção alterada) e da mãe (como alterações hormonais, alguns medicamentos ou cirurgia nas mamas), que pedem investigação.
 
-## O que ajuda a aumentar a produção
+## O que ajuda a aumentar a produção de leite?
 
 - Melhorar a posição e a pega.
 - Aumentar a frequência das mamadas e oferecer as duas mamas.

@@ -1,6 +1,7 @@
 ---
 import ServicePageLayout from "../layouts/ServicePageLayout.astro";
 import type { FaqItem } from "../components/FaqSection.astro";
+import { fontesMamas } from "../data/fontes";
 
 const faqs: FaqItem[] = [
   {
@@ -29,8 +30,9 @@ const faqs: FaqItem[] = [
   waOrigem="consultoria-amamentacao"
   waMessage="Olá! Vi a página de Consultoria em Amamentação em Campinas e gostaria de verificar horários disponíveis."
   foto="mama-pega"
+  fontes={fontesMamas}
 >
-  <h2 class="text-2xl font-semibold text-ink">Quando procurar a consultoria</h2>
+  <h2 class="text-2xl font-semibold text-ink">Quando procurar a consultoria?</h2>
   <p>
     Vale agendar se a mamada dói durante o tempo todo, se há fissura, estalos, engasgos, mamadas
     que não terminam ou preocupação com o ganho de peso. Gestantes no terceiro trimestre também
@@ -39,14 +41,14 @@ const faqs: FaqItem[] = [
     <a href="/fonoaudiologa-amamentacao-campinas/" class="font-semibold text-clay underline">fonoaudióloga para amamentação em Campinas</a>.
   </p>
 
-  <h2 class="text-2xl font-semibold text-ink">O que é avaliado</h2>
+  <h2 class="text-2xl font-semibold text-ink">O que é avaliado na consultoria?</h2>
   <p>
     Observamos uma mamada real: postura da mãe e do bebê, abertura da boca, selamento labial,
     movimento da língua, ritmo de sucção e sinais de transferência de leite. Quando o quadro pede,
     a avaliação do frênulo lingual entra na mesma consulta.
   </p>
 
-  <h2 class="text-2xl font-semibold text-ink">O que resolvemos na consultoria de amamentação</h2>
+  <h2 class="text-2xl font-semibold text-ink">O que a consultoria de amamentação resolve?</h2>
   <ul class="list-disc space-y-2 pl-6">
     <li>Ajuste fino da pega profunda e posicionamento confortável para mãe e bebê;</li>
     <li>Prevenção e manejo de fissuras mamilares, ingurgitamento e desconfortos na mama;</li>
@@ -58,7 +60,7 @@ const faqs: FaqItem[] = [
     família saia segura de cada próximo passo em casa.
   </p>
 
-  <h2 class="text-2xl font-semibold text-ink">Depois da consulta</h2>
+  <h2 class="text-2xl font-semibold text-ink">O que acontece depois da consulta?</h2>
   <p>
     A família sai com orientações para as mamadas seguintes e, quando fizer diferença para o
     pediatra ou o odontopediatra, com relatório fonoaudiológico. Se uma única avaliação já

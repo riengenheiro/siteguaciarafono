@@ -26,14 +26,14 @@ references:
 
 O fim da licença-maternidade costuma gerar apreensão: como manter a produção e garantir que o bebê receba o leite com o pai, os avós ou na escola?
 
-## Antes do retorno
+## O que organizar antes de voltar ao trabalho?
 
 - Mantenha a amamentação em livre demanda enquanto estiver em casa.
 - Informe-se sobre privacidade, horários e freezer no trabalho, e se há sala de apoio à amamentação na empresa ou na unidade de saúde.
 - Pratique a ordenha, manual ou com bomba.
 - Treine quem vai cuidar do bebê a oferecer o leite.
 
-## Como retirar o leite com higiene
+## Como retirar o leite com higiene?
 
 1. Tire anéis e relógio, cubra os cabelos e use máscara ou pano limpo sobre a boca.
 2. Lave mãos e antebraços com água e sabão. Nas mamas, use só água.
@@ -44,20 +44,20 @@ O fim da licença-maternidade costuma gerar apreensão: como manter a produção
 
 A ordenha não deve doer. Com bomba, o tamanho do funil influencia o conforto e o rendimento.
 
-## Como armazenar
+## Como armazenar o leite ordenhado?
 
 - Anote no frasco o nome, a data e a hora da primeira coleta.
 - **Geladeira:** até 12 horas. **Freezer ou congelador:** até 15 dias, congelando logo após a retirada.
 - Deixe um espaço livre de dois dedos no frasco. Se juntar coletas, a validade conta da primeira.
 - Para doar, o leite deve ficar congelado por no máximo 10 dias até chegar ao banco de leite.
 
-## Como descongelar e oferecer
+## Como descongelar e oferecer o leite?
 
 - Aqueça em banho-maria com o fogo desligado. Nunca use micro-ondas nem ferva.
 - Depois de descongelado, mantenha refrigerado e use em até 12 horas.
 - Descarte o que sobrar do que foi oferecido.
 
-## Depois do retorno
+## Como manter a amamentação depois do retorno?
 
 Amamente antes de sair, ao voltar e à noite, quantas vezes o bebê quiser. No trabalho, retire o leite com regularidade para evitar a mama muito cheia e manter a produção.
 

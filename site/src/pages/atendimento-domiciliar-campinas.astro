@@ -1,6 +1,7 @@
 ---
 import ServicePageLayout from "../layouts/ServicePageLayout.astro";
 import type { FaqItem } from "../components/FaqSection.astro";
+import { fonteCab23 } from "../data/fontes";
 
 const faqs: FaqItem[] = [
   {
@@ -24,14 +25,15 @@ const faqs: FaqItem[] = [
   waOrigem="domiciliar-amamentacao"
   waMessage="Olá! Gostaria de verificar a disponibilidade de atendimento domiciliar em amamentação em Campinas."
   foto="mama-recem-nascido"
+  fontes={[fonteCab23]}
 >
-  <h2 class="text-2xl font-semibold text-ink">Vantagens da avaliação no ambiente da família</h2>
+  <h2 class="text-2xl font-semibold text-ink">Por que avaliar a mamada em casa?</h2>
   <p>
     Nos primeiros dias após o parto, deslocar-se com um recém-nascido pode ser desgastante. Na
     visita domiciliar, ajustamos o posicionamento utilizando as próprias poltronas, almofadas e
     rotina da casa.
   </p>
-  <h2 class="text-2xl font-semibold text-ink">Regiões e dinâmica da visita</h2>
+  <h2 class="text-2xl font-semibold text-ink">Como funciona a visita domiciliar?</h2>
   <p>
     A visita é combinada para Campinas e, conforme a agenda, para cidades da Região Metropolitana.
     A disponibilidade do bairro é confirmada no WhatsApp antes do agendamento. Na casa, a consulta

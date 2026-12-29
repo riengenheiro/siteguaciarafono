@@ -26,11 +26,18 @@ references:
 
 Sugar exige energia, sobretudo de bebês sonolentos, com icterícia, nascidos um pouco antes do tempo ou com dificuldades orais. Quando a pega é rasa ou a língua se move mal, o bebê pode se esforçar muito, retirar pouco e "desligar". Pouco depois, acorda com fome.
 
-## Sobre a perda de peso nos primeiros dias
+| Observação | Sono de saciedade | Sono de cansaço |
+| --- | --- | --- |
+| Depois da mamada | Relaxa e solta o peito | Dorme cedo, ainda inquieto |
+| Deglutição | Visível ou audível | Poucas deglutições |
+| Intervalo | Volta a pedir no ritmo dele | Acorda logo, com fome |
+| Peso | Evolui no acompanhamento | Não evolui como esperado |
+
+## A perda de peso nos primeiros dias é esperada?
 
 Quase todo recém-nascido perde peso logo após nascer. Segundo a Sociedade Brasileira de Pediatria, perdas entre 8% e 10% pedem avaliação cuidadosa da amamentação, e acima de 10% precisam ser examinadas com atenção. O número não deve ser lido sozinho: o pediatra considera o estado geral, as fraldas e a mamada.
 
-## Sinais de que pode estar recebendo pouco leite
+## Quais sinais mostram que o bebê pode estar recebendo pouco leite?
 
 - Menos de quatro evacuações no quarto dia de vida, ou ainda mecônio (fezes escuras) no quinto dia.
 - Depois que o leite desce, urinar menos de 6 a 8 vezes por dia.
@@ -38,11 +45,11 @@ Quase todo recém-nascido perde peso logo após nascer. Segundo a Sociedade Bras
 
 **Bebê muito mole, difícil de acordar, sugando fraco ou com sinais de desidratação precisa de atendimento médico imediato.**
 
-## O que ajuda na mamada
+## O que ajuda na mamada do bebê sonolento?
 
 O Ministério da Saúde orienta, para o bebê sonolento ou que suga sem vigor: trocar de mama algumas vezes, oferecer as duas, massagear a mama durante a mamada e ordenhar o leite que sobrar. Se for preciso complementar, a primeira opção é o leite da própria mãe, oferecido em copinho ou colher, com orientação do pediatra.
 
-## O que avaliamos
+## O que a avaliação observa?
 
 1. Ritmo e quantidade de deglutições durante a mamada.
 2. Vigor da sucção, vedamento dos lábios e estabilidade da mandíbula.

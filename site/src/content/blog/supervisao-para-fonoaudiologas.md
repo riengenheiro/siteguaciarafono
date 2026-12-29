@@ -3,6 +3,7 @@ title: "Supervisão para fonoaudiólogas na amamentação"
 seoTitle: "Supervisão para fonoaudiólogas | Guaciara"
 description: "Supervisão para fonoaudiólogas em amamentação: discussão de casos, avaliação da mamada, frênulo lingual e conduta com a equipe de saúde."
 pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
 category: "Mentoria e Supervisão"
 draft: false
 answerFirst: "A supervisão para fonoaudiólogas discute casos de amamentação com foco na avaliação funcional do bebê, na mamada e no diálogo com a equipe. É supervisão clínica, não um atendimento da família no lugar da profissional que já acompanha o caso."
@@ -12,6 +13,11 @@ faqs:
     answer: "Pode valer quando a dúvida é o que foi observado na mamada e como descrever a função. A supervisão não emite o laudo no lugar da fonoaudióloga responsável pelo atendimento."
   - question: "A supervisão pode ser online?"
     answer: "A conversa sobre o caso pode ser combinada à distância. Exame do bebê, quando necessário, continua presencial com a profissional que atende a família."
+references:
+  - title: "Conselho Federal de Fonoaudiologia"
+    url: "https://fonoaudiologia.org.br/"
+  - title: "Ministério da Saúde. Aleitamento materno e alimentação complementar. Cadernos de Atenção Básica nº 23 (2015)"
+    url: "https://bvsms.saude.gov.br/bvs/publicacoes/saude_crianca_aleitamento_materno_cab23.pdf"
 ---
 
 A supervisão para fonoaudiólogas é o espaço para revisar um atendimento de amamentação com outra clínica. O centro é o raciocínio: o que a mamada mostrou, o que ainda falta ver e o que dizer à família e ao médico.

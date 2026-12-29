@@ -76,4 +76,26 @@
   .curve-divider {
     line-height: 0;
   }
+
+  .prose-content table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+
+  .prose-content th,
+  .prose-content td {
+    border: 1px solid var(--color-sand);
+    padding: 0.65rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .prose-content th {
+    background: var(--color-blush-soft);
+    color: var(--color-ink);
+    font-weight: 600;
+  }
 }

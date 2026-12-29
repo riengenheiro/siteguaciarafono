@@ -1,6 +1,7 @@
 ---
 import ServicePageLayout from "../layouts/ServicePageLayout.astro";
 import type { FaqItem } from "../components/FaqSection.astro";
+import { fonteCab23, fonteWhoAmamentacao } from "../data/fontes";
 
 const faqs: FaqItem[] = [
   {
@@ -24,14 +25,15 @@ const faqs: FaqItem[] = [
   waOrigem="pre-natal-amamentacao"
   waMessage="Olá! Estou gestante e gostaria de agendar uma consulta pré-natal de amamentação em Campinas."
   foto="gestante"
+  fontes={[fonteCab23, fonteWhoAmamentacao]}
 >
-  <h2 class="text-2xl font-semibold text-ink">Quando fazer a consulta</h2>
+  <h2 class="text-2xl font-semibold text-ink">Quando fazer a consulta pré-natal de amamentação?</h2>
   <p>
     O melhor momento costuma ser entre 28 e 36 semanas. Ainda dá tempo de treinar posição, combinar
     a rede de apoio e chegar à maternidade sabendo o que observar nas primeiras horas.
   </p>
 
-  <h2 class="text-2xl font-semibold text-ink">O que a família aprende na gestação</h2>
+  <h2 class="text-2xl font-semibold text-ink">O que a família aprende na gestação?</h2>
   <p>
     A consulta mostra como reconhecer uma pega profunda, o que é esperado nas primeiras 72 horas e
     em que momento pedir avaliação depois da alta. A gestante e o acompanhante saem com um roteiro

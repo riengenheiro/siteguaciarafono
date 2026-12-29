@@ -8,9 +8,11 @@ import FaqSection, { type FaqItem } from "../components/FaqSection.astro";
 import PhotoFrame from "../components/PhotoFrame.astro";
 import TrustStrip from "../components/TrustStrip.astro";
 import RelatedLinks from "../components/RelatedLinks.astro";
+import FontesSection from "../components/FontesSection.astro";
 import { siteConfig } from "../data/site";
 import { relatedByPath } from "../data/seo";
 import { serviceFotoKey, type FotoKey } from "../data/fotos";
+import type { Fonte } from "../data/fontes";
 
 interface Props {
   title: string;
@@ -25,6 +27,7 @@ interface Props {
   waLabel?: string;
   showReembolso?: boolean;
   foto?: FotoKey;
+  fontes?: Fonte[];
 }
 
 const {
@@ -40,6 +43,7 @@ const {
   waLabel = "Agendar pelo WhatsApp",
   showReembolso = true,
   foto,
+  fontes = [],
 } = Astro.props;
 
 const fotoKey = foto ?? serviceFotoKey(waOrigem);
@@ -104,6 +108,8 @@ const related = relatedByPath[Astro.url.pathname] ?? [];
         <ReembolsoInfo />
       </div>
     )}
+
+    {fontes.length > 0 && <FontesSection items={fontes} />}
 
     {faqs.length > 0 && <FaqSection items={faqs} />}
 

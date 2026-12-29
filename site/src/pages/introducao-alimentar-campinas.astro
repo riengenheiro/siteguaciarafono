@@ -3,6 +3,7 @@ import ServicePageLayout from "../layouts/ServicePageLayout.astro";
 import PhotoFrame from "../components/PhotoFrame.astro";
 import type { FaqItem } from "../components/FaqSection.astro";
 import type { FotoKey } from "../data/fotos";
+import { fonteCab23, fonteWhoAlimentacao } from "../data/fontes";
 
 const galeria: FotoKey[] = [
   "ia-pao",
@@ -37,20 +38,21 @@ const faqs: FaqItem[] = [
   waOrigem="introducao-alimentar"
   waMessage="Olá! Gostaria de agendar orientação fonoaudiológica para introdução alimentar em Campinas."
   foto="introducao-alimentar"
+  fontes={[fonteCab23, fonteWhoAlimentacao]}
 >
-  <h2 class="text-2xl font-semibold text-ink">Continuidade do cuidado após a amamentação</h2>
+  <h2 class="text-2xl font-semibold text-ink">Como a introdução alimentar continua o cuidado da amamentação?</h2>
   <p>
     O mesmo olhar integral que acompanha o bebê nas primeiras mamadas apoia a família por volta dos
     6 meses, observando postura, sinais de prontidão, reflexo de gag versus engasgo e evolução da
     mastigação.
   </p>
-  <h2 class="text-2xl font-semibold text-ink">Sinais de prontidão e mastigação</h2>
+  <h2 class="text-2xl font-semibold text-ink">Quais sinais de prontidão e mastigação observar?</h2>
   <p>
     A família costuma chegar com dúvidas sobre sentar com pouco apoio, interesse pela comida,
     engasgos, recusa de texturas ou seletividade. A orientação acompanha mastigação, deglutição e
     a transição, sem pressa e em diálogo com o pediatra.
   </p>
-  <h2 class="text-2xl font-semibold text-ink">Bebês na introdução alimentar</h2>
+  <h2 class="text-2xl font-semibold text-ink">Como é a introdução alimentar no dia a dia?</h2>
   <p>
     Estas fotos mostram bebês explorando alimentos com as mãos, no cadeirão e no ritmo de cada
     família. Elas ilustram o momento da transição e não substituem a avaliação individual.

@@ -50,10 +50,12 @@ O projeto na Cloudflare se chama `guaciara-instituto`. Na Cloudflare, não ative
 INDEXNOW_HOST=amamentacao.doutoraescola.com.br npm run indexnow
 ```
 
-7. Colocar o site novo no campo Website da ficha atual do Google Maps, sem criar ficha nova.
+7. Colocar o site `https://amamentacao.doutoraescola.com.br/` no campo Website da ficha atual do Google Maps, sem criar ficha nova. Não alterar endereço, CEP, horário nem nome da ficha agora: a mudança de consultório vem em breve e esses campos entram numa atualização única no dia da troca.
 8. Preencher `ga4Id` e `clarityId` em `src/data/site.ts` quando as contas existirem. Sem esses IDs, o site continua indexável; só a medição fica desligada.
-9. Atualizar Doctoralia, Bing Places, Apple Business Connect, Foursquare e Waze com o mesmo nome, endereço, telefone e site. O perfil atual da Doctoralia ainda mostra outro endereço e não deve ser ligado no `sameAs` até essa correção.
+9. Não atualizar endereço, CEP nem telefone na Doctoralia, Bing Places, Apple Business Connect, Foursquare ou Waze agora. A Doctoralia continua fora do `sameAs` até o endereço coincidir, depois da mudança.
 10. Não usar o canal Doutora Escola como perfil da fonoaudióloga de amamentação.
+11. No domínio canônico, baixar o cache de `/robots.txt` para perto de 60 segundos. O `pages.dev` já entrega `max-age=60`; o host publicado ainda pode sair com 4 horas por regra de cache da Cloudflare.
+12. No Instagram `@fono.campinas` e no Facebook, colocar o site novo.
 
 ## Dados que ainda dependem de confirmação humana
 

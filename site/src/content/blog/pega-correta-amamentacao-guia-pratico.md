@@ -22,7 +22,7 @@ references:
 
 Uma boa pega ajuda o bebê a retirar o leite com eficiência e protege o mamilo. Segundo o Ministério da Saúde, a pega inadequada dificulta o esvaziamento da mama, pode reduzir a produção de leite e machucar os mamilos.
 
-## Primeiro, a posição
+## Como posicionar o bebê na mamada?
 
 A Organização Mundial da Saúde destaca quatro pontos para o posicionamento:
 
@@ -33,7 +33,7 @@ A Organização Mundial da Saúde destaca quatro pontos para o posicionamento:
 
 A mãe também precisa estar confortável, relaxada e apoiada. Se segurar a mama, deixe a aréola livre, com a mão em formato de "C", e evite os dedos em "tesoura". É o bebê que vai até a mama, e não a mama que vai até o bebê.
 
-## Sinais de uma pega adequada
+## Quais são os sinais de uma pega adequada?
 
 - Mais aréola visível **acima** da boca do que abaixo.
 - **Boca bem aberta** antes e durante a mamada.
@@ -41,7 +41,7 @@ A mãe também precisa estar confortável, relaxada e apoiada. Se segurar a mama
 - **Queixo tocando a mama** e narinas livres.
 - Mandíbula em movimento e deglutição que se vê ou se ouve.
 
-## Sinais de alerta durante a mamada
+## Quais sinais de alerta aparecem durante a mamada?
 
 - Bochechas encovadas a cada sucção.
 - Estalos ou ruídos da língua.
@@ -49,7 +49,15 @@ A mãe também precisa estar confortável, relaxada e apoiada. Se segurar a mama
 - Mamilo achatado, esbranquiçado ou com estrias vermelhas quando o bebê solta.
 - Dor para amamentar.
 
-## Duas dicas práticas
+| Observação | Pega adequada | Sinal de alerta |
+| --- | --- | --- |
+| Boca | Bem aberta | Pouco aberta, só no mamilo |
+| Lábios | Virados para fora | Virados para dentro |
+| Queixo | Encosta na mama | Afastado da mama |
+| Som | Deglutição visível ou audível | Estalo ou perda de vácuo |
+| Mamilo ao soltar | Redondo | Achatado, branco ou com estria |
+
+## Quais dicas ajudam na mamada?
 
 **Mama muito cheia:** a aréola dura dificulta a pega. Retire manualmente um pouco de leite antes de oferecer o peito.
 

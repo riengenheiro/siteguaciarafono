@@ -1,0 +1,30 @@
+---
+import PhotoFrame from "./PhotoFrame.astro";
+import { siteConfig } from "../data/site";
+
+interface Props {
+  dateLabel: string;
+  dateValue: string;
+}
+
+const { dateLabel, dateValue } = Astro.props;
+---
+
+<div class="mt-4 flex items-start gap-3">
+  <PhotoFrame
+    foto="retrato-dra"
+    variant="soft"
+    className="h-14 w-14 shrink-0 overflow-hidden rounded-full"
+  />
+  <div>
+    <p class="text-sm font-semibold text-ink">
+      <a href="/sobre-dra-guaciara/" class="text-clay underline">{siteConfig.shortName}</a>
+      ({siteConfig.crfa})
+    </p>
+    <p class="mt-1 text-sm leading-relaxed text-ink-muted">
+      Fonoaudióloga formada pela PUC-Campinas em 2004, com mais de 20 anos de clínica em Campinas.
+      Atua em amamentação, sucção neonatal e Teste da Linguinha.
+    </p>
+    <p class="mt-1 text-xs text-ink-muted">{dateLabel} {dateValue}</p>
+  </div>
+</div>

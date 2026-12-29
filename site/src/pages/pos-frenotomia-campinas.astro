@@ -1,6 +1,7 @@
 ---
 import ServicePageLayout from "../layouts/ServicePageLayout.astro";
 import type { FaqItem } from "../components/FaqSection.astro";
+import { fontesLinguaPresa } from "../data/fontes";
 
 const faqs: FaqItem[] = [
   {
@@ -24,15 +25,16 @@ const faqs: FaqItem[] = [
   waOrigem="pos-frenotomia"
   waMessage="Olá! Meu bebê fez ou vai fazer frenotomia e gostaria de agendar acompanhamento fonoaudiológico em Campinas."
   foto="freio-lingua"
+  fontes={fontesLinguaPresa}
 >
-  <h2 class="text-2xl font-semibold text-ink">Antes e depois da frenotomia</h2>
+  <h2 class="text-2xl font-semibold text-ink">O que muda antes e depois da frenotomia?</h2>
   <p>
     A ilustração compara o freio lingual restrito com a língua mais livre depois da liberação. Ela
     ajuda a visualizar a diferença anatômica e não substitui a avaliação da mamada, porque a
     função da língua durante a sucção também precisa ser observada.
   </p>
 
-  <h2 class="text-2xl font-semibold text-ink">Reabilitação da sucção</h2>
+  <h2 class="text-2xl font-semibold text-ink">Como é a reabilitação da sucção?</h2>
   <p>
     A liberação do frênulo muda a anatomia. O bebê ainda pode repetir o padrão antigo: pega rasa,
     cansaço rápido ou língua que não sobe o bastante para ordenhar. Na consulta, observamos a
@@ -45,7 +47,7 @@ const faqs: FaqItem[] = [
     número fixo de sessões: a indicação depende do que a mamada mostra.
   </p>
 
-  <h2 class="text-2xl font-semibold text-ink">Parceria com pediatra e odontopediatra</h2>
+  <h2 class="text-2xl font-semibold text-ink">Como funciona a parceria com pediatra e odontopediatra?</h2>
   <p>
     O procedimento em si é do cirurgião-dentista ou do médico. A fonoaudiologia entra antes, com
     laudo funcional da mamada, e depois, com a reabilitação. O relatório descreve o que foi

@@ -4,7 +4,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
-const SITE_UPDATED = '2026-12-17T12:00:00.000Z';
+const SITE_UPDATED = '2026-12-29T12:00:00.000Z';
 
 function blogLastmod(slug) {
   const file = path.resolve(`./src/content/blog/${slug}.md`);
@@ -50,7 +50,11 @@ export default defineConfig({
         } else if (pathname.startsWith('/blog/') && pathname !== '/blog/') {
           item.priority = 0.7;
           item.changefreq = 'monthly';
-        } else if (pathname === '/politica-de-privacidade/' || pathname === '/termos-de-uso/') {
+        } else if (
+          pathname === '/politica-de-privacidade/' ||
+          pathname === '/termos-de-uso/' ||
+          pathname === '/politica-editorial/'
+        ) {
           item.priority = 0.3;
           item.changefreq = 'yearly';
         } else {

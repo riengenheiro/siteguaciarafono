@@ -1,6 +1,7 @@
 ---
 import ServicePageLayout from "../layouts/ServicePageLayout.astro";
 import type { FaqItem } from "../components/FaqSection.astro";
+import { fonteCab23 } from "../data/fontes";
 
 const faqs: FaqItem[] = [
   {
@@ -29,8 +30,9 @@ const faqs: FaqItem[] = [
   waOrigem="atendimento-online"
   waMessage="Olá! Gostaria de saber se o meu caso pode ser orientado no atendimento online de amamentação."
   foto="atendimento-online"
+  fontes={[fonteCab23]}
 >
-  <h2 class="text-2xl font-semibold text-ink">Quando o online ajuda</h2>
+  <h2 class="text-2xl font-semibold text-ink">Quando o atendimento online ajuda?</h2>
   <p>
     O vídeo serve quando a família precisa de orientação e consegue mostrar a mamada com luz boa.
     Preparo da gestante, revisão depois de uma consulta presencial e a rotina de ordenha na volta
@@ -42,7 +44,7 @@ const faqs: FaqItem[] = [
     <li>Organização da ordenha e da rotina na volta ao trabalho.</li>
   </ul>
 
-  <h2 class="text-2xl font-semibold text-ink">Quando a consulta precisa ser presencial</h2>
+  <h2 class="text-2xl font-semibold text-ink">Quando a consulta precisa ser presencial?</h2>
   <p>
     Se há fissura, dor que não cede, engasgos, suspeita de língua presa ou bebê nos primeiros dias
     com dificuldade na mamada, a avaliação é no consultório do Parque São Quirino ou em domicílio,

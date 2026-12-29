@@ -3,6 +3,7 @@ title: "Mentoria para consultoras de amamentação"
 seoTitle: "Mentoria para consultoras de amamentação | Guaciara"
 description: "Mentoria para consultoras de amamentação: raciocínio clínico, registro do atendimento e conversa com a rede de saúde, com a Dra. Guaciara."
 pubDate: "2026-12-29"
+updatedDate: "2026-12-29"
 category: "Mentoria e Supervisão"
 draft: false
 answerFirst: "A mentoria para consultoras de amamentação acompanha a profissional que já atende famílias e quer mais segurança no raciocínio clínico, no registro do caso e no diálogo com pediatra, fonoaudióloga ou banco de leite. É uma troca baseada na experiência clínica, não um curso de formação nem um atendimento à família no lugar da consultora."
@@ -12,6 +13,11 @@ faqs:
     answer: "Sim. O início costuma pedir ajuda para organizar a primeira conversa, a observação da mamada e o que registrar. A mentoria não substitui o curso de formação da consultora."
   - question: "A mentoria inclui discussão de um caso específico?"
     answer: "Pode incluir. Quando o foco passa a ser um atendimento concreto, a conversa se aproxima da supervisão para consultoras, com hipóteses, limites e próximo passo."
+references:
+  - title: "Conselho Federal de Fonoaudiologia"
+    url: "https://fonoaudiologia.org.br/"
+  - title: "Ministério da Saúde. Aleitamento materno e alimentação complementar. Cadernos de Atenção Básica nº 23 (2015)"
+    url: "https://bvsms.saude.gov.br/bvs/publicacoes/saude_crianca_aleitamento_materno_cab23.pdf"
 ---
 
 A consultora de amamentação, também chamada de consultora de lactação, acompanha a família no manejo da mamada, na pega e na rotina do aleitamento. Depois do curso, o que mais falta costuma ser um espaço para revisar o próprio atendimento com calma.

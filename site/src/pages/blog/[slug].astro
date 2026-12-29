@@ -7,8 +7,10 @@ import WhatsAppCTA from "../../components/WhatsAppCTA.astro";
 import FaqSection from "../../components/FaqSection.astro";
 import PhotoFrame from "../../components/PhotoFrame.astro";
 import RelatedLinks from "../../components/RelatedLinks.astro";
+import AuthorByline from "../../components/AuthorByline.astro";
+import FontesSection from "../../components/FontesSection.astro";
 import { seoTitle, siteConfig } from "../../data/site";
-import { articleFotoPosition, blogFotoKey } from "../../data/fotos";
+import { articleFotoPosition, blogFotoKey, resolveFoto } from "../../data/fotos";
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog", ({ data }) => !data.draft);
@@ -28,6 +30,8 @@ const breadcrumbs = [
 ];
 
 const articleUrl = `${siteConfig.domain}/blog/${post.id}/`;
+const articleFoto = resolveFoto(blogFotoKey(post.id, post.data.category));
+const articleImage = articleFoto.image?.src;
 
 const serviceByCategory: Record<string, { href: string; label: string }> = {
   Gestação: { href: "/consulta-pre-natal-amamentacao-campinas/", label: "Consulta pré-natal de amamentação" },
@@ -63,6 +67,8 @@ const related = [
     datePublished: post.data.pubDate,
     dateModified: post.data.updatedDate ?? post.data.pubDate,
     url: articleUrl,
+    image: articleImage,
+    citations: post.data.references,
   }}
   waOrigem={`blog-${post.id}`}
   waMessage={post.data.waMessage ?? "Olá! Li um artigo no site da Guaciara Fonoaudióloga e gostaria de agendar atendimento."}
@@ -87,9 +93,10 @@ const related = [
     <h1 class="mt-3 text-3xl font-bold leading-tight text-ink sm:text-4xl">
       {post.data.title}
     </h1>
-    <p class="mt-2 text-sm text-ink-muted">
-      Por {siteConfig.shortName} ({siteConfig.crfa}) • Atualizado em {post.data.updatedDate ?? post.data.pubDate}
-    </p>
+    <AuthorByline
+      dateLabel={post.data.updatedDate ? "Atualizado em" : "Publicado em"}
+      dateValue={post.data.updatedDate ?? post.data.pubDate}
+    />
 
     <AnswerFirst summary={post.data.answerFirst} />
 
@@ -98,21 +105,7 @@ const related = [
     </div>
 
     {post.data.references && post.data.references.length > 0 && (
-      <section class="card-soft mt-10 p-6 sm:p-8">
-        <h2 class="text-xl font-semibold text-ink">Fontes</h2>
-        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-ink-muted">
-          {post.data.references.map((reference) => (
-            <li>
-              <a href={reference.url} target="_blank" rel="noopener noreferrer" class="break-words text-clay underline">
-                {reference.title}
-              </a>
-            </li>
-          ))}
-        </ul>
-        <p class="mt-3 text-xs text-ink-muted">
-          Conteúdo informativo. Não substitui a avaliação individual da mãe e do bebê.
-        </p>
-      </section>
+      <FontesSection items={post.data.references} />
     )}
 
     {post.data.faqs && post.data.faqs.length > 0 && <FaqSection items={post.data.faqs} />}

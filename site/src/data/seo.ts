@@ -1,4 +1,4 @@
-export const seoUpdated = "2026-12-17";
+export const seoUpdated = "2026-12-29";
 
 export const indexNowKey = "c83aca930c7414b8c755811a36deef8b";
 

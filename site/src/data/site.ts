@@ -75,6 +75,7 @@ export const siteConfig = {
   // Perfis pessoais já públicos. Doctoralia fica de fora até o endereço coincidir com o consultório atual.
   personSameAs: [
     "https://www.linkedin.com/in/guaciara-fornaciari-b38761213",
+    "https://www.instagram.com/fono.campinas/",
     "https://www.instagram.com/doutoraescola/",
   ],
 
