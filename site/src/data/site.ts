@@ -8,6 +8,7 @@ export const siteConfig = {
   crfa: "CRFa 2-6112-6",
   education: "Graduada em Fonoaudiologia pela PUC-Campinas (2004)",
   experienceYears: "20+",
+  personalLine: "Mãe de 3 filhos lindos • Cristã",
 
   domain: "https://amamentacao.doutoraescola.com.br",
 
