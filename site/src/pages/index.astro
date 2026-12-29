@@ -8,6 +8,7 @@ import PhotoFrame from "../components/PhotoFrame.astro";
 import TrustStrip from "../components/TrustStrip.astro";
 import CurveDivider from "../components/CurveDivider.astro";
 import { siteConfig } from "../data/site";
+import { articleFotoPosition, blogFotoKey } from "../data/fotos";
 
 const faqs: FaqItem[] = [
   {
@@ -42,8 +43,8 @@ const journey = [
   {
     step: "02",
     title: "Primeiras 72 horas",
-    desc: "Checklist da maternidade: pega, colostro e quando pedir ajuda.",
-    href: "/guia-gestantes-amamentacao/",
+    desc: "Checklist online da maternidade: pega, colostro e quando pedir ajuda.",
+    href: "/checklist-primeiras-72h/",
   },
   {
     step: "03",
@@ -57,6 +58,16 @@ const journey = [
     desc: "Continuidade na introdução alimentar e no desenvolvimento da fala.",
     href: "/introducao-alimentar-campinas/",
   },
+];
+
+const firstDays = [
+  { slug: "pega-correta-amamentacao-guia-pratico", title: "Pega correta", desc: "O que observar na boca, nos lábios e no queixo do bebê." },
+  { slug: "dor-ao-amamentar-nao-e-normal", title: "Dor ao amamentar", desc: "Quando o desconforto passa do esperado e as causas comuns." },
+  { slug: "fissura-no-mamilo-causas-e-cuidados", title: "Fissura no mamilo", desc: "Por que machuca e como evitar novas lesões." },
+  { slug: "baixa-producao-de-leite-mito-ou-transferencia", title: "Pouco leite", desc: "Como saber se o problema está na produção ou na mamada." },
+  { slug: "bebe-dorme-no-peito-nao-ganha-peso", title: "Dorme no peito e não ganha peso", desc: "Sono de saciedade ou de cansaço?" },
+  { slug: "teste-da-linguinha-campinas-como-funciona", title: "Teste da Linguinha", desc: "O que é avaliado além da aparência da língua." },
+  { slug: "volta-ao-trabalho-ordenha-e-amamentacao", title: "Volta ao trabalho", desc: "Ordenha, armazenamento e como oferecer o leite." },
 ];
 
 const mainServices = [
@@ -146,12 +157,12 @@ const mainServices = [
             message="Olá! Visitei a página inicial da Guaciara Fonoaudióloga e preciso de apoio com amamentação em Campinas."
             label="Agendar Avaliação pelo WhatsApp"
           />
-          <WhatsAppCTA
-            origem="home-gestantes-hero"
-            message="Olá! Estou gestante e gostaria de receber o Checklist gratuito das Primeiras 72h na Maternidade."
-            label="Baixar Guia para Gestantes"
-            variant="secondary"
-          />
+          <a
+            href="/guia-gestantes-amamentacao/"
+            class="inline-flex min-h-11 items-center justify-center rounded-full border border-clay/25 bg-white px-5 py-3 text-sm font-semibold text-clay transition hover:bg-blush-soft"
+          >
+            Ler o Guia para Gestantes
+          </a>
         </div>
 
       </div>
@@ -231,6 +242,49 @@ const mainServices = [
     </div>
   </section>
 
+  <section id="primeiros-dias" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-14 sm:px-6">
+    <div class="max-w-2xl">
+      <p class="text-xs font-bold uppercase tracking-wider text-clay">Primeiros dias</p>
+      <h2 class="mt-1 text-2xl font-bold text-ink sm:text-3xl">As dúvidas mais comuns sobre amamentação</h2>
+      <p class="mt-2 text-sm leading-relaxed text-ink-muted sm:text-base">
+        Escolha o que está acontecendo com vocês e leia a orientação, com as fontes.
+      </p>
+    </div>
+
+    <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {firstDays.map((item) => (
+        <a href={`/blog/${item.slug}/`} class="card-soft group overflow-hidden transition hover:-translate-y-0.5">
+          <PhotoFrame
+            foto={blogFotoKey(item.slug, "Primeiros Dias")}
+            position={articleFotoPosition(blogFotoKey(item.slug, "Primeiros Dias"))}
+            variant="soft"
+            className="aspect-[4/3] w-full rounded-none"
+          />
+          <div class="p-5">
+            <h3 class="text-lg font-semibold text-ink group-hover:text-clay">{item.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-muted">{item.desc}</p>
+          </div>
+        </a>
+      ))}
+
+      <div class="card-soft flex flex-col justify-center gap-3 bg-terracotta-soft/80 p-5">
+        <h3 class="text-lg font-semibold text-ink">Materiais gratuitos</h3>
+        <a
+          href="/checklist-primeiras-72h/"
+          class="inline-flex min-h-11 items-center justify-center rounded-full bg-clay-dark px-5 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-[#7f4636]"
+        >
+          Checklist das 72h
+        </a>
+        <a
+          href="/guia-gestantes-amamentacao/"
+          class="inline-flex min-h-11 items-center justify-center rounded-full border border-clay/25 bg-white px-5 py-2.5 text-center text-sm font-semibold text-clay transition hover:bg-blush-soft"
+        >
+          Guia para Gestantes
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[0.85fr_1.15fr]">
     <PhotoFrame foto="retrato-dra" variant="arch" className="mx-auto w-full max-w-sm" />
     <div>
@@ -290,18 +344,26 @@ const mainServices = [
           Para Gestantes (28 a 36 semanas)
         </p>
         <h2 class="mt-1 text-2xl font-semibold text-ink">
-          Checklist gratuito: Primeiras 72h na Maternidade
+          Guia e checklist gratuitos, direto no site
         </h2>
         <p class="mt-2 text-sm leading-relaxed text-ink-muted">
           Prepare-se antes do nascimento do bebê para reconhecer sinais de pega efetiva, apojadura e
           o momento certo de pedir ajuda.
         </p>
-        <a
-          href="/guia-gestantes-amamentacao/"
-          class="mt-4 inline-flex min-h-11 items-center rounded-full bg-clay-dark px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#7f4636]"
-        >
-          Acessar Guia para Gestantes
-        </a>
+        <div class="mt-4 flex flex-wrap gap-3">
+          <a
+            href="/guia-gestantes-amamentacao/"
+            class="inline-flex min-h-11 items-center rounded-full bg-clay-dark px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#7f4636]"
+          >
+            Ler o guia
+          </a>
+          <a
+            href="/checklist-primeiras-72h/"
+            class="inline-flex min-h-11 items-center rounded-full border border-clay/25 bg-white px-5 py-2.5 text-sm font-semibold text-clay transition hover:bg-blush-soft"
+          >
+            Abrir o checklist
+          </a>
+        </div>
       </div>
 
       <div class="card-soft p-6 sm:p-8">

@@ -18,7 +18,8 @@ const serviceNotes: Record<string, string> = {
 const institutional = [
   ["Página inicial", "/", "Amamentação e fonoaudiologia em Campinas."],
   ["Sobre a Dra. Guaciara Fornaciari", "/sobre-dra-guaciara/", "Trajetória, formação e credenciais (CRFa 2-6112-6)."],
-  ["Guia para Gestantes (Checklist 72h)", "/guia-gestantes-amamentacao/", "Checklist das primeiras 72 horas na maternidade."],
+  ["Guia para Gestantes", "/guia-gestantes-amamentacao/", "Guia online de amamentação, do pré-natal aos primeiros dias."],
+  ["Checklist das Primeiras 72h", "/checklist-primeiras-72h/", "Checklist online e para impressão das primeiras 72 horas."],
   ["Para Profissionais de Saúde", "/para-profissionais/", "Encaminhamentos e contrarreferência para pediatras, odontopediatras, neuropediatras e obstetras."],
   ["Fonoaudiologia Infantil e Linguagem", "/linguagem-e-desenvolvimento-infantil/", "Linguagem, fala e desenvolvimento infantil."],
   ["Regiões Atendidas em Campinas e RMC", "/regioes-atendidas-campinas/", "Bairros de Campinas e cidades da região atendidos."],

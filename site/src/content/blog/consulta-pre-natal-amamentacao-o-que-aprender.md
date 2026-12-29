@@ -25,4 +25,4 @@ A consulta do terceiro trimestre prepara a gestante e o acompanhante para as pri
 3. **Prática com boneco didático:** treino real das principais posições de amamentação e alinhamento do bebê;
 4. **Sinais de alerta precoce:** saber exatamente quando está tudo bem e quando acionar suporte técnico rápido.
 
-Além da [consulta pré-natal de amamentação em Campinas](/consulta-pre-natal-amamentacao-campinas/), preparamos gratuitamente o [Checklist das Primeiras 72h na Maternidade](/guia-gestantes-amamentacao/) para você levar salvo no celular.
+Além da [consulta pré-natal de amamentação em Campinas](/consulta-pre-natal-amamentacao-campinas/), preparamos gratuitamente o [Checklist das Primeiras 72h na Maternidade](/checklist-primeiras-72h/) para você levar salvo no celular.

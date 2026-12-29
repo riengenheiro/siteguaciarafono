@@ -20,7 +20,7 @@ Ter uma rede de apoio definida **antes** de surgirem dificuldades faz toda a dif
 
 Ainda na gestação dá para montar a rede de apoio e chegar ao parto sabendo a quem recorrer. O preparo combina informação prática, um contato salvo para os primeiros dias e profissionais que conversem entre si por laudo. Estes são os três passos que organizamos com as famílias em Campinas.
 
-1. **Informação confiável:** participe de uma [consulta pré-natal de amamentação](/consulta-pre-natal-amamentacao-campinas/) e salve nosso [Checklist das Primeiras 72h](/guia-gestantes-amamentacao/);
+1. **Informação confiável:** participe de uma [consulta pré-natal de amamentação](/consulta-pre-natal-amamentacao-campinas/) e salve nosso [Checklist das Primeiras 72h](/checklist-primeiras-72h/);
 2. **Contato salvo para urgências:** guarde a página da [fonoaudióloga em amamentação](/fonoaudiologa-amamentacao-campinas/) e o agendamento da [consultoria](/consultoria-amamentacao-campinas/), para não pesquisar de madrugada;
 3. **Rede integrada:** alinhe pediatra, obstetra e, se necessário, odontopediatra que dialoguem por meio de laudos técnicos claros — conheça nosso [canal para médicos e profissionais](/para-profissionais/).
 

@@ -1,0 +1,223 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import AnswerFirst from "../components/AnswerFirst.astro";
+import { siteConfig } from "../data/site";
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Checklist das Primeiras 72h" },
+];
+
+const groups = [
+  {
+    id: "antes",
+    title: "Antes do parto",
+    items: [
+      "Conversei no pré-natal sobre minha vontade de amamentar e tirei as dúvidas.",
+      "Minhas mamas foram examinadas no pré-natal (mamilos planos ou invertidos, cirurgia anterior).",
+      "Quem vai me acompanhar sabe como pode ajudar.",
+      "Salvei o contato do pediatra, da maternidade e de quem vai me apoiar na amamentação.",
+    ],
+  },
+  {
+    id: "nascimento",
+    title: "No nascimento (primeira hora)",
+    items: [
+      "Se as condições permitiram, o bebê ficou no meu colo, sobre o peito, logo após nascer.",
+      "O bebê foi ao peito na primeira hora.",
+      "Pedi ajuda da equipe para posicionar o bebê.",
+    ],
+  },
+  {
+    id: "mamada",
+    title: "Em cada mamada",
+    items: [
+      "Estou confortável e apoiada.",
+      "O bebê está de frente, com o corpo junto ao meu, cabeça e tronco alinhados.",
+      "A boca está bem aberta e o lábio inferior virado para fora.",
+      "Há mais aréola visível acima da boca do que abaixo.",
+      "O queixo encosta na mama.",
+      "Não sinto dor que continua durante a mamada.",
+      "Vejo ou escuto o bebê engolindo.",
+    ],
+  },
+  {
+    id: "rotina",
+    title: "Nos primeiros 3 dias",
+    items: [
+      "Ofereço o peito sempre que o bebê pede, sem horário fixo.",
+      "Não ofereci água, chá ou outro leite sem orientação do pediatra.",
+      "Anotei mamadas, xixi e cocô para mostrar ao pediatra.",
+      "O leite começou a descer (costuma ocorrer até o 3º ou 4º dia).",
+    ],
+  },
+  {
+    id: "alta",
+    title: "Antes da alta",
+    items: [
+      "Alguém da equipe observou uma mamada completa.",
+      "Foi feita a avaliação da língua (Teste da Linguinha).",
+      "Sei o peso de alta do bebê e quando voltar ao pediatra.",
+      "Sei onde procurar ajuda se a amamentação ficar difícil.",
+    ],
+  },
+];
+
+const alerts = [
+  "Bebê muito sonolento, difícil de acordar, mole ou sugando fraco.",
+  "Menos de 4 evacuações no 4º dia de vida, ou fezes escuras (mecônio) no 5º dia.",
+  "Febre, mama vermelha, quente e dolorida, ou mal-estar na mãe.",
+  "Fissura, sangramento ou dor que não melhora ao ajustar a pega.",
+];
+---
+
+<BaseLayout
+  title="Checklist de Amamentação nas Primeiras 72h | Guaciara"
+  description="Checklist online das primeiras 72 horas de amamentação: marque no celular, imprima ou salve em PDF e leve para a maternidade."
+  breadcrumbs={breadcrumbs}
+  waOrigem="checklist-72h"
+  waMessage="Olá! Usei o checklist das primeiras 72h no site e gostaria de tirar uma dúvida sobre amamentação."
+>
+  <article class="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
+    <div class="print:hidden">
+      <Breadcrumbs items={breadcrumbs} />
+    </div>
+    <h1 class="mt-2 text-3xl font-bold leading-tight text-ink sm:text-4xl">
+      Checklist das Primeiras 72 Horas de Amamentação
+    </h1>
+    <p class="mt-2 text-sm text-ink-muted">{siteConfig.shortName} ({siteConfig.crfa}) • Campinas</p>
+
+    <div class="print:hidden">
+      <AnswerFirst summary="Marque os itens no próprio celular, ou imprima e leve para a maternidade. As marcações ficam salvas só neste aparelho e não são enviadas para ninguém." />
+      <div class="mt-6 flex flex-wrap items-center gap-3">
+        <button
+          type="button"
+          id="checklist-imprimir"
+          class="min-h-11 rounded-full bg-clay-dark px-5 py-2.5 text-sm font-semibold text-white"
+        >
+          Imprimir ou salvar em PDF
+        </button>
+        <button
+          type="button"
+          id="checklist-limpar"
+          class="min-h-11 rounded-full border border-clay/30 bg-white px-5 py-2.5 text-sm font-semibold text-clay"
+        >
+          Limpar marcações
+        </button>
+        <span id="checklist-progresso" class="text-sm font-semibold text-sage-dark" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div class="mt-8 space-y-6">
+      {groups.map((group) => (
+        <section class="card-soft break-inside-avoid p-6 print:p-3 print:shadow-none">
+          <h2 class="text-xl font-semibold text-ink">{group.title}</h2>
+          <ul class="mt-3 space-y-1">
+            {group.items.map((item, index) => (
+              <li>
+                <label class="flex min-h-11 cursor-pointer items-start gap-3 py-1.5 text-base text-ink-muted print:min-h-0 print:text-sm">
+                  <input
+                    type="checkbox"
+                    data-item={`${group.id}-${index}`}
+                    class="mt-1 h-5 w-5 shrink-0 accent-clay print:h-3.5 print:w-3.5"
+                  />
+                  <span>{item}</span>
+                </label>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+
+      <section class="card-soft break-inside-avoid bg-blush-soft p-6 print:p-3 print:shadow-none">
+        <h2 class="text-xl font-semibold text-ink">Procure atendimento sem esperar se houver</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-base text-ink-muted print:text-sm">
+          {alerts.map((alert) => (
+            <li>{alert}</li>
+          ))}
+        </ul>
+      </section>
+    </div>
+
+    <p class="mt-6 text-sm text-ink-muted print:text-xs">
+      Este checklist é informativo. Ele não substitui a avaliação da equipe da maternidade nem a
+      consulta com o pediatra.
+    </p>
+
+    <section class="mt-6 text-sm text-ink-muted print:text-xs">
+      <h2 class="text-base font-semibold text-ink">Fontes</h2>
+      <ul class="mt-2 list-disc space-y-1 pl-5">
+        <li>
+          <a class="break-words text-clay underline" target="_blank" rel="noopener noreferrer" href="https://bvsms.saude.gov.br/bvs/publicacoes/saude_crianca_aleitamento_materno_cab23.pdf">
+            Ministério da Saúde. Cadernos de Atenção Básica nº 23 (2015)
+          </a>
+        </li>
+        <li>
+          <a class="break-words text-clay underline" target="_blank" rel="noopener noreferrer" href="https://www.sbp.com.br/fileadmin/user_upload/24585c-GPRATICO-GuiaPratico_de_AM-Atualizacao.pdf">
+            Sociedade Brasileira de Pediatria. Guia Prático de Aleitamento Materno
+          </a>
+        </li>
+        <li>
+          <a class="break-words text-clay underline" target="_blank" rel="noopener noreferrer" href="https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding">
+            Organização Mundial da Saúde. Alimentação de lactentes e crianças pequenas
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <div class="mt-8 flex flex-wrap gap-4 text-sm print:hidden">
+      <a href="/guia-gestantes-amamentacao/" class="font-semibold text-clay underline">Ler o Guia para Gestantes</a>
+      <a href="/blog/pega-correta-amamentacao-guia-pratico/" class="font-semibold text-clay underline">Como saber se a pega está correta</a>
+    </div>
+  </article>
+
+  <script is:inline>
+    (function () {
+      var key = "guaciara-checklist-72h";
+      var boxes = Array.prototype.slice.call(document.querySelectorAll("input[data-item]"));
+      var progress = document.getElementById("checklist-progresso");
+      var saved = {};
+      try {
+        saved = JSON.parse(localStorage.getItem(key) || "{}") || {};
+      } catch (e) {}
+
+      function save() {
+        var state = {};
+        boxes.forEach(function (box) {
+          if (box.checked) state[box.dataset.item] = true;
+        });
+        try {
+          localStorage.setItem(key, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      function update() {
+        var done = boxes.filter(function (box) {
+          return box.checked;
+        }).length;
+        progress.textContent = done + " de " + boxes.length + " itens marcados";
+      }
+
+      boxes.forEach(function (box) {
+        box.checked = !!saved[box.dataset.item];
+        box.addEventListener("change", function () {
+          save();
+          update();
+        });
+      });
+      update();
+
+      document.getElementById("checklist-imprimir").addEventListener("click", function () {
+        window.print();
+      });
+      document.getElementById("checklist-limpar").addEventListener("click", function () {
+        boxes.forEach(function (box) {
+          box.checked = false;
+        });
+        save();
+        update();
+      });
+    })();
+  </script>
+</BaseLayout>

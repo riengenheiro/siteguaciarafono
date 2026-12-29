@@ -247,22 +247,40 @@ export function categoryFotoKey(category: string): FotoKey {
   return "blog-primeiros-dias";
 }
 
+const articleFotos: Record<string, FotoKey> = {
+  "pega-correta-amamentacao-guia-pratico": "mama-pega",
+  "dor-ao-amamentar-nao-e-normal": "mama-recem-nascido",
+  "fissura-no-mamilo-causas-e-cuidados": "detalhe-maos",
+  "baixa-producao-de-leite-mito-ou-transferencia": "detalhe-olhar",
+  "bebe-dorme-no-peito-nao-ganha-peso": "blog-primeiros-dias",
+  "teste-da-linguinha-campinas-como-funciona": "exame-luva",
+  "volta-ao-trabalho-ordenha-e-amamentacao": "leite-estoque",
+};
+
+/** Enquadramento das capas de artigo, onde a foto é cortada em formato largo. */
+const articlePositions: Partial<Record<FotoKey, string>> = {
+  "mama-pega": "object-[center_30%]",
+  "mama-recem-nascido": "object-[center_70%]",
+  "detalhe-maos": "object-[center_80%]",
+  "detalhe-olhar": "object-[center_75%]",
+};
+
+export function articleFotoPosition(key: FotoKey): string | undefined {
+  return articlePositions[key];
+}
+
 export function blogFotoKey(slug: string, category: string): FotoKey {
+  if (articleFotos[slug]) return articleFotos[slug];
   if (slug.includes("mentoria-para-consultoras")) return "mentoria-consultoras";
   if (slug.includes("mentoria-para-fonoaudiologas")) return "mentoria-fonoaudiologas";
   if (slug.includes("supervisao-para-consultoras")) return "supervisao-consultoras";
   if (slug.includes("supervisao-para-fonoaudiologas")) return "supervisao-fonoaudiologas";
   if (slug.includes("mentoria-e-supervisao")) return "mentoria-supervisao";
-  if (
-    slug.includes("volta-ao-trabalho") ||
-    slug.includes("ordenha") ||
-    slug.includes("guia-completo-amamentacao")
-  ) {
+  if (slug.includes("ordenha") || slug.includes("guia-completo-amamentacao")) {
     return "leite-estoque";
   }
   if (
     slug.includes("hiperlactacao") ||
-    slug.includes("baixa-producao") ||
     slug.includes("ingurgitamento") ||
     slug.includes("mastite") ||
     slug.includes("relactacao")

@@ -71,7 +71,8 @@ export const relatedByPath: Record<string, RelatedLink[]> = {
     { href: "/blog/acompanhamento-fonoaudiologico-pos-frenotomia/", label: "Reabilitação depois da frenotomia" },
   ],
   "/consulta-pre-natal-amamentacao-campinas/": [
-    { href: "/guia-gestantes-amamentacao/", label: "Guia das primeiras 72 horas" },
+    { href: "/guia-gestantes-amamentacao/", label: "Guia para gestantes" },
+    { href: "/checklist-primeiras-72h/", label: "Checklist das primeiras 72 horas" },
     { href: "/blog/consulta-pre-natal-amamentacao-o-que-aprender/", label: "O que aprender antes do parto" },
     { href: "/blog/guia-completo-amamentacao-em-campinas/", label: "Guia de amamentação em Campinas" },
   ],

@@ -2,113 +2,172 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import AnswerFirst from "../components/AnswerFirst.astro";
-import WhatsAppCTA from "../components/WhatsAppCTA.astro";
 import PhotoFrame from "../components/PhotoFrame.astro";
 import { siteConfig } from "../data/site";
 
 const breadcrumbs = [
   { name: "Início", href: "/" },
-  { name: "Guia para Gestantes: Primeiras 72h" },
+  { name: "Guia para Gestantes" },
+];
+
+const chapters = [
+  { id: "gestacao", title: "1. Durante a gestação" },
+  { id: "primeira-hora", title: "2. A primeira hora" },
+  { id: "primeiros-dias", title: "3. Os primeiros dias" },
+  { id: "pega", title: "4. Posição e pega" },
+  { id: "leite", title: "5. O bebê está recebendo leite?" },
+  { id: "ajuda", title: "6. Quando pedir ajuda" },
+  { id: "alta", title: "7. Depois da alta" },
 ];
 ---
 
 <BaseLayout
-  title="Amamentação nas Primeiras 72h | Guaciara"
-  description="Checklist das primeiras 72h de amamentação na maternidade, preparado pela Guaciara Fonoaudióloga em Campinas."
+  title="Guia de Amamentação para Gestantes | Guaciara"
+  description="Guia online e gratuito para gestantes: primeira hora, pega, primeiros dias, sinais de alerta e o que fazer depois da alta."
   breadcrumbs={breadcrumbs}
-  waOrigem="guia-gestantes-72h"
-  waMessage="Olá! Estou gestante e quero receber gratuitamente o Checklist das Primeiras 72h na Maternidade."
+  waOrigem="guia-gestantes"
+  waMessage="Olá! Estou gestante, li o guia no site e gostaria de informações sobre a consulta pré-natal de amamentação."
 >
   <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
     <Breadcrumbs items={breadcrumbs} />
     <div class="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
       <div>
-    <p class="text-xs font-bold uppercase tracking-wider text-clay">
-      Material Gratuito para Gestantes (28 a 36 semanas)
-    </p>
-    <h1 class="mt-2 text-3xl font-bold text-ink sm:text-4xl">
-      Guia Gratuito para Gestantes: Primeiras 72h na Maternidade
-    </h1>
-
-    <AnswerFirst summary="Preparar-se antes do parto reduz a ansiedade e evita que pequenas dificuldades iniciais virem dor ou desmame precoce. Preparamos um checklist prático com o que observar nas primeiras 72 horas com o recém-nascido — entregue gratuitamente pelo nosso WhatsApp. Salve também o contato da nossa equipe antes de ir para a maternidade." />
+        <p class="text-xs font-bold uppercase tracking-wider text-clay">Material gratuito • leitura online</p>
+        <h1 class="mt-2 text-3xl font-bold text-ink sm:text-4xl">
+          Guia para Gestantes: Amamentação do Pré-Natal aos Primeiros Dias
+        </h1>
+        <p class="mt-2 text-sm text-ink-muted">{siteConfig.shortName} ({siteConfig.crfa})</p>
+        <AnswerFirst summary="Não é preciso preparar os mamilos durante a gestação. O que ajuda é saber o que esperar, levar o bebê ao peito na primeira hora quando possível, cuidar da posição e da pega e pedir ajuda cedo se houver dor ou dúvida." />
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a
+            href="/checklist-primeiras-72h/"
+            class="inline-flex min-h-11 items-center rounded-full bg-clay-dark px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#7f4636]"
+          >
+            Abrir o checklist das primeiras 72h
+          </a>
+          <a
+            href="#gestacao"
+            class="inline-flex min-h-11 items-center rounded-full border border-clay/25 bg-white px-5 py-2.5 text-sm font-semibold text-clay transition hover:bg-blush-soft"
+          >
+            Começar a leitura
+          </a>
+        </div>
       </div>
       <PhotoFrame foto="gestante" eager variant="arch" className="mx-auto w-full max-w-md" />
     </div>
 
-    <div class="mt-8 grid gap-6 md:grid-cols-2">
-      <div class="card-soft p-6">
-        <h2 class="text-xl font-semibold text-ink">O que você encontra no checklist</h2>
-        <ul class="mt-4 list-disc space-y-2 pl-5 text-sm text-ink-muted">
-          <li>Sinais reais de que a pega está profunda e sem atrito;</li>
-          <li>Como identificar se o bebê está engolindo leite com eficiência;</li>
-          <li>O que esperar de fraldas e comportamento nos dias 1, 2 e 3;</li>
-          <li>Sinais de alerta para pedir avaliação fonoaudiológica logo na volta para casa.</li>
-        </ul>
-      </div>
-      <div class="card-soft bg-terracotta-soft/70 p-6">
-        <h2 class="text-xl font-semibold text-ink">Quer um lembrete perto do parto?</h2>
-        <p class="mt-3 text-sm leading-relaxed text-ink-muted">
-          O checklist completo está nesta página. Pelo WhatsApp você pode pedir uma cópia e, se
-          quiser, deixar a data provável do parto para um contato na chegada do bebê.
-        </p>
-        <div class="mt-5">
-          <WhatsAppCTA
-            origem="guia-gestantes-cta"
-            message="Olá! Estou gestante e quero receber o Checklist gratuito das Primeiras 72h de Amamentação."
-            label="Receber Checklist no WhatsApp"
-          />
-        </div>
-        <p class="mt-3 text-xs text-ink-muted">
-          {siteConfig.brandName} • {siteConfig.crfa}
-        </p>
-      </div>
-    </div>
+    <nav class="card-soft mt-10 p-6" aria-label="Capítulos do guia">
+      <h2 class="text-xl font-semibold text-ink">Neste guia</h2>
+      <ul class="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+        {chapters.map((chapter) => (
+          <li>
+            <a href={`#${chapter.id}`} class="font-semibold text-clay underline">{chapter.title}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
 
-    <div class="mt-10 space-y-8 text-base leading-relaxed text-ink-muted">
+    <div class="mx-auto mt-10 max-w-3xl space-y-10 text-base leading-relaxed text-ink-muted [&_h2]:scroll-mt-24 [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:text-ink [&_li]:mt-2 [&_p]:mt-3 [&_ul]:list-disc [&_ul]:pl-6">
       <section>
-        <h2 class="text-2xl font-semibold text-ink">Nas primeiras horas</h2>
-        <p class="mt-3">
-          Nas primeiras horas, o volume de colostro é pequeno e isso é esperado. A pega profunda e
-          a dor que atravessa a mamada inteira são os dois pontos que a família consegue observar
-          ainda na maternidade, com a equipe do hospital por perto. O checklist abaixo organiza o
-          que olhar antes de ir para casa.
+        <h2 id="gestacao">1. Durante a gestação</h2>
+        <ul>
+          <li><strong>Não precisa preparar o peito.</strong> A própria gravidez cuida disso. Esticar os mamilos ou esfregar com bucha não é recomendado e pode machucar.</li>
+          <li><strong>Peça o exame das mamas no pré-natal.</strong> Mamilos planos ou invertidos e cirurgia anterior pedem mais apoio depois do parto, e não impedem tentar.</li>
+          <li><strong>Converse sobre suas dúvidas e medos</strong> e inclua quem vai estar com você: companheiro, mãe ou outra pessoa de confiança.</li>
+          <li><strong>Deixe a rede de apoio combinada:</strong> pediatra, maternidade, banco de leite e quem vai ajudar em casa.</li>
+        </ul>
+        <p>
+          Se quiser preparar isso com acompanhamento, veja a
+          <a href="/consulta-pre-natal-amamentacao-campinas/" class="font-semibold text-clay underline">consulta pré-natal de amamentação</a>,
+          indicada entre 28 e 36 semanas.
         </p>
-        <ul class="mt-3 list-disc space-y-2 pl-6">
-          <li>O colostro sai em pequeno volume. Isso é esperado no primeiro e no segundo dia.</li>
-          <li>Peça para o bebê ir ao peito ainda na primeira hora, se o parto e a equipe permitirem.</li>
-          <li>Boca bem aberta, lábio inferior virado para fora e mais aréola dentro da boca do que só o mamilo.</li>
-          <li>Dor que atravessa a mamada inteira é sinal para pedir ajuda. Um incômodo só nos primeiros segundos pode ser adaptação.</li>
+      </section>
+
+      <section>
+        <h2 id="primeira-hora">2. A primeira hora</h2>
+        <p>
+          A Organização Mundial da Saúde recomenda começar a amamentar na primeira hora de vida.
+          Nesse período o bebê costuma estar alerta. Se o parto e as condições de vocês permitirem,
+          peça para ele ficar no seu peito e receba ajuda da equipe para a primeira mamada.
+        </p>
+        <p>Se não der para ser na primeira hora, não significa que a amamentação está perdida. Comece assim que for possível.</p>
+      </section>
+
+      <section>
+        <h2 id="primeiros-dias">3. Os primeiros dias</h2>
+        <ul>
+          <li><strong>Colostro:</strong> vem em pequena quantidade e é o suficiente para um recém-nascido saudável. Água e chá não são necessários.</li>
+          <li><strong>Livre demanda:</strong> ofereça sempre que o bebê pedir. Mamar de 8 a 12 vezes por dia é comum, sem horário fixo.</li>
+          <li><strong>Sem cronômetro:</strong> o tempo de cada mamada varia. Deixe o bebê esvaziar a mama.</li>
+          <li><strong>Descida do leite:</strong> costuma ocorrer até o terceiro ou quarto dia. A mama fica mais cheia e pode ficar tensa.</li>
+          <li><strong>Choro nem sempre é fome.</strong> Muitos bebês querem colo e o peito também para se sentirem seguros.</li>
         </ul>
       </section>
+
       <section>
-        <h2 class="text-2xl font-semibold text-ink">Como perceber que o bebê está recebendo leite</h2>
-        <p class="mt-3">
-          O bebê que recebe leite faz pausas para engolir e, em algum momento, solta o peito
-          relaxado. Sucção rápida o tempo todo e sono no primeiro minuto podem ser cansaço, não
-          saciedade. Fraldas e peso são interpretados pelo pediatra, não por um número único neste
-          guia.
+        <h2 id="pega">4. Posição e pega</h2>
+        <ul>
+          <li>Rosto do bebê de frente para a mama, com o nariz na altura do mamilo.</li>
+          <li>Corpo junto ao seu, cabeça e tronco alinhados, bumbum apoiado.</li>
+          <li>Boca bem aberta, lábio inferior virado para fora e queixo na mama.</li>
+          <li>Mais aréola visível acima da boca do que abaixo.</li>
+        </ul>
+        <PhotoFrame foto="mama-pega" variant="soft" position="object-[center_30%]" className="mt-4 h-64 w-full" />
+        <p>
+          Uma dor leve no começo da mamada pode aparecer nos primeiros dias. Dor que continua, ou
+          mamilo machucado, não é normal. Veja o passo a passo em
+          <a href="/blog/pega-correta-amamentacao-guia-pratico/" class="font-semibold text-clay underline">como saber se a pega está correta</a>.
         </p>
-        <ul class="mt-3 list-disc space-y-2 pl-6">
-          <li>Há pausas com deglutição, e não só sucção rápida o tempo todo.</li>
-          <li>O bebê solta o peito relaxado em algum momento, em vez de dormir no primeiro minuto por cansaço.</li>
-          <li>As fraldas molhadas aumentam ao longo dos três primeiros dias. O pediatra é quem interpreta peso e fraldas do seu bebê.</li>
+      </section>
+
+      <section>
+        <h2 id="leite">5. O bebê está recebendo leite?</h2>
+        <ul>
+          <li>Durante a mamada há deglutições que você vê ou escuta.</li>
+          <li>Depois que o leite desce, é esperado que o bebê urine pelo menos 6 a 8 vezes por dia.</li>
+          <li>Quase todo recém-nascido perde um pouco de peso nos primeiros dias. Quem avalia se está adequado é o pediatra.</li>
         </ul>
       </section>
+
       <section>
-        <h2 class="text-2xl font-semibold text-ink">Quando pedir avaliação ainda na volta para casa</h2>
-        <p class="mt-3">
-          Vale chamar a fonoaudiologia logo na volta para casa se a dor não cede, se há fissura ou
-          se a mamada não se sustenta. Dúvida sobre língua presa também entra nesse grupo. O
-          checklist não substitui a avaliação do bebê na maternidade nem a consulta com o pediatra.
-        </p>
-        <ul class="mt-3 list-disc space-y-2 pl-6">
-          <li>Fissura, sangramento ou dor que não cede depois de ajustar a posição.</li>
+        <h2 id="ajuda">6. Quando pedir ajuda</h2>
+        <p><strong>Atendimento médico sem esperar:</strong></p>
+        <ul>
+          <li>Bebê muito sonolento, difícil de acordar, mole ou sugando fraco.</li>
+          <li>Menos de 4 evacuações no 4º dia de vida, ou fezes escuras (mecônio) no 5º dia.</li>
+          <li>Febre, mama vermelha, quente e dolorida, ou mal-estar na mãe.</li>
+        </ul>
+        <p><strong>Avaliação da mamada:</strong></p>
+        <ul>
+          <li>Fissura, sangramento ou dor que não melhora ao ajustar a posição.</li>
           <li>Estalos, engasgos frequentes ou bebê que não sustenta a mamada.</li>
-          <li>Dúvida sobre língua presa ou orientação que já mencionou frenotomia.</li>
+          <li>Dúvida sobre língua presa ou pouco ganho de peso.</li>
         </ul>
-        <p class="mt-3">
-          Este checklist é informativo. Ele não substitui a avaliação do bebê na maternidade nem a consulta com o pediatra.
-        </p>
+      </section>
+
+      <section>
+        <h2 id="alta">7. Depois da alta</h2>
+        <ul>
+          <li><strong>Teste da Linguinha:</strong> o Ministério da Saúde recomenda a avaliação entre 24 e 48 horas de vida, antes da alta. <a href="/blog/teste-da-linguinha-campinas-como-funciona/" class="font-semibold text-clay underline">Saiba o que é avaliado</a>.</li>
+          <li><strong>Banco de leite:</strong> a <a href="https://rblh.fiocruz.br/" target="_blank" rel="noopener noreferrer" class="font-semibold text-clay underline">Rede Brasileira de Bancos de Leite Humano</a> também orienta mães que amamentam.</li>
+          <li><strong>Até 6 meses:</strong> a recomendação é leite materno exclusivo, e depois amamentar junto com outros alimentos até 2 anos ou mais.</li>
+          <li><strong>Volta ao trabalho:</strong> planeje com antecedência. <a href="/blog/volta-ao-trabalho-ordenha-e-amamentacao/" class="font-semibold text-clay underline">Como retirar e guardar o leite</a>.</li>
+        </ul>
+      </section>
+
+      <p class="text-sm">
+        Este guia é informativo. Ele não substitui o pré-natal, a avaliação na maternidade nem a
+        consulta com o pediatra.
+      </p>
+
+      <section class="card-soft p-6 text-sm">
+        <h2 class="!text-xl">Fontes</h2>
+        <ul>
+          <li><a class="break-words text-clay underline" target="_blank" rel="noopener noreferrer" href="https://bvsms.saude.gov.br/bvs/publicacoes/saude_crianca_aleitamento_materno_cab23.pdf">Ministério da Saúde. Cadernos de Atenção Básica nº 23 (2015)</a></li>
+          <li><a class="break-words text-clay underline" target="_blank" rel="noopener noreferrer" href="https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding">Organização Mundial da Saúde. Alimentação de lactentes e crianças pequenas</a></li>
+          <li><a class="break-words text-clay underline" target="_blank" rel="noopener noreferrer" href="https://www.sbp.com.br/fileadmin/user_upload/24585c-GPRATICO-GuiaPratico_de_AM-Atualizacao.pdf">Sociedade Brasileira de Pediatria. Guia Prático de Aleitamento Materno</a></li>
+          <li><a class="break-words text-clay underline" target="_blank" rel="noopener noreferrer" href="https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-178-2026-svsa-dgci-desf-saps-ms.pdf">Ministério da Saúde. Nota Técnica Conjunta nº 178/2026 (anquiloglossia)</a></li>
+        </ul>
       </section>
     </div>
   </article>

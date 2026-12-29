@@ -3,7 +3,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import PhotoFrame from "../../components/PhotoFrame.astro";
-import { blogFotoKey } from "../../data/fotos";
+import { articleFotoPosition, blogFotoKey } from "../../data/fotos";
 
 const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
   (a, b) => new Date(b.data.pubDate).getTime() - new Date(a.data.pubDate).getTime()
@@ -97,6 +97,7 @@ const breadcrumbs = [
               >
                 <PhotoFrame
                   foto={blogFotoKey(post.id, post.data.category)}
+                  position={articleFotoPosition(blogFotoKey(post.id, post.data.category))}
                   variant="soft"
                   fit={post.data.category === "Mentoria e Supervisão" ? "contain" : "cover"}
                   className={
