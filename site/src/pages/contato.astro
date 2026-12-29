@@ -61,6 +61,17 @@ const breadcrumbs = [
             <dd>{siteConfig.email}</dd>
           </div>
           <div>
+            <dt class="font-semibold text-ink">Instagram</dt>
+            {Object.values(siteConfig.instagram).map((perfil) => (
+              <dd>
+                <a href={perfil.url} target="_blank" rel="noopener noreferrer" class="font-semibold text-clay underline">
+                  {perfil.handle}
+                </a>{" "}
+                — {perfil.label}
+              </dd>
+            ))}
+          </div>
+          <div>
             <dt class="font-semibold text-ink">CNPJ</dt>
             <dd>{siteConfig.address.cnpj}</dd>
           </div>

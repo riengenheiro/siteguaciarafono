@@ -86,12 +86,20 @@ const caminhos = [
           {siteConfig.brandName} • {siteConfig.shortName} ({siteConfig.crfa})
         </p>
         <AnswerFirst summary="A Guaciara Fonoaudióloga, em Campinas, abre um espaço de mentoria e supervisão para consultoras de amamentação e fonoaudiólogas. É uma troca baseada na experiência clínica, com discussão de casos, conduta e raciocínio na mamada. Não é curso de formação nem substitui o registro profissional ou certificação." />
-        <div class="mt-6">
+        <div class="mt-6 flex flex-wrap gap-3">
           <WhatsAppCTA
             origem="mentoria-supervisao-top"
             message="Olá! Sou profissional e gostaria de saber sobre mentoria e supervisão em amamentação com a Dra. Guaciara."
             label="Conversar sobre mentoria"
           />
+          <a
+            href={siteConfig.instagram.profissionais.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-11 items-center rounded-full border border-sage px-5 py-3 text-sm font-semibold text-sage-dark transition hover:bg-sage-soft"
+          >
+            Instagram {siteConfig.instagram.profissionais.handle}
+          </a>
         </div>
       </div>
       <PhotoFrame

@@ -63,6 +63,8 @@ export const GET: APIRoute = async () => {
     `- WhatsApp: ${siteConfig.whatsappDisplay}`,
     `- Telefone: ${siteConfig.phoneDisplay}`,
     `- E-mail: ${siteConfig.email}`,
+    `- Instagram (fonoaudiologia): ${siteConfig.instagram.fono.url}`,
+    `- Instagram (treinamentos, mentorias e supervisão): ${siteConfig.instagram.profissionais.url}`,
     `- Site: ${siteConfig.domain}/`,
     "",
     "## Principais Páginas e Serviços",

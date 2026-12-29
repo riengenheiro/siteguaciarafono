@@ -101,6 +101,14 @@ const breadcrumbs = [
             LinkedIn da Dra. Guaciara Fornaciari
           </a>
         </li>
+        {Object.values(siteConfig.instagram).map((perfil) => (
+          <li>
+            <a href={perfil.url} class="font-semibold text-clay underline" rel="noopener noreferrer" target="_blank">
+              Instagram {perfil.handle}
+            </a>{" "}
+            — {perfil.label}
+          </li>
+        ))}
       </ul>
     </div>
 

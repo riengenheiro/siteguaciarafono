@@ -56,13 +56,26 @@ export const siteConfig = {
     clarityId: "",
   },
 
+  instagram: {
+    fono: { url: "https://www.instagram.com/fono.campinas/", handle: "@fono.campinas", label: "Fonoaudiologia" },
+    profissionais: {
+      url: "https://www.instagram.com/doutoraescola/",
+      handle: "@doutoraescola",
+      label: "Treinamentos, mentorias e supervisão",
+    },
+  },
+
   sameAs: [
     "https://www.google.com/maps/search/?api=1&query=Guaciara+Instituto+de+Fonoaudiologia+Rua+Expedicionario+Heitor+Pires+Barbosa+55+Campinas",
     "https://www.facebook.com/105603731478821",
+    "https://www.instagram.com/fono.campinas/",
   ],
 
   // Perfis pessoais já públicos. Doctoralia fica de fora até o endereço coincidir com o consultório atual.
-  personSameAs: ["https://www.linkedin.com/in/guaciara-fornaciari-b38761213"],
+  personSameAs: [
+    "https://www.linkedin.com/in/guaciara-fornaciari-b38761213",
+    "https://www.instagram.com/doutoraescola/",
+  ],
 
   campinasNeighborhoods: [
     "Cambuí",

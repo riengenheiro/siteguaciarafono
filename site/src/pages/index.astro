@@ -420,12 +420,22 @@ const mainServices = [
             e para
             <a href="/blog/mentoria-para-fonoaudiologas/" class="font-semibold text-clay underline">fonoaudiólogas</a>.
           </p>
-          <a
-            href="/mentoria-e-supervisao/"
-            class="mt-4 inline-flex min-h-11 items-center rounded-full border border-sage px-5 py-2.5 text-sm font-semibold text-sage-dark transition hover:bg-sage-soft"
-          >
-            Ver mentoria e supervisão
-          </a>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <a
+              href="/mentoria-e-supervisao/"
+              class="inline-flex min-h-11 items-center rounded-full border border-sage px-5 py-2.5 text-sm font-semibold text-sage-dark transition hover:bg-sage-soft"
+            >
+              Ver mentoria e supervisão
+            </a>
+            <a
+              href={siteConfig.instagram.profissionais.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex min-h-11 items-center rounded-full border border-sage px-5 py-2.5 text-sm font-semibold text-sage-dark transition hover:bg-sage-soft"
+            >
+              Instagram {siteConfig.instagram.profissionais.handle}
+            </a>
+          </div>
         </div>
       </div>
     </div>
