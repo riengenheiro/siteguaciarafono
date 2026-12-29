@@ -28,7 +28,7 @@ A autorização é:
 - Não há autorização para uso comercial por terceiros.
 - Não há autorização para amamentação explícita, salvo marcação abaixo:
   - [ ] autorizo enquadramento de amamentação
-- Posso revogar o uso futuro escrevendo para contato@guaciarainstituto.com.br. A revogação não apaga materiais já impressos nem caches de redes de terceiros já publicados, mas a imagem é retirada do site na próxima atualização viável.
+- Posso revogar o uso futuro escrevendo para guaciara@doutoraescola.com.br. A revogação não apaga materiais já impressos nem caches de redes de terceiros já publicados, mas a imagem é retirada do site na próxima atualização viável.
 
 ## Ciência LGPD
 

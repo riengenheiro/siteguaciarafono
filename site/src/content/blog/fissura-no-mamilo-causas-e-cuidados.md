@@ -3,27 +3,48 @@ title: "Fissura no mamilo: por que acontece e como evitar novas lesões"
 seoTitle: "Fissura no mamilo: causas e cuidados | Guaciara"
 description: "Entenda as causas biomecânicas das fissuras mamilares na amamentação e por que corrigir a sucção do bebê é essencial."
 pubDate: "2026-12-17"
+updatedDate: "2026-12-29"
 category: "Primeiros Dias"
 draft: false
-answerFirst: "A fissura no mamilo surge quando há compressão repetida ou atrito excessivo sobre a pele mamilar durante a sucção. Pomadas e cuidados locais aliviam a região, mas novas lesões só são evitadas quando se corrige a causa mecânica — geralmente pega rasa, posicionamento ou restrição na mobilidade da língua."
+answerFirst: "A fissura no mamilo costuma surgir quando há compressão ou atrito repetido durante a mamada, em geral por posição ou pega inadequadas. Medidas de conforto aliviam, mas evitar novas lesões depende de encontrar e corrigir a causa."
 waMessage: "Olá! Estou com fissura ao amamentar e gostaria de agendar uma avaliação em Campinas."
 faqs:
   - question: "Posso passar o próprio leite no mamilo machucado?"
-    answer: "Em pele íntegra ou leve sensibilidade, algumas gotas ajudam na hidratação, mas fissuras abertas e dolorosas exigem avaliação técnica da pega e cuidados orientados por profissional de saúde."
+    answer: "Segundo o Ministério da Saúde, o uso do próprio leite é controverso e não há estudos que comprovem a eficácia. Enxaguar com água limpa após a mamada e corrigir a pega são os cuidados principais."
   - question: "Devo parar de amamentar no seio com fissura?"
-    answer: "Na maioria dos casos não é preciso interromper o aleitamento, desde que o manejo da dor e a correção da pega sejam feitos rapidamente com suporte profissional."
+    answer: "Na maioria dos casos não é preciso. Se a dor impedir a mamada ou a lesão for muito extensa, pode ser necessário pausar a mama afetada por um tempo, mantendo a retirada do leite com orientação profissional."
+references:
+  - title: "Ministério da Saúde. Aleitamento materno e alimentação complementar. Cadernos de Atenção Básica nº 23 (2015)"
+    url: "https://bvsms.saude.gov.br/bvs/publicacoes/saude_crianca_aleitamento_materno_cab23.pdf"
+  - title: "Sociedade Brasileira de Pediatria. Problemas mais frequentes com as mamas"
+    url: "https://www.sbp.com.br/pediatria-para-familias/aleitamento-materno/problemas-mais-frequentes-com-as-mamas/"
 ---
 
-A fissura mamilar é uma das principais razões de dor intensa e abandono precoce do aleitamento materno. Quando o bebê comprime o mamilo contra o céu da boca em vez de abocanhar profundamente a aréola, cada mamada repete o trauma sobre o mesmo tecido.
+Os machucados no mamilo estão entre os motivos importantes de desmame precoce. São comuns, mas não são normais: pedem intervenção. Quando o mamilo é comprimido a cada mamada, o trauma se repete sobre o mesmo tecido.
 
 ## Causas mais frequentes
 
-* **Acoplamento superficial (pega rasa):** comum quando o seio está muito cheio e tenso após a apojadura;
-* **Deslizamento da pega:** o bebê começa bem, mas escorrega para a ponta do mamilo por falta de apoio corporal;
-* **Restrição lingual ou tensão oral:** quando a língua não consegue estabilizar a mama, o bebê compensa pressionando com a gengiva ou os lábios.
+- **Pega rasa:** comum quando a mama está muito cheia e a aréola fica tensa.
+- **Posição inadequada:** o bebê começa bem, mas escorrega para a ponta do mamilo por falta de apoio.
+- **Dificuldade oral do bebê:** como disfunção de sucção ou frênulo lingual curto.
 
-## Como proteger o mamilo e evitar novas lesões
+## Como prevenir
 
-Antes de iniciar a mamada em uma mama muito cheia, fazer uma leve ordenha manual da aréola amacia a região e facilita a abertura profunda da boca. Além disso, variar posições (como a posição invertida ou biológica) muda o ponto de pressão na pele.
+- Cuide da posição e da [pega](/blog/pega-correta-amamentacao-guia-pratico/) em todas as mamadas.
+- Mantenha os mamilos secos e troque os absorventes de seio quando molharem.
+- Não use sabão, álcool ou produtos que ressecam o mamilo.
+- Se a mama estiver muito cheia, retire um pouco de leite antes de oferecer o peito.
+- Para interromper a mamada, coloque o dedo mínimo limpo no canto da boca do bebê.
+- Evite protetores (intermediários) de mamilo: eles podem causar o próprio trauma.
 
-Caso a lesão já esteja instalada ou não melhore rapidamente, uma avaliação presencial na nossa [consultoria em amamentação em Campinas](/consultoria-amamentacao-campinas/) investiga o padrão oral do bebê e, quando indicado, pode associar recursos como a [laserterapia mamilar](/laserterapia-amamentacao-campinas/).
+## Se a fissura já apareceu
+
+- Enxágue o mamilo com água limpa após cada mamada, para evitar infecção.
+- Comece pela mama menos machucada e varie as posições.
+- Evite cremes, óleos, antissépticos ou saquinho de chá: não há comprovação de eficácia e alguns podem piorar.
+- Secador e "banho de luz" na ferida não são mais recomendados.
+- Se a dor for importante, converse com o médico sobre o que pode usar.
+
+Se a lesão tiver sinal de infecção, se houver febre ou mama vermelha e quente, procure atendimento médico.
+
+Uma avaliação presencial na nossa [consultoria em amamentação em Campinas](/consultoria-amamentacao-campinas/) investiga o padrão oral do bebê e orienta o ajuste da mamada.

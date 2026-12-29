@@ -3,29 +3,47 @@ title: "Teste da Linguinha em Campinas: o que é avaliado além da aparência da
 seoTitle: "Teste da Linguinha em Campinas | Guaciara"
 description: "Saiba como funciona a avaliação fonoaudiológica do frênulo lingual em recém-nascidos e por que a função durante a mamada é decisiva."
 pubDate: "2026-12-17"
+updatedDate: "2026-12-29"
 category: "Língua Presa"
-answerFirst: "O Teste da Linguinha avalia tanto a anatomia do frênulo lingual quanto a sua função durante a sucção e a deglutição. Nem sempre uma língua aparentemente normal funciona bem na mamada — e nem todo frênulo visível exige procedimento cirúrgico. O exame fonoaudiológico clínico define a conduta com segurança e laudo embasado."
+answerFirst: "O Teste da Linguinha avalia a anatomia do frênulo lingual e a função da língua, com atenção à mamada. A aparência, sozinha, não define anquiloglossia com repercussão, e nem todo frênulo visível precisa de cirurgia."
 waMessage: "Olá! Li o artigo sobre Teste da Linguinha no site e gostaria de informações para agendar em Campinas."
 faqs:
   - question: "Com quantos dias de vida o bebê pode fazer o Teste da Linguinha?"
-    answer: "Pode ser realizado já nos primeiros dias após o nascimento, ou em qualquer momento em que surgirem sinais de dificuldade na amamentação."
+    answer: "O Ministério da Saúde recomenda a avaliação entre 24 e 48 horas após o nascimento, antes da alta. A língua também pode ser reavaliada depois, se surgirem dificuldades na amamentação."
   - question: "Se o teste indicar alteração, o procedimento cirúrgico é feito na hora?"
-    answer: "A fonoaudióloga realiza a avaliação clínica e emite laudo técnico embasado. Quando há indicação de frenotomia, o procedimento é realizado por médico (pediatra/otorrino) ou odontopediatra parceiro, com acompanhamento fonoaudiológico antes e depois."
+    answer: "Não pela fonoaudióloga. Ela avalia a mamada e a função e emite relatório. Quando há indicação, a frenotomia é feita por médico ou cirurgião-dentista, depois de explicar os riscos à família e obter o consentimento."
+references:
+  - title: "Ministério da Saúde. Nota Técnica Conjunta nº 178/2026: identificação, acompanhamento e notificação da anquiloglossia"
+    url: "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-178-2026-svsa-dgci-desf-saps-ms.pdf"
+  - title: "Ministério da Saúde. Nota Técnica Conjunta nº 52/2023: avaliação do frênulo lingual"
+    url: "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2023/nota-tecnica-conjunta-no-52-2023-cacriad-cgaci-dgci-saps-ms-e-cgsb-desco-saps-ms"
+  - title: "Lei nº 13.002/2014: avaliação do frênulo da língua em bebês"
+    url: "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13002.htm"
 ---
 
-Uma das dúvidas mais comuns de pais em Campinas é por que o bebê continua com dor na mamada, estalos ou baixo ganho de peso mesmo após ouvir na maternidade que *"a linguinha parecia normal"*.
+Uma dúvida comum de pais em Campinas: por que o bebê continua com dor na mamada, estalos ou pouco ganho de peso se ouviram na maternidade que *"a linguinha parecia normal"*?
 
-## Anatomia versus Função
+## Anatomia e função
 
-Olhar apenas por baixo da língua com o bebê chorando não basta para diagnosticar uma restrição funcional (anquiloglossia). Existem frênulos posteriores ou submucosos que não saltam aos olhos em uma inspeção rápida, mas impedem que a língua faça os movimentos ondulatórios necessários para extrair o leite sem machucar a mãe.
+Olhar embaixo da língua com o bebê chorando não basta. Alguns frênulos chamam pouca atenção numa inspeção rápida, e outros aparentes não atrapalham nada. Por isso o Ministério da Saúde orienta considerar a anatomia **e** a função, principalmente a interferência na amamentação.
 
-## Sinais de alerta no bebê e na mãe
+## O que diz o Ministério da Saúde
 
-* **No bebê:** estalos frequentes durante a mamada ("barulho de beijo"), escape de leite pelos cantos da boca, lábios virados para dentro, cansaço rápido, mamadas muito longas ou ganho de peso abaixo do esperado.
-* **Na mãe:** dor aguda ou contínua ao amamentar, fissuras recorrentes, mamilo achatado ("em forma de batom") após a mamada e sensação de esvaziamento incompleto da mama.
+A Lei nº 13.002/2014 tornou obrigatória a avaliação do frênulo lingual nos hospitais e maternidades. O Ministério recomenda o **Protocolo Bristol**, aplicado por profissional qualificado junto com a observação da mamada. Ele pontua quatro itens (ponta da língua, fixação do frênulo, elevação e protrusão), de 0 a 8:
 
-## Como funciona o atendimento na Guaciara Fonoaudióloga
+- **8:** função normal.
+- **6 e 7:** limítrofe, com acompanhamento e apoio à amamentação.
+- **5 ou menos:** sugere comprometimento, a interpretar junto com o exame clínico e a mamada.
 
-Realizamos uma avaliação clínica minuciosa da anatomia oral e da **função da língua em atividade real de mamada**, integrando a observação global do recém-nascido. Ao final, entregamos orientação clara à família e, quando aplicável, laudo detalhado para o pediatra ou odontopediatra responsável.
+A cirurgia pode ser considerada em casos de pontuação baixa (3 ou menos) com interferência confirmada na amamentação, depois de afastadas outras causas. O próprio Ministério ressalta que **não há evidências conclusivas** de que a cirurgia melhore a amamentação ou reduza a dor. A decisão é informada e da família, junto com a equipe.
 
-Para agendar, veja como funciona o [Teste da Linguinha em Campinas](/teste-da-linguinha-campinas/) na Guaciara Fonoaudióloga.
+## Sinais que pedem avaliação
+
+- **No bebê:** estalos frequentes, escape de leite pelos cantos da boca, cansaço rápido, mamadas muito longas ou ganho de peso abaixo do esperado.
+- **Na mãe:** dor que não passa, fissuras repetidas ou mamilo achatado depois da mamada.
+
+Esses sinais também podem ter outras causas, como pega inadequada. Por isso a avaliação é feita com a mamada acontecendo.
+
+## Como é o atendimento na Guaciara Fonoaudióloga
+
+A avaliação observa a anatomia oral e a **função da língua durante a mamada**, junto com o bebê por inteiro. Ao final, a família recebe orientação e, quando necessário, um relatório para o pediatra ou o odontopediatra. Veja como funciona o [Teste da Linguinha em Campinas](/teste-da-linguinha-campinas/).

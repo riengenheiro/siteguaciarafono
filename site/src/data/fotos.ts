@@ -282,7 +282,6 @@ export function serviceFotoKey(waOrigem: string): FotoKey {
     "pos-frenotomia": "freio-lingua",
     "pre-natal-amamentacao": "gestante",
     "domiciliar-amamentacao": "mama-recem-nascido",
-    "laserterapia-amamentacao": "detalhe-maos",
     "atendimento-online": "atendimento-online",
     "introducao-alimentar": "introducao-alimentar",
     "linguagem-infantil": "bebe-vermelho",

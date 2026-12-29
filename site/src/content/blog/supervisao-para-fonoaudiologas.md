@@ -29,6 +29,6 @@ A supervisão para fonoaudiólogas é o espaço para revisar um atendimento de a
 
 A [mentoria para fonoaudiólogas](/blog/mentoria-para-fonoaudiologas/) acompanha o percurso: estudo, método e segurança para atuar. A supervisão pega o caso que já está na mesa. As duas se completam, e nenhuma substitui a responsabilidade técnica de quem atende.
 
-Consultoras de amamentação encontram o mesmo tipo de discussão na [supervisão para consultoras](/blog/supervisao-para-consultoras-de-amamentacao/), com o limite de atuação próprio da consultoria. O módulo completo está em [mentoria e supervisão em amamentação](/blog/mentoria-e-supervisao-amamentacao/).
+Consultoras de amamentação encontram o mesmo tipo de discussão na [supervisão para consultoras](/blog/supervisao-para-consultoras-de-amamentacao/), com o limite de atuação próprio da consultoria. Os quatro caminhos estão em [mentoria e supervisão em amamentação](/blog/mentoria-e-supervisao-amamentacao/).
 
 Para famílias em Campinas, o atendimento clínico continua nas páginas de [fonoaudióloga em amamentação](/fonoaudiologa-amamentacao-campinas/) e [Teste da Linguinha](/teste-da-linguinha-campinas/).

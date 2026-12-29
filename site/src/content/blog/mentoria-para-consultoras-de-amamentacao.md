@@ -5,7 +5,7 @@ description: "Mentoria para consultoras de amamentação: raciocínio clínico, 
 pubDate: "2026-12-29"
 category: "Mentoria e Supervisão"
 draft: false
-answerFirst: "A mentoria para consultoras de amamentação acompanha a profissional que já atende famílias e quer mais segurança no raciocínio clínico, no registro do caso e no diálogo com pediatra, fonoaudióloga ou banco de leite. É formação continuada, não um atendimento à família no lugar da consultora."
+answerFirst: "A mentoria para consultoras de amamentação acompanha a profissional que já atende famílias e quer mais segurança no raciocínio clínico, no registro do caso e no diálogo com pediatra, fonoaudióloga ou banco de leite. É uma troca baseada na experiência clínica, não um curso de formação nem um atendimento à família no lugar da consultora."
 waMessage: "Olá! Sou consultora de amamentação e gostaria de saber sobre mentoria com a Dra. Guaciara."
 faqs:
   - question: "A mentoria serve para quem está começando na consultoria?"
@@ -34,4 +34,4 @@ Também serve para quem atende em Campinas ou à distância e precisa alinhar o 
 
 A mentoria olha o percurso da profissional. A [supervisão para consultoras](/blog/supervisao-para-consultoras-de-amamentacao/) olha o caso. Muitas profissionais usam as duas: mentoria para se organizar e supervisão quando um atendimento trava.
 
-Se a busca for por formação de fonoaudióloga, o caminho é a [mentoria para fonoaudiólogas](/blog/mentoria-para-fonoaudiologas/). O índice do módulo está em [mentoria e supervisão em amamentação](/blog/mentoria-e-supervisao-amamentacao/).
+Se você é fonoaudióloga, o caminho é a [mentoria para fonoaudiólogas](/blog/mentoria-para-fonoaudiologas/). Os quatro caminhos estão em [mentoria e supervisão em amamentação](/blog/mentoria-e-supervisao-amamentacao/).

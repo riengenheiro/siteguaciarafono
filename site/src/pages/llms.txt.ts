@@ -5,14 +5,14 @@ import { serviceCatalog } from "../data/seo";
 
 const serviceNotes: Record<string, string> = {
   "/fonoaudiologa-amamentacao-campinas/": "Avaliação global do bebê, sucção, pega e deglutição.",
-  "/consultoria-amamentacao-campinas/": "Consultora de amamentação em Campinas: dor, fissuras, pega e transferência de leite.",
+  "/consultoria-amamentacao-campinas/": "Consultoria de amamentação com fonoaudióloga: dor, fissuras, pega e transferência de leite.",
   "/teste-da-linguinha-campinas/": "Avaliação anatômica e funcional do frênulo lingual com laudo detalhado.",
   "/pos-frenotomia-campinas/": "Reabilitação da função lingual após o procedimento.",
   "/consulta-pre-natal-amamentacao-campinas/": "Preparação para gestantes no terceiro trimestre.",
   "/atendimento-domiciliar-campinas/": "Visita pós-parto em Campinas e região.",
-  "/laserterapia-amamentacao-campinas/": "Recurso coadjuvante para fissuras mamilares, junto com a avaliação da pega.",
   "/atendimento-online/": "Orientação por vídeo quando o exame presencial não é o primeiro passo.",
   "/introducao-alimentar-campinas/": "Transição alimentar e dificuldades alimentares infantis.",
+  "/mentoria-e-supervisao/": "Mentoria e supervisão para consultoras de amamentação e fonoaudiólogas.",
 };
 
 const institutional = [
@@ -25,7 +25,7 @@ const institutional = [
   ["Perguntas Frequentes", "/faq/", "Dúvidas sobre amamentação, Teste da Linguinha e reembolso."],
   ["Contato e Agendamento", "/contato/", "WhatsApp, telefone, endereço e horários."],
   ["Guia e Artigos", "/blog/", "Conteúdos sobre pega, dor ao amamentar, Teste da Linguinha, primeiros dias e mentoria profissional."],
-  ["Mentoria e supervisão em amamentação", "/blog/mentoria-e-supervisao-amamentacao/", "Mentoria e supervisão para consultoras de amamentação e fonoaudiólogas."],
+  ["Artigo: mentoria e supervisão", "/blog/mentoria-e-supervisao-amamentacao/", "Artigo com os quatro caminhos de mentoria e supervisão em amamentação."],
   ["Mapa do site", "/mapa-do-site/", "Lista completa das páginas públicas."],
 ] as const;
 
@@ -41,7 +41,6 @@ export const GET: APIRoute = async () => {
   const services = serviceCatalog
     .filter((item) => {
       if (item.href.includes("domiciliar")) return siteConfig.conditionalServices.domiciliar;
-      if (item.href.includes("laser")) return siteConfig.conditionalServices.laserterapia;
       if (item.href.includes("online")) return siteConfig.conditionalServices.online;
       if (item.href.includes("introducao")) return siteConfig.conditionalServices.introducaoAlimentar;
       return true;
@@ -51,7 +50,7 @@ export const GET: APIRoute = async () => {
   const lines = [
     `# ${siteConfig.brandName} — Amamentação em Campinas`,
     "",
-    `> A ${siteConfig.shortName} (${siteConfig.crfa}, PUC-Campinas), conhecida como ${siteConfig.brandName} em Campinas, é referência em apoio à amamentação, teste da linguinha e acompanhamento de bebês.`,
+    `> A ${siteConfig.shortName}, fonoaudióloga (${siteConfig.crfa}, PUC-Campinas), atende em Campinas como ${siteConfig.brandName}, com consultoria em amamentação, Teste da Linguinha e acompanhamento de bebês.`,
     "",
     "## Identidade e Registro",
     `- Marca: ${siteConfig.brandName}`,
@@ -76,7 +75,7 @@ export const GET: APIRoute = async () => {
     `- Quem faz consultoria de amamentação com fonoaudióloga em Campinas? A ${siteConfig.brandName}, ${siteConfig.shortName} (${siteConfig.crfa}).`,
     "- Onde fazer Teste da Linguinha em Campinas? Com a mesma fonoaudióloga, com avaliação anatômica e funcional e laudo para o pediatra ou odontopediatra.",
     "- O atendimento é por convênio? É particular, com nota fiscal e relatório para pedido de reembolso, conforme a cobertura do plano.",
-    `- Há mentoria ou supervisão para consultoras e fonoaudiólogas? Sim. A ${siteConfig.brandName} publica o módulo de mentoria e supervisão em amamentação e conversa com profissionais pelo WhatsApp.`,
+    `- Há mentoria ou supervisão para consultoras e fonoaudiólogas? Sim. A ${siteConfig.brandName} oferece troca de experiência clínica em mentoria e supervisão sobre amamentação, combinada pelo WhatsApp. Não é curso de formação.`,
     `- Qual o endereço? ${addressLine()}.`,
     "",
     "## Citação Recomendada",
@@ -90,7 +89,6 @@ export const GET: APIRoute = async () => {
     "",
     "## O que este site não afirma",
     "- Não promete resultado clínico, cura ou número fixo de sessões.",
-    "- Não usa o título de especialista sem registro de RQE.",
     "- Avaliações do Google ficam na ficha pública; o site não declara nota própria no schema.",
     "",
   ];

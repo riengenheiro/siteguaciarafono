@@ -1,5 +1,10 @@
 const PRODUCTION_ORIGIN = "https://amamentacao.doutoraescola.com.br";
 
+const REMOVED_PAGES = {
+  "/laserterapia-amamentacao-campinas/": "/consultoria-amamentacao-campinas/",
+  "/blog/laserterapia-na-amamentacao-fissuras-e-dores/": "/blog/fissura-no-mamilo-causas-e-cuidados/",
+};
+
 function isSitemapPath(pathname) {
   return pathname === "/sitemap-index.xml" || pathname.startsWith("/sitemap-");
 }
@@ -10,6 +15,12 @@ export async function onRequest(context) {
 
   if (host === "www.guaciarainstituto.com.br") {
     url.hostname = "guaciarainstituto.com.br";
+    return Response.redirect(url.toString(), 301);
+  }
+
+  const movedTo = REMOVED_PAGES[url.pathname.replace(/\/?$/, "/")];
+  if (movedTo) {
+    url.pathname = movedTo;
     return Response.redirect(url.toString(), 301);
   }
 

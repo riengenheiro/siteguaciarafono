@@ -41,7 +41,7 @@ O projeto na Cloudflare se chama `guaciara-instituto`. Na Cloudflare, não ative
 
 1. Publicar em `https://amamentacao.doutoraescola.com.br/`.
 2. Na Cloudflare, **não** ativar bloqueio de bots de IA nem Bot Fight Mode agressivo.
-3. Criar o e-mail `contato@guaciarainstituto.com.br` antes de divulgar o site.
+3. Confirmar que a caixa `guaciara@doutoraescola.com.br`, exibida no site, é lida.
 4. Cadastrar o site no Google Search Console e no Bing Webmaster Tools. Enviar `https://amamentacao.doutoraescola.com.br/sitemap-index.xml`.
 5. No Search Console, pedir indexação das páginas-pilar: home, sobre, fonoaudióloga em amamentação, consultora de amamentação, teste da linguinha, pós-frenotomia, pré-natal, guia de gestantes, contato e FAQ.
 6. Depois do deploy, avisar o Bing:

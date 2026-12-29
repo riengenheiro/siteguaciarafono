@@ -8,7 +8,7 @@ export const serviceCatalog = [
     href: "/fonoaudiologa-amamentacao-campinas/",
   },
   {
-    name: "Consultora de Amamentação em Campinas",
+    name: "Consultoria de Amamentação com Fonoaudióloga em Campinas",
     href: "/consultoria-amamentacao-campinas/",
   },
   {
@@ -28,16 +28,16 @@ export const serviceCatalog = [
     href: "/atendimento-domiciliar-campinas/",
   },
   {
-    name: "Laserterapia na Amamentação em Campinas",
-    href: "/laserterapia-amamentacao-campinas/",
-  },
-  {
     name: "Atendimento Online em Amamentação",
     href: "/atendimento-online/",
   },
   {
     name: "Introdução Alimentar em Campinas",
     href: "/introducao-alimentar-campinas/",
+  },
+  {
+    name: "Mentoria e Supervisão em Amamentação",
+    href: "/mentoria-e-supervisao/",
   },
 ] as const;
 
@@ -80,11 +80,6 @@ export const relatedByPath: Record<string, RelatedLink[]> = {
     { href: "/regioes-atendidas-campinas/", label: "Regiões atendidas" },
     { href: "/blog/atendimento-domiciliar-amamentacao-pos-parto/", label: "Visita domiciliar no pós-parto" },
   ],
-  "/laserterapia-amamentacao-campinas/": [
-    { href: "/consultoria-amamentacao-campinas/", label: "Consultoria em amamentação" },
-    { href: "/blog/fissura-no-mamilo-causas-e-cuidados/", label: "Fissura no mamilo" },
-    { href: "/blog/laserterapia-na-amamentacao-fissuras-e-dores/", label: "Como o laser entra no cuidado" },
-  ],
   "/atendimento-online/": [
     { href: "/consulta-pre-natal-amamentacao-campinas/", label: "Consulta pré-natal" },
     { href: "/teste-da-linguinha-campinas/", label: "Quando o exame precisa ser presencial" },
@@ -93,6 +88,11 @@ export const relatedByPath: Record<string, RelatedLink[]> = {
   "/introducao-alimentar-campinas/": [
     { href: "/linguagem-e-desenvolvimento-infantil/", label: "Linguagem e desenvolvimento infantil" },
     { href: "/blog/transicao-amamentacao-introducao-alimentar/", label: "Da amamentação à introdução alimentar" },
+  ],
+  "/mentoria-e-supervisao/": [
+    { href: "/para-profissionais/", label: "Canal para profissionais de saúde" },
+    { href: "/blog/mentoria-e-supervisao-amamentacao/", label: "Artigo sobre mentoria e supervisão" },
+    { href: "/sobre-dra-guaciara/", label: "Sobre a Dra. Guaciara" },
   ],
   "/linguagem-e-desenvolvimento-infantil/": [
     { href: "/introducao-alimentar-campinas/", label: "Introdução alimentar" },

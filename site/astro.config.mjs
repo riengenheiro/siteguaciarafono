@@ -26,6 +26,7 @@ const MAIN_SERVICES = new Set([
   '/guia-gestantes-amamentacao/',
   '/sobre-dra-guaciara/',
   '/contato/',
+  '/mentoria-e-supervisao/',
 ]);
 
 export default defineConfig({

@@ -16,7 +16,7 @@ export const siteConfig = {
   phoneDisplay: "(19) 3296-3977",
   phoneSchema: "+55-19-3296-3977",
   whatsappSchema: "+55-19-99432-7519",
-  email: "contato@guaciarainstituto.com.br",
+  email: "guaciara@doutoraescola.com.br",
 
   // Endereço atual no CNES (cód. 4205006). No dia da mudança de 2027, trocar só estes campos.
   address: {
@@ -47,7 +47,6 @@ export const siteConfig = {
 
   conditionalServices: {
     domiciliar: true,
-    laserterapia: true,
     introducaoAlimentar: true,
     online: true,
   },

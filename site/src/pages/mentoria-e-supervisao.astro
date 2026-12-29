@@ -1,0 +1,175 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import AnswerFirst from "../components/AnswerFirst.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
+import FaqSection, { type FaqItem } from "../components/FaqSection.astro";
+import RelatedLinks from "../components/RelatedLinks.astro";
+import { siteConfig } from "../data/site";
+
+const breadcrumbs = [
+  { name: "Início", href: "/" },
+  { name: "Mentoria e Supervisão" },
+];
+
+const faqs: FaqItem[] = [
+  {
+    question: "Qual a diferença entre mentoria e supervisão?",
+    answer:
+      "A mentoria acompanha o percurso da profissional: organização do atendimento, estudo e segurança para começar ou consolidar a prática. A supervisão olha o caso concreto: o que foi observado na mamada, quais hipóteses cabem e qual o próximo passo ético.",
+  },
+  {
+    question: "A mentoria substitui curso, graduação ou registro no conselho?",
+    answer:
+      "Não. A mentoria e a supervisão são uma troca baseada na experiência clínica. Não são curso de formação em amamentação e não substituem graduação, pós-graduação, registro no CRFa ou em outro conselho, nem horas oficiais de uma banca de certificação.",
+  },
+  {
+    question: "O atendimento é só para quem já atende em Campinas?",
+    answer:
+      "Não. A conversa pode ser combinada à distância. O ponto de partida é o WhatsApp, com a formação da profissional e o tipo de caso ou de dúvida que ela quer discutir.",
+  },
+];
+
+const caminhos = [
+  {
+    title: "Mentoria para consultoras de amamentação",
+    href: "/blog/mentoria-para-consultoras-de-amamentacao/",
+    foto: "mentoria-consultoras" as const,
+    desc: "Para quem atende famílias e quer organizar o raciocínio, o registro e a conversa com a rede de saúde.",
+  },
+  {
+    title: "Mentoria para fonoaudiólogas",
+    href: "/blog/mentoria-para-fonoaudiologas/",
+    foto: "mentoria-fonoaudiologas" as const,
+    desc: "Para fonoaudiólogas que estão entrando ou se firmando na amamentação, sucção neonatal e frênulo lingual.",
+  },
+  {
+    title: "Supervisão para consultoras",
+    href: "/blog/supervisao-para-consultoras-de-amamentacao/",
+    foto: "supervisao-consultoras" as const,
+    desc: "Discussão de casos clínicos, condutas e limites de atuação da consultora.",
+  },
+  {
+    title: "Supervisão para fonoaudiólogas",
+    href: "/blog/supervisao-para-fonoaudiologas/",
+    foto: "supervisao-fonoaudiologas" as const,
+    desc: "Supervisão clínica em amamentação, com foco na avaliação funcional do bebê e na mamada.",
+  },
+];
+---
+
+<BaseLayout
+  title="Mentoria e Supervisão em Amamentação | Guaciara"
+  description="Mentoria e supervisão em amamentação para consultoras e fonoaudiólogas, com a Dra. Guaciara Fornaciari em Campinas."
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  service={{
+    name: "Mentoria e Supervisão em Amamentação",
+    description:
+      "Mentoria e supervisão em amamentação para consultoras e fonoaudiólogas, com a Dra. Guaciara Fornaciari em Campinas.",
+  }}
+  waOrigem="mentoria-supervisao"
+  waMessage="Olá! Sou profissional e gostaria de saber sobre mentoria e supervisão em amamentação com a Dra. Guaciara."
+>
+  <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <Breadcrumbs items={breadcrumbs} />
+    <div class="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-sage">
+          Troca clínica • Consultoras e fonoaudiólogas
+        </p>
+        <h1 class="mt-2 text-3xl font-bold text-ink sm:text-4xl">
+          Mentoria e Supervisão em Amamentação
+        </h1>
+        <p class="mt-3 text-sm text-ink-muted">
+          {siteConfig.brandName} • {siteConfig.shortName} ({siteConfig.crfa})
+        </p>
+        <AnswerFirst summary="A Guaciara Fonoaudióloga, em Campinas, abre um espaço de mentoria e supervisão para consultoras de amamentação e fonoaudiólogas. É uma troca baseada na experiência clínica, com discussão de casos, conduta e raciocínio na mamada. Não é curso de formação nem substitui o registro profissional ou certificação." />
+        <div class="mt-6">
+          <WhatsAppCTA
+            origem="mentoria-supervisao-top"
+            message="Olá! Sou profissional e gostaria de saber sobre mentoria e supervisão em amamentação com a Dra. Guaciara."
+            label="Conversar sobre mentoria"
+          />
+        </div>
+      </div>
+      <PhotoFrame
+        foto="mentoria-supervisao"
+        eager
+        variant="soft"
+        fit="contain"
+        className="mx-auto w-full max-w-sm bg-white"
+      />
+    </div>
+
+    <section class="mt-12">
+      <h2 class="text-2xl font-semibold text-ink">Os quatro caminhos</h2>
+      <p class="mt-3 max-w-3xl text-base leading-relaxed text-ink-muted">
+        Consultoras de amamentação e fonoaudiólogas costumam chegar com a mesma pergunta: o curso
+        ensinou o conteúdo, mas o caso real ainda pede um olhar de quem já viu muitas mamadas.
+      </p>
+      <div class="mt-8 grid gap-6 md:grid-cols-2">
+        {caminhos.map((caminho) => (
+          <a href={caminho.href} class="card-soft group overflow-hidden transition hover:-translate-y-0.5">
+            <PhotoFrame
+              foto={caminho.foto}
+              variant="soft"
+              fit="contain"
+              className="h-64 rounded-none bg-white"
+            />
+            <div class="p-6">
+              <h3 class="text-lg font-semibold text-ink group-hover:text-clay">{caminho.title}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-muted">{caminho.desc}</p>
+              <span class="mt-4 inline-block text-xs font-semibold text-clay">Ler o caminho completo →</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="card-soft mt-10 p-6 sm:p-8">
+      <h2 class="text-xl font-semibold text-ink">O que este espaço não é</h2>
+      <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+        Não são curso de formação em amamentação e não substituem graduação, pós-graduação, registro
+        no conselho nem horas oficiais de uma banca de certificação. Também não atendem a família no lugar da
+        profissional que já acompanha o caso. O objetivo é apoiar quem atende, com ética e sem
+        promessa de resultado.
+      </p>
+      <p class="mt-3 text-sm leading-relaxed text-ink-muted">
+        Para encaminhamento de pacientes, o canal continua sendo a página
+        <a href="/para-profissionais/" class="font-semibold text-clay underline">Para profissionais de saúde</a>.
+        Os quatro caminhos também estão no
+        <a href="/blog/mentoria-e-supervisao-amamentacao/" class="font-semibold text-clay underline">artigo de mentoria e supervisão</a>.
+      </p>
+    </section>
+
+    <FaqSection items={faqs} />
+
+    <RelatedLinks
+      title="Páginas relacionadas"
+      links={[
+        { href: "/para-profissionais/", label: "Canal para profissionais de saúde" },
+        { href: "/blog/mentoria-e-supervisao-amamentacao/", label: "Artigo sobre mentoria e supervisão" },
+        { href: "/sobre-dra-guaciara/", label: "Sobre a Dra. Guaciara" },
+      ]}
+    />
+
+    <section class="card-soft mt-8 bg-blush-soft p-8 sm:p-10">
+      <h2 class="font-serif text-2xl font-semibold text-ink sm:text-3xl">
+        Quer conversar sobre mentoria ou supervisão?
+      </h2>
+      <p class="mt-3 max-w-2xl text-sm leading-relaxed text-ink-muted sm:text-base">
+        Conte sua formação e se a dúvida é de percurso ou de um caso concreto. A conversa começa
+        pelo WhatsApp.
+      </p>
+      <div class="mt-6">
+        <WhatsAppCTA
+          origem="mentoria-supervisao-bottom"
+          message="Olá! Sou profissional e gostaria de saber sobre mentoria e supervisão em amamentação com a Dra. Guaciara."
+          label="Conversar sobre mentoria"
+        />
+      </div>
+    </section>
+  </article>
+</BaseLayout>

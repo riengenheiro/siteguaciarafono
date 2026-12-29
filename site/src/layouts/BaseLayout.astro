@@ -59,6 +59,7 @@ const navLinks = [
   { label: "Teste da Linguinha", href: "/teste-da-linguinha-campinas/" },
   { label: "Gestantes", href: "/guia-gestantes-amamentacao/" },
   { label: "Para Médicos", href: "/para-profissionais/" },
+  { label: "Mentoria", href: "/mentoria-e-supervisao/" },
   { label: "Guia / Blog", href: "/blog/" },
   { label: "Sobre", href: "/sobre-dra-guaciara/" },
   { label: "Contato", href: "/contato/" },
@@ -214,9 +215,6 @@ const navLinks = [
             {siteConfig.conditionalServices.domiciliar && (
               <li><a href="/atendimento-domiciliar-campinas/" class="hover:text-clay">Atendimento Domiciliar</a></li>
             )}
-            {siteConfig.conditionalServices.laserterapia && (
-              <li><a href="/laserterapia-amamentacao-campinas/" class="hover:text-clay">Laserterapia Mamilar</a></li>
-            )}
             {siteConfig.conditionalServices.online && (
               <li><a href="/atendimento-online/" class="hover:text-clay">Atendimento Online</a></li>
             )}
@@ -228,7 +226,7 @@ const navLinks = [
           <ul class="mt-3 space-y-2 text-sm text-ink-muted">
             <li><a href="/guia-gestantes-amamentacao/" class="hover:text-clay">Guia Gestantes (Primeiras 72h)</a></li>
             <li><a href="/para-profissionais/" class="hover:text-clay">Para Pediatras e Profissionais</a></li>
-            <li><a href="/blog/mentoria-e-supervisao-amamentacao/" class="hover:text-clay">Mentoria e Supervisão</a></li>
+            <li><a href="/mentoria-e-supervisao/" class="hover:text-clay">Mentoria e Supervisão</a></li>
             {siteConfig.conditionalServices.introducaoAlimentar && (
               <li><a href="/introducao-alimentar-campinas/" class="hover:text-clay">Introdução Alimentar</a></li>
             )}

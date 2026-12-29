@@ -94,16 +94,6 @@ const mainServices = [
         },
       ]
     : []),
-  ...(siteConfig.conditionalServices.laserterapia
-    ? [
-        {
-          title: "Laserterapia Mamilar",
-          href: "/laserterapia-amamentacao-campinas/",
-          desc: "Recurso coadjuvante para conforto da fissura, sempre junto com o ajuste da pega.",
-          foto: "detalhe-maos" as const,
-        },
-      ]
-    : []),
   ...(siteConfig.conditionalServices.online
     ? [
         {
@@ -349,6 +339,35 @@ const mainServices = [
       </div>
     </div>
 
+    <div class="card-soft overflow-hidden">
+      <div class="grid items-center gap-0 md:grid-cols-[220px_1fr]">
+        <PhotoFrame
+          foto="mentoria-supervisao"
+          variant="soft"
+          fit="contain"
+          className="h-64 rounded-none bg-white md:h-full"
+        />
+        <div class="p-6 sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-sage">Para profissionais</p>
+          <h2 class="mt-1 text-2xl font-semibold text-ink">Mentoria e supervisão em amamentação</h2>
+          <p class="mt-2 text-sm text-ink-muted sm:text-base">
+            A Dra. Guaciara acompanha consultoras de amamentação e fonoaudiólogas em
+            <a href="/mentoria-e-supervisao/" class="font-semibold text-clay underline">mentoria e supervisão clínica</a>.
+            Há caminhos próprios para
+            <a href="/blog/mentoria-para-consultoras-de-amamentacao/" class="font-semibold text-clay underline">consultoras</a>
+            e para
+            <a href="/blog/mentoria-para-fonoaudiologas/" class="font-semibold text-clay underline">fonoaudiólogas</a>.
+          </p>
+          <a
+            href="/mentoria-e-supervisao/"
+            class="mt-4 inline-flex min-h-11 items-center rounded-full border border-sage px-5 py-2.5 text-sm font-semibold text-sage-dark transition hover:bg-sage-soft"
+          >
+            Ver mentoria e supervisão
+          </a>
+        </div>
+      </div>
+    </div>
+
     <section class="card-soft p-6 sm:p-8">
       <h2 class="text-2xl font-semibold text-ink">Onde encontrar cada orientação</h2>
       <ul class="mt-4 grid gap-2 text-sm sm:grid-cols-2">
@@ -357,7 +376,7 @@ const mainServices = [
         <li><a href="/contato/" class="font-semibold text-clay underline">Endereço, horários e agendamento</a></li>
         <li><a href="/blog/" class="font-semibold text-clay underline">Guia e artigos de amamentação</a></li>
         <li><a href="/blog/guia-completo-amamentacao-em-campinas/" class="font-semibold text-clay underline">Guia completo de amamentação em Campinas</a></li>
-        <li><a href="/blog/mentoria-e-supervisao-amamentacao/" class="font-semibold text-clay underline">Mentoria e supervisão para consultoras e fonoaudiólogas</a></li>
+        <li><a href="/mentoria-e-supervisao/" class="font-semibold text-clay underline">Mentoria e supervisão para consultoras e fonoaudiólogas</a></li>
         <li><a href="/mapa-do-site/" class="font-semibold text-clay underline">Mapa do site</a></li>
       </ul>
     </section>

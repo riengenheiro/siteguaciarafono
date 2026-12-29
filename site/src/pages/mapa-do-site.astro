@@ -27,9 +27,6 @@ const groups = [
       ...(siteConfig.conditionalServices.domiciliar
         ? [{ href: "/atendimento-domiciliar-campinas/", label: "Atendimento domiciliar" }]
         : []),
-      ...(siteConfig.conditionalServices.laserterapia
-        ? [{ href: "/laserterapia-amamentacao-campinas/", label: "Laserterapia na amamentação" }]
-        : []),
       ...(siteConfig.conditionalServices.online
         ? [{ href: "/atendimento-online/", label: "Atendimento online" }]
         : []),
@@ -43,12 +40,13 @@ const groups = [
     links: [
       { href: "/sobre-dra-guaciara/", label: "Sobre a Dra. Guaciara Fornaciari" },
       { href: "/para-profissionais/", label: "Para profissionais de saúde" },
+      { href: "/mentoria-e-supervisao/", label: "Mentoria e supervisão em amamentação" },
       { href: "/linguagem-e-desenvolvimento-infantil/", label: "Linguagem e desenvolvimento infantil" },
       { href: "/regioes-atendidas-campinas/", label: "Regiões atendidas em Campinas e RMC" },
       { href: "/faq/", label: "Perguntas frequentes" },
       { href: "/contato/", label: "Contato e agendamento" },
       { href: "/blog/", label: "Guia e artigos" },
-      { href: "/blog/mentoria-e-supervisao-amamentacao/", label: "Mentoria e supervisão em amamentação" },
+      { href: "/blog/mentoria-e-supervisao-amamentacao/", label: "Artigo: mentoria e supervisão" },
     ],
   },
   {

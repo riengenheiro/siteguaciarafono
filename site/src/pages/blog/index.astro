@@ -63,6 +63,27 @@ const breadcrumbs = [
       <PhotoFrame foto="hero-mae-bebe" eager variant="arch" className="mx-auto w-full max-w-sm" />
     </div>
 
+    <a
+      href="/mentoria-e-supervisao/"
+      class="card-soft mt-10 grid overflow-hidden transition hover:-translate-y-0.5 md:grid-cols-[220px_1fr]"
+    >
+      <PhotoFrame
+        foto="mentoria-supervisao"
+        variant="soft"
+        fit="contain"
+        className="h-56 rounded-none bg-white md:h-full"
+      />
+      <div class="p-6 sm:p-8">
+        <p class="text-xs font-bold uppercase tracking-wider text-sage">Para profissionais</p>
+        <h2 class="mt-1 text-2xl font-semibold text-ink">Mentoria e supervisão em amamentação</h2>
+        <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+          Espaço para consultoras de amamentação e fonoaudiólogas discutirem casos, conduta e
+          raciocínio clínico na mamada.
+        </p>
+        <span class="mt-4 inline-block text-xs font-semibold text-clay">Abrir a página de mentoria →</span>
+      </div>
+    </a>
+
     {categories.map((category) => {
       const grouped = posts.filter((post) => post.data.category === category);
       return (

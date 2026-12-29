@@ -3,29 +3,56 @@ title: "Como saber se a pega do bebê está correta: guia visual e sinais práti
 seoTitle: "Pega correta na amamentação | Guaciara Fonoaudióloga"
 description: "Aprenda a observar boca, lábios, queixo e postura para identificar uma pega profunda e confortável durante a amamentação."
 pubDate: "2026-12-17"
+updatedDate: "2026-12-29"
 category: "Primeiros Dias"
 draft: false
-answerFirst: "Na pega correta, o bebê abocanha grande parte da aréola — principalmente a região inferior — com a boca bem aberta, lábios voltados para fora (boca de peixinho), queixo encostado na mama e bochechas arredondadas. A mamada ocorre sem estalos, sem covinhas e sem dor contínua para a mãe."
+answerFirst: "Na pega correta, o bebê abocanha o mamilo e boa parte da aréola, com a boca bem aberta, o lábio inferior virado para fora, o queixo encostado na mama e mais aréola visível acima da boca do que abaixo. A mamada segue sem dor contínua para a mãe."
 waMessage: "Olá! Li o guia sobre pega correta no site e gostaria de agendar uma consultoria de amamentação em Campinas."
 faqs:
   - question: "Se o lábio do bebê estiver virado para dentro, devo corrigir?"
-    answer: "Lábios invertidos costumam indicar pega rasa ou tensão orofacial. Ajustar a postura e verificar a abertura da boca ajuda; se persistir, vale avaliação fonoaudiológica."
+    answer: "Os lábios devem ficar curvados para fora. Vale ajustar a posição e esperar o bebê abrir bem a boca antes de aproximá-lo; se o lábio continuar virado para dentro, peça uma avaliação da mamada."
   - question: "A pega pode parecer certa por fora e ainda assim doer?"
-    answer: "Sim. Alterações na movimentação da língua ou no frênulo lingual podem gerar atrito interno mesmo quando a boca parece bem aberta externamente."
+    answer: "Pode. Há outras causas de dor, como disfunções orais do bebê, frênulo lingual curto, mamilos planos ou infecções. Se a posição e a pega estão corretas e a dor continua, procure um profissional de saúde."
+references:
+  - title: "Ministério da Saúde. Aleitamento materno e alimentação complementar. Cadernos de Atenção Básica nº 23 (2015)"
+    url: "https://bvsms.saude.gov.br/bvs/publicacoes/saude_crianca_aleitamento_materno_cab23.pdf"
+  - title: "Sociedade Brasileira de Pediatria. Problemas mais frequentes com as mamas"
+    url: "https://www.sbp.com.br/pediatria-para-familias/aleitamento-materno/problemas-mais-frequentes-com-as-mamas/"
 ---
 
-Uma boa pega é a base para uma amamentação confortável e eficiente. Pequenos ajustes de milímetros no posicionamento costumam transformar completamente a experiência de mãe e bebê.
+Uma boa pega ajuda o bebê a retirar o leite com eficiência e protege o mamilo. Segundo o Ministério da Saúde, a pega inadequada dificulta o esvaziamento da mama, pode reduzir a produção de leite e machucar os mamilos.
 
-## 5 sinais práticos de uma pega profunda
+## Primeiro, a posição
 
-Na pega profunda, o bebê abocanha boa parte da aréola, sobretudo por baixo, com a boca bem aberta e os lábios virados para fora. A mãe sente tração no início e, em seguida, a mamada segue sem beliscão contínuo. Os cinco sinais abaixo servem para observar uma mamada em casa, antes da consulta.
+A Organização Mundial da Saúde destaca quatro pontos para o posicionamento:
 
-1. **Alinhamento corporal:** orelha, ombro e quadril do bebê formam uma linha reta, com a barriga voltada para o corpo da mãe.
-2. **Boca bem aberta antes de abocanhar:** o bebê deve abrir a boca amplamente antes de ser trazido ao seio, e não "sugar o mamilo como espaguete".
-3. **Mais aréola visível acima do lábio superior:** o abocanhamento é assimétrico, pegando mais tecido mamário pela parte de baixo.
-4. **Queixo tocando a mama e nariz livre:** o contato firme do queixo dá estabilidade para a mandíbula ordenhar o leite.
-5. **Ritmo de sucção e deglutição:** após sugadas rápidas iniciais, o bebê entra em ritmo mais lento e profundo, com pausas suaves para engolir.
+1. **Rosto de frente para a mama**, com o nariz na altura do mamilo.
+2. **Corpo do bebê próximo ao da mãe**, barriga com barriga.
+3. **Cabeça e tronco alinhados**, sem o pescoço torcido.
+4. **Bebê bem apoiado**, com as nádegas firmes.
+
+A mãe também precisa estar confortável, relaxada e apoiada. Se segurar a mama, deixe a aréola livre, com a mão em formato de "C", e evite os dedos em "tesoura". É o bebê que vai até a mama, e não a mama que vai até o bebê.
+
+## Sinais de uma pega adequada
+
+- Mais aréola visível **acima** da boca do que abaixo.
+- **Boca bem aberta** antes e durante a mamada.
+- **Lábio inferior virado para fora**.
+- **Queixo tocando a mama** e narinas livres.
+- Mandíbula em movimento e deglutição que se vê ou se ouve.
 
 ## Sinais de alerta durante a mamada
 
-Se você observa bochechas fazendo covinhas, estalos frequentes, lábios muito apertados para dentro ou mamilo saindo deformado ("em forma de batom"), a sucção pode estar superficial. Nossa equipe de [consultoria em amamentação em Campinas](/consultoria-amamentacao-campinas/) avalia esses detalhes ao vivo para orientar ajustes personalizados.
+- Bochechas encovadas a cada sucção.
+- Estalos ou ruídos da língua.
+- Mama esticada ou deformada enquanto o bebê mama.
+- Mamilo achatado, esbranquiçado ou com estrias vermelhas quando o bebê solta.
+- Dor para amamentar.
+
+## Duas dicas práticas
+
+**Mama muito cheia:** a aréola dura dificulta a pega. Retire manualmente um pouco de leite antes de oferecer o peito.
+
+**Precisa interromper a mamada?** Coloque o dedo mínimo limpo no canto da boca do bebê para desfazer o vácuo antes de afastá-lo. Puxar sem isso machuca o mamilo.
+
+Se os sinais de alerta aparecem com frequência, a [consultoria em amamentação em Campinas](/consultoria-amamentacao-campinas/) observa uma mamada real e orienta os ajustes para a sua dupla.
