@@ -1,6 +1,6 @@
 ---
 title: "Língua presa (anquiloglossia) e amamentação: sinais no bebê e na mãe"
-seoTitle: "Língua presa e amamentação | Guaciara Instituto"
+seoTitle: "Língua presa e amamentação | Guaciara Fonoaudióloga"
 description: "Conheça os sinais clínicos da anquiloglossia no recém-nascido e como a avaliação fonoaudiológica orienta o tratamento seguro."
 pubDate: "2026-12-17"
 category: "Língua Presa"
@@ -34,4 +34,4 @@ A mãe sente o efeito da língua presa na pele e na transferência, mesmo quando
 
 ## Avaliação completa e pós-frenotomia
 
-No Guaciara Instituto, avaliamos o bebê globalmente no [Teste da Linguinha em Campinas](/teste-da-linguinha-campinas/) e entregamos laudo técnico claro para o pediatra e o odontopediatra. Caso a frenotomia seja realizada, seguimos com o [acompanhamento pós-frenotomia](/pos-frenotomia-campinas/) para consolidar a nova mobilidade lingual.
+Na Guaciara Fonoaudióloga, avaliamos o bebê globalmente no [Teste da Linguinha em Campinas](/teste-da-linguinha-campinas/) e entregamos laudo técnico claro para o pediatra e o odontopediatra. Caso a frenotomia seja realizada, seguimos com o [acompanhamento pós-frenotomia](/pos-frenotomia-campinas/) para consolidar a nova mobilidade lingual.

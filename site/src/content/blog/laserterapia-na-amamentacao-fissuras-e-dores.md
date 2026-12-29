@@ -5,7 +5,7 @@ description: "Saiba como a laserterapia de baixa potência auxilia no alívio da
 pubDate: "2026-12-17"
 category: "Primeiros Dias"
 draft: false
-answerFirst: "A laserterapia de baixa potência é um recurso usado junto com a avaliação da pega e da sucção. Ela pode ajudar no conforto da fissura mamilar. Sem ajustar a forma como o bebê mama, a lesão tende a voltar. Por isso, no Guaciara Instituto, o laser é coadjuvante — nunca substitui a avaliação fonoaudiológica completa."
+answerFirst: "A laserterapia de baixa potência é um recurso usado junto com a avaliação da pega e da sucção. Ela pode ajudar no conforto da fissura mamilar. Sem ajustar a forma como o bebê mama, a lesão tende a voltar. Por isso, na Guaciara Fonoaudióloga, o laser é coadjuvante — nunca substitui a avaliação fonoaudiológica completa."
 waMessage: "Olá! Gostaria de saber mais sobre avaliação da amamentação e laserterapia em Campinas."
 faqs:
   - question: "A aplicação do laser dói ou aquece a mama?"

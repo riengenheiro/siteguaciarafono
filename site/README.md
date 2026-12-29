@@ -1,4 +1,4 @@
-# Guaciara Instituto de Fonoaudiologia — Site Oficial (Astro + Tailwind)
+# Guaciara Fonoaudióloga — Site Oficial (Astro + Tailwind)
 
 Site estático para SEO local, Bing/IndexNow e leitura por buscadores e IAs.
 
@@ -39,21 +39,21 @@ O projeto na Cloudflare se chama `guaciara-instituto`. Na Cloudflare, não ative
 
 ## Checklist no dia da publicação
 
-1. Publicar em `https://guaciarainstituto.com.br/` e redirecionar `www` para esse domínio.
+1. Publicar em `https://amamentacao.doutoraescola.com.br/`.
 2. Na Cloudflare, **não** ativar bloqueio de bots de IA nem Bot Fight Mode agressivo.
 3. Criar o e-mail `contato@guaciarainstituto.com.br` antes de divulgar o site.
-4. Cadastrar o site no Google Search Console e no Bing Webmaster Tools. Enviar `https://guaciarainstituto.com.br/sitemap-index.xml`.
-5. No Search Console, pedir indexação das páginas-pilar: home, sobre, fonoaudióloga em amamentação, consultoria, teste da linguinha, pós-frenotomia, pré-natal, guia de gestantes, contato e FAQ.
+4. Cadastrar o site no Google Search Console e no Bing Webmaster Tools. Enviar `https://amamentacao.doutoraescola.com.br/sitemap-index.xml`.
+5. No Search Console, pedir indexação das páginas-pilar: home, sobre, fonoaudióloga em amamentação, consultora de amamentação, teste da linguinha, pós-frenotomia, pré-natal, guia de gestantes, contato e FAQ.
 6. Depois do deploy, avisar o Bing:
 
 ```bash
-INDEXNOW_HOST=guaciarainstituto.com.br npm run indexnow
+INDEXNOW_HOST=amamentacao.doutoraescola.com.br npm run indexnow
 ```
 
 7. Colocar o site novo no campo Website da ficha atual do Google Maps, sem criar ficha nova.
 8. Preencher `ga4Id` e `clarityId` em `src/data/site.ts` quando as contas existirem. Sem esses IDs, o site continua indexável; só a medição fica desligada.
 9. Atualizar Doctoralia, Bing Places, Apple Business Connect, Foursquare e Waze com o mesmo nome, endereço, telefone e site. O perfil atual da Doctoralia ainda mostra outro endereço e não deve ser ligado no `sameAs` até essa correção.
-10. Não usar o canal Doutora Escola como perfil do Instituto de amamentação.
+10. Não usar o canal Doutora Escola como perfil da fonoaudióloga de amamentação.
 
 ## Dados que ainda dependem de confirmação humana
 

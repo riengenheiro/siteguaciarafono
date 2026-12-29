@@ -43,5 +43,5 @@ jobs:
       - name: Avisar o IndexNow
         if: steps.deploy.outputs.deployed == 'true'
         env:
-          INDEXNOW_HOST: guaciarainstituto.com.br
+          INDEXNOW_HOST: amamentacao.doutoraescola.com.br
         run: node scripts/indexnow.mjs

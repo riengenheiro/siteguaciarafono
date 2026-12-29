@@ -49,4 +49,5 @@ Allow: /
 User-agent: anthropic-ai
 Allow: /
 
-Sitemap: https://guaciarainstituto.com.br/sitemap-index.xml
+# Host canonico: amamentacao.doutoraescola.com.br
+Sitemap: https://amamentacao.doutoraescola.com.br/sitemap-index.xml

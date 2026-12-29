@@ -47,7 +47,7 @@ const graph: Record<string, unknown>[] = [
     name: siteConfig.brandName,
     url: `${baseUrl}/`,
     description:
-      "O Guaciara Instituto de Fonoaudiologia, em Campinas, liderado pela fonoaudióloga Dra. Guaciara Fornaciari (CRFa 2-6112-6, PUC-Campinas), é referência em apoio à amamentação, teste da linguinha e acompanhamento de bebês.",
+      "A Dra. Guaciara Fornaciari (CRFa 2-6112-6, PUC-Campinas), Guaciara Fonoaudióloga em Campinas, é referência em apoio à amamentação, teste da linguinha e acompanhamento de bebês.",
     hasMap: siteConfig.googleReviews.url,
     telephone: siteConfig.whatsappSchema,
     email: siteConfig.email,
@@ -118,7 +118,7 @@ const graph: Record<string, unknown>[] = [
     "@type": "Person",
     "@id": `${baseUrl}/#person`,
     name: siteConfig.legalName,
-    alternateName: siteConfig.shortName,
+    alternateName: [siteConfig.shortName, siteConfig.brandName],
     url: `${baseUrl}/sobre-dra-guaciara/`,
     description:
       "Fonoaudióloga pela PUC-Campinas (2004, CRFa 2-6112-6) com mais de 20 anos de clínica e atuação em amamentação, sucção neonatal e Teste da Linguinha em Campinas.",

@@ -8,7 +8,7 @@ import FaqSection from "../../components/FaqSection.astro";
 import PhotoFrame from "../../components/PhotoFrame.astro";
 import RelatedLinks from "../../components/RelatedLinks.astro";
 import { seoTitle, siteConfig } from "../../data/site";
-import { categoryFotoKey } from "../../data/fotos";
+import { blogFotoKey } from "../../data/fotos";
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog", ({ data }) => !data.draft);
@@ -34,6 +34,7 @@ const serviceByCategory: Record<string, { href: string; label: string }> = {
   "Língua Presa": { href: "/teste-da-linguinha-campinas/", label: "Teste da Linguinha em Campinas" },
   "Transição Alimentar": { href: "/introducao-alimentar-campinas/", label: "Introdução alimentar em Campinas" },
   "Primeiros Dias": { href: "/consultoria-amamentacao-campinas/", label: "Consultoria em amamentação em Campinas" },
+  "Mentoria e Supervisão": { href: "/para-profissionais/", label: "Canal para profissionais de saúde" },
 };
 
 const siblings = (await getCollection("blog", ({ data }) => !data.draft))
@@ -64,15 +65,20 @@ const related = [
     url: articleUrl,
   }}
   waOrigem={`blog-${post.id}`}
-  waMessage={post.data.waMessage ?? "Olá! Li um artigo no site do Guaciara Instituto e gostaria de agendar atendimento."}
+  waMessage={post.data.waMessage ?? "Olá! Li um artigo no site da Guaciara Fonoaudióloga e gostaria de agendar atendimento."}
 >
   <article class="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
     <Breadcrumbs items={breadcrumbs} />
     <PhotoFrame
-      foto={categoryFotoKey(post.data.category)}
+      foto={blogFotoKey(post.id, post.data.category)}
       eager
       variant="soft"
-      className="mb-6 h-52 w-full sm:h-64"
+      fit={post.data.category === "Mentoria e Supervisão" ? "contain" : "cover"}
+      className={
+        post.data.category === "Mentoria e Supervisão"
+          ? "mb-6 mx-auto w-full max-w-md bg-white"
+          : "mb-6 h-64 w-full sm:h-80"
+      }
     />
     <span class="rounded-full bg-blush-soft px-3 py-1 text-xs font-semibold text-clay">
       {post.data.category}
@@ -95,10 +101,15 @@ const related = [
     <RelatedLinks title="Leituras e serviços relacionados" links={related} />
 
     <div class="card-soft mt-10 p-6 sm:p-8">
-      <h2 class="text-xl font-semibold text-ink">Precisa de avaliação individualizada em Campinas?</h2>
+      <h2 class="text-xl font-semibold text-ink">
+        {post.data.category === "Mentoria e Supervisão"
+          ? "Quer conversar sobre mentoria ou supervisão?"
+          : "Precisa de avaliação individualizada em Campinas?"}
+      </h2>
       <p class="mt-2 text-sm text-ink-muted">
-        Converse com nossa equipe pelo WhatsApp para verificar horários de atendimento com a{" "}
-        {siteConfig.shortName} ({siteConfig.crfa}).
+        {post.data.category === "Mentoria e Supervisão"
+          ? `Converse pelo WhatsApp com a ${siteConfig.shortName} (${siteConfig.crfa}) sobre mentoria ou supervisão em amamentação.`
+          : `Converse com nossa equipe pelo WhatsApp para verificar horários de atendimento com a ${siteConfig.shortName} (${siteConfig.crfa}).`}
       </p>
       <div class="mt-4">
         <WhatsAppCTA

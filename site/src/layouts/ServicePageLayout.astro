@@ -80,7 +80,13 @@ const related = relatedByPath[Astro.url.pathname] ?? [];
 
       </div>
 
-      <PhotoFrame foto={fotoKey} eager variant="arch" className="mx-auto w-full max-w-md" />
+      <PhotoFrame
+        foto={fotoKey}
+        eager
+        variant={fotoKey === "freio-lingua" ? "soft" : "arch"}
+        fit={fotoKey === "atendimento-online" || fotoKey === "freio-lingua" ? "contain" : "cover"}
+        className="mx-auto w-full max-w-md"
+      />
     </div>
 
     <AnswerFirst summary={answerFirst} />

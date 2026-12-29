@@ -10,7 +10,30 @@ export type FotoKey =
   | "blog-gestacao"
   | "blog-primeiros-dias"
   | "blog-lingua-presa"
-  | "blog-transicao";
+  | "blog-transicao"
+  | "freio-lingua"
+  | "exame-luva"
+  | "mama-pega"
+  | "mama-recem-nascido"
+  | "leite-copo"
+  | "leite-estoque"
+  | "bebe-laco-rosa"
+  | "bebe-vermelho"
+  | "atendimento-online"
+  | "introducao-alimentar"
+  | "ia-amarelo"
+  | "ia-pao"
+  | "ia-maos"
+  | "ia-maca"
+  | "ia-fruta"
+  | "ia-carrinho"
+  | "ia-babador"
+  | "ia-sorriso"
+  | "mentoria-supervisao"
+  | "mentoria-consultoras"
+  | "mentoria-fonoaudiologas"
+  | "supervisao-consultoras"
+  | "supervisao-fonoaudiologas";
 
 export interface FotoMeta {
   key: FotoKey;
@@ -22,52 +45,167 @@ export const fotoCatalog: Record<FotoKey, FotoMeta> = {
   "hero-mae-bebe": {
     key: "hero-mae-bebe",
     fileStems: ["hero-mae-bebe"],
-    alt: "Mãe sorrindo olhando para o bebê no colo, em luz natural",
+    alt: "Bebê mamando no peito, com laço rosa na cabeça",
   },
   "retrato-dra": {
     key: "retrato-dra",
     fileStems: ["retrato-dra"],
-    alt: "Retrato da Dra. Guaciara Fornaciari, fonoaudióloga",
+    alt: "Retrato da Dra. Guaciara Fornaciari, fonoaudióloga, em consultório",
   },
   "dra-atendimento": {
     key: "dra-atendimento",
     fileStems: ["dra-atendimento"],
-    alt: "Dra. Guaciara Fornaciari em atendimento com mãe e bebê",
+    alt: "Avaliação do frênulo lingual do bebê, com a língua elevada e o freio visível",
   },
   "detalhe-maos": {
     key: "detalhe-maos",
     fileStems: ["detalhe-maos"],
-    alt: "Mãos de mãe acolhendo o bebê com cuidado",
+    alt: "Mãe amamentando o bebê no colo",
   },
   "detalhe-olhar": {
     key: "detalhe-olhar",
     fileStems: ["detalhe-olhar"],
-    alt: "Mãe olhando com carinho para o bebê",
+    alt: "Mãe amamentando o bebê, com o rosto próximo ao peito",
   },
   gestante: {
     key: "gestante",
     fileStems: ["gestante"],
-    alt: "Gestante em ambiente acolhedor, preparando-se para o nascimento",
+    alt: "Gestante em consulta pré-natal de amamentação no consultório",
   },
   "blog-gestacao": {
     key: "blog-gestacao",
     fileStems: ["blog-gestacao", "gestante"],
-    alt: "Momento de espera e cuidado na gestação",
+    alt: "Gestante em consulta pré-natal de amamentação no consultório",
   },
   "blog-primeiros-dias": {
     key: "blog-primeiros-dias",
     fileStems: ["blog-primeiros-dias", "hero-mae-bebe"],
-    alt: "Mãe e recém-nascido nos primeiros dias de vida",
+    alt: "Bebê mamando, com laço rosa na cabeça",
   },
   "blog-lingua-presa": {
     key: "blog-lingua-presa",
     fileStems: ["blog-lingua-presa", "dra-atendimento"],
-    alt: "Cuidado fonoaudiológico com bebê e família",
+    alt: "Detalhe do frênulo lingual do bebê durante avaliação clínica",
+  },
+  "freio-lingua": {
+    key: "freio-lingua",
+    fileStems: ["freio-lingua"],
+    alt: "Ilustração comparando o freio lingual restrito antes e a mobilidade da língua depois da frenotomia",
+  },
+  "exame-luva": {
+    key: "exame-luva",
+    fileStems: ["exame-luva"],
+    alt: "Mão com luva mostrando a boca do recém-nascido durante a avaliação",
+  },
+  "mama-pega": {
+    key: "mama-pega",
+    fileStems: ["mama-pega", "hero-mae-bebe"],
+    alt: "Detalhe da pega do bebê durante a mamada",
+  },
+  "mama-recem-nascido": {
+    key: "mama-recem-nascido",
+    fileStems: ["mama-recem-nascido", "blog-primeiros-dias"],
+    alt: "Recém-nascido mamando no peito nos primeiros dias",
+  },
+  "leite-copo": {
+    key: "leite-copo",
+    fileStems: ["leite-copo"],
+    alt: "Copo com leite materno ordenhado",
+  },
+  "leite-estoque": {
+    key: "leite-estoque",
+    fileStems: ["leite-estoque"],
+    alt: "Estoque de leite materno em saquinhos no refrigerador",
   },
   "blog-transicao": {
     key: "blog-transicao",
-    fileStems: ["blog-transicao", "detalhe-maos"],
-    alt: "Família acompanhando a transição alimentar do bebê",
+    fileStems: ["blog-transicao", "introducao-alimentar", "bebe-laco-rosa"],
+    alt: "Bebê de blusa rosa levando um pedaço de fruta à boca na introdução alimentar",
+  },
+  "bebe-laco-rosa": {
+    key: "bebe-laco-rosa",
+    fileStems: ["bebe-laco-rosa"],
+    alt: "Bebê de bruços com laço rosa, olhando para a câmera",
+  },
+  "bebe-vermelho": {
+    key: "bebe-vermelho",
+    fileStems: ["bebe-vermelho"],
+    alt: "Bebê deitado, com blusa vermelha e laço branco",
+  },
+  "atendimento-online": {
+    key: "atendimento-online",
+    fileStems: ["atendimento-online", "retrato-dra"],
+    alt: "Dra. Guaciara Fornaciari em atendimento online de fonoaudiologia",
+  },
+  "introducao-alimentar": {
+    key: "introducao-alimentar",
+    fileStems: ["introducao-alimentar"],
+    alt: "Bebê de blusa rosa levando um pedaço de fruta à boca na introdução alimentar",
+  },
+  "ia-amarelo": {
+    key: "ia-amarelo",
+    fileStems: ["ia-amarelo"],
+    alt: "Bebê de blusa amarela levando um pedaço de alimento à boca",
+  },
+  "ia-pao": {
+    key: "ia-pao",
+    fileStems: ["ia-pao"],
+    alt: "Bebê no cadeirão segurando um pedaço de pão",
+  },
+  "ia-maos": {
+    key: "ia-maos",
+    fileStems: ["ia-maos"],
+    alt: "Bebê no cadeirão levando comida à boca com as mãos",
+  },
+  "ia-maca": {
+    key: "ia-maca",
+    fileStems: ["ia-maca"],
+    alt: "Bebê segurando uma maçã durante a introdução alimentar",
+  },
+  "ia-fruta": {
+    key: "ia-fruta",
+    fileStems: ["ia-fruta"],
+    alt: "Bebê comendo fruta e olhando para a câmera",
+  },
+  "ia-carrinho": {
+    key: "ia-carrinho",
+    fileStems: ["ia-carrinho"],
+    alt: "Bebê no carrinho segurando brócolis e um pedaço de fruta",
+  },
+  "ia-babador": {
+    key: "ia-babador",
+    fileStems: ["ia-babador"],
+    alt: "Bebê de babador comendo sozinho no cadeirão",
+  },
+  "ia-sorriso": {
+    key: "ia-sorriso",
+    fileStems: ["ia-sorriso"],
+    alt: "Bebê sorrindo no cadeirão, com blusa amarela",
+  },
+  "mentoria-supervisao": {
+    key: "mentoria-supervisao",
+    fileStems: ["mentoria-supervisao"],
+    alt: "Dra. Guaciara Fornaciari em evento de mentoria e supervisão profissional",
+  },
+  "mentoria-consultoras": {
+    key: "mentoria-consultoras",
+    fileStems: ["mentoria-consultoras"],
+    alt: "Dra. Guaciara Fornaciari apresentando conteúdo de formação profissional com microfone de cabeça",
+  },
+  "mentoria-fonoaudiologas": {
+    key: "mentoria-fonoaudiologas",
+    fileStems: ["mentoria-fonoaudiologas"],
+    alt: "Dra. Guaciara Fornaciari falando ao microfone durante formação para profissionais",
+  },
+  "supervisao-consultoras": {
+    key: "supervisao-consultoras",
+    fileStems: ["supervisao-consultoras"],
+    alt: "Dra. Guaciara Fornaciari conduzindo encontro de supervisão ao lado de um flip chart",
+  },
+  "supervisao-fonoaudiologas": {
+    key: "supervisao-fonoaudiologas",
+    fileStems: ["supervisao-fonoaudiologas"],
+    alt: "Dra. Guaciara Fornaciari sorrindo durante encontro de supervisão com profissionais",
   },
 };
 
@@ -105,21 +243,49 @@ export function categoryFotoKey(category: string): FotoKey {
   if (category === "Gestação") return "blog-gestacao";
   if (category === "Língua Presa") return "blog-lingua-presa";
   if (category === "Transição Alimentar") return "blog-transicao";
+  if (category === "Mentoria e Supervisão") return "mentoria-supervisao";
   return "blog-primeiros-dias";
+}
+
+export function blogFotoKey(slug: string, category: string): FotoKey {
+  if (slug.includes("mentoria-para-consultoras")) return "mentoria-consultoras";
+  if (slug.includes("mentoria-para-fonoaudiologas")) return "mentoria-fonoaudiologas";
+  if (slug.includes("supervisao-para-consultoras")) return "supervisao-consultoras";
+  if (slug.includes("supervisao-para-fonoaudiologas")) return "supervisao-fonoaudiologas";
+  if (slug.includes("mentoria-e-supervisao")) return "mentoria-supervisao";
+  if (
+    slug.includes("volta-ao-trabalho") ||
+    slug.includes("ordenha") ||
+    slug.includes("guia-completo-amamentacao")
+  ) {
+    return "leite-estoque";
+  }
+  if (
+    slug.includes("hiperlactacao") ||
+    slug.includes("baixa-producao") ||
+    slug.includes("ingurgitamento") ||
+    slug.includes("mastite") ||
+    slug.includes("relactacao")
+  ) {
+    return "leite-copo";
+  }
+  if (slug.includes("transicao-amamentacao")) return "introducao-alimentar";
+  if (slug.includes("prematuro")) return "bebe-laco-rosa";
+  return categoryFotoKey(category);
 }
 
 export function serviceFotoKey(waOrigem: string): FotoKey {
   const map: Record<string, FotoKey> = {
     "fono-amamentacao": "detalhe-olhar",
-    "consultoria-amamentacao": "hero-mae-bebe",
-    "teste-linguinha": "dra-atendimento",
-    "pos-frenotomia": "dra-atendimento",
+    "consultoria-amamentacao": "mama-pega",
+    "teste-linguinha": "exame-luva",
+    "pos-frenotomia": "freio-lingua",
     "pre-natal-amamentacao": "gestante",
-    "domiciliar-amamentacao": "hero-mae-bebe",
+    "domiciliar-amamentacao": "mama-recem-nascido",
     "laserterapia-amamentacao": "detalhe-maos",
-    "atendimento-online": "retrato-dra",
-    "introducao-alimentar": "detalhe-maos",
-    "linguagem-infantil": "retrato-dra",
+    "atendimento-online": "atendimento-online",
+    "introducao-alimentar": "introducao-alimentar",
+    "linguagem-infantil": "bebe-vermelho",
   };
   return map[waOrigem] ?? "hero-mae-bebe";
 }

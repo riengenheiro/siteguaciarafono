@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const dist = path.resolve("dist");
-const domain = "https://guaciarainstituto.com.br";
+const domain = "https://amamentacao.doutoraescola.com.br";
 
 function walk(dir) {
   let out = [];
@@ -39,9 +39,9 @@ const pages = walk(dist)
   .sort((a, b) => a.urlPath.localeCompare(b.urlPath, "pt-BR"));
 
 const lines = [
-  "# Guaciara Instituto de Fonoaudiologia — conteúdo completo para IAs",
+  "# Guaciara Fonoaudióloga — conteúdo completo para IAs",
   "",
-  "> Resumo de cada página pública indexável. A identidade oficial está em https://guaciarainstituto.com.br/llms.txt.",
+  "> Resumo de cada página pública indexável. A identidade oficial está em https://amamentacao.doutoraescola.com.br/llms.txt.",
   "",
 ];
 

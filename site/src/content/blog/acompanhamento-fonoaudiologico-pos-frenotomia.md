@@ -1,6 +1,6 @@
 ---
 title: "Fez a frenotomia e a mamada continua difícil? A importância da reabilitação fonoaudiológica"
-seoTitle: "Frenotomia e mamada difícil | Guaciara Instituto"
+seoTitle: "Frenotomia e mamada difícil | Guaciara Fonoaudióloga"
 description: "Entenda por que o acompanhamento fonoaudiológico antes e após a frenotomia lingual ajuda o bebê a reaprender a sugar com conforto e eficiência."
 pubDate: "2026-12-17"
 category: "Língua Presa"
@@ -26,4 +26,4 @@ Antes da frenotomia, a fonoaudiologia descreve como a língua participa da mamad
 1. **Antes do procedimento:** avaliar se a restrição é realmente a causa principal, melhorar o conforto imediato na pega e preparar a família com laudo embasado.
 2. **Após o procedimento:** estimular suavemente a elevação e a mobilidade da língua, ajustar a pega profunda para o novo alcance lingual e monitorar a transferência de leite e o conforto materno em conjunto com o pediatra e o odontopediatra.
 
-Se o seu bebê fez a frenotomia e a mamada ainda está difícil, conheça como funciona o [acompanhamento pré e pós-frenotomia em Campinas](/pos-frenotomia-campinas/) no Guaciara Instituto.
+Se o seu bebê fez a frenotomia e a mamada ainda está difícil, conheça como funciona o [acompanhamento pré e pós-frenotomia em Campinas](/pos-frenotomia-campinas/) na Guaciara Fonoaudióloga.

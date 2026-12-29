@@ -16,7 +16,7 @@ const faqs: FaqItem[] = [
       "Procure avaliação ao perceber dor ou fissura ao amamentar, dificuldade de pega, estalos durante a mamada, engasgos, cansaço excessivo do bebê, suspeita de língua presa ou baixo ganho de peso, além do preparo preventivo durante a gestação.",
   },
   {
-    question: "Qual o diferencial da avaliação do Guaciara Instituto?",
+    question: "Qual o diferencial da avaliação da Guaciara Fonoaudióloga?",
     answer:
       "A Dra. Guaciara Fornaciari (CRFa 2-6112-6) possui mais de 20 anos de experiência clínica pela PUC-Campinas. O atendimento avalia o bebê por inteiro — e não apenas a boca isoladamente — com transparência ética e laudo detalhado para o pediatra ou odontopediatra.",
   },
@@ -28,7 +28,7 @@ const faqs: FaqItem[] = [
   {
     question: "Atendem apenas gestantes e bebês ou também crianças maiores?",
     answer:
-      "Nossa prioridade clínica é o apoio à amamentação, avaliação do frênulo lingual e cuidados iniciais com o bebê, mantendo também o acompanhamento de introdução alimentar, fala, linguagem e desenvolvimento infantil do Instituto.",
+      "Nossa prioridade clínica é o apoio à amamentação, avaliação do frênulo lingual e cuidados iniciais com o bebê, mantendo também o acompanhamento de introdução alimentar, fala, linguagem e desenvolvimento infantil.",
   },
 ];
 
@@ -64,7 +64,7 @@ const mainServices = [
     title: "Consultoria em Amamentação",
     href: "/consultoria-amamentacao-campinas/",
     desc: "Avaliação da pega, posicionamento, conforto materno e eficiência na transferência de leite.",
-    foto: "hero-mae-bebe" as const,
+    foto: "mama-pega" as const,
   },
   {
     title: "Teste da Linguinha",
@@ -76,7 +76,7 @@ const mainServices = [
     title: "Pós-Frenotomia",
     href: "/pos-frenotomia-campinas/",
     desc: "Reabilitação da mobilidade lingual e da sucção após o procedimento para mamada efetiva.",
-    foto: "detalhe-olhar" as const,
+    foto: "freio-lingua" as const,
   },
   {
     title: "Pré-Natal de Amamentação",
@@ -90,7 +90,7 @@ const mainServices = [
           title: "Atendimento Domiciliar",
           href: "/atendimento-domiciliar-campinas/",
           desc: "Suporte no conforto de casa em Campinas e região no período do puerpério.",
-          foto: "detalhe-maos" as const,
+          foto: "mama-recem-nascido" as const,
         },
       ]
     : []),
@@ -110,19 +110,25 @@ const mainServices = [
           title: "Atendimento Online",
           href: "/atendimento-online/",
           desc: "Orientação à distância quando a mamada pode ser observada por vídeo e o exame presencial não é o primeiro passo.",
-          foto: "retrato-dra" as const,
+          foto: "atendimento-online" as const,
         },
       ]
     : []),
+  {
+    title: "Introdução Alimentar",
+    href: "/introducao-alimentar-campinas/",
+    desc: "Acompanhamento da transição para os primeiros alimentos, mastigação e aceitação de texturas.",
+    foto: "introducao-alimentar" as const,
+  },
 ];
 ---
 
 <BaseLayout
-  title="Amamentação e Fonoaudiologia Campinas | Guaciara Instituto"
-  description="Apoio à amamentação e teste da linguinha em Campinas no Guaciara Instituto de Fonoaudiologia, com a Dra. Guaciara Fornaciari (CRFa 2-6112-6)."
+  title="Guaciara Fonoaudióloga | Amamentação em Campinas"
+  description="Apoio à amamentação e teste da linguinha em Campinas com a Dra. Guaciara Fornaciari, fonoaudióloga (CRFa 2-6112-6)."
   faqs={faqs}
   waOrigem="home"
-  waMessage="Olá! Visitei o site do Guaciara Instituto e gostaria de agendar uma avaliação de amamentação em Campinas."
+  waMessage="Olá! Visitei o site da Guaciara Fonoaudióloga e gostaria de agendar uma avaliação de amamentação em Campinas."
 >
   <section class="bg-gradient-to-b from-blush-soft via-cream to-cream py-12 sm:py-20">
     <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr]">
@@ -131,7 +137,7 @@ const mainServices = [
           {siteConfig.googleReviews.rating} ★ ({siteConfig.googleReviews.count} avaliações no Google) • Campinas e Região
         </span>
         <h1 class="mt-4 text-3xl font-bold leading-tight text-ink sm:text-4xl xl:text-[2.7rem]">
-          Guaciara Instituto de Fonoaudiologia — Amamentação em Campinas
+          Guaciara Fonoaudióloga — Amamentação em Campinas
         </h1>
         <p class="mt-3 font-serif text-xl leading-snug text-ink sm:text-2xl">
           Esse momento de encanto com o seu bebê merece uma amamentação confortável
@@ -142,12 +148,12 @@ const mainServices = [
           mais de 20 anos.
         </p>
 
-        <PhotoFrame foto="hero-mae-bebe" eager variant="arch" className="mt-6 h-72 w-full lg:hidden" />
+        <PhotoFrame foto="hero-mae-bebe" eager variant="arch" className="mt-6 h-80 w-full lg:hidden" />
 
         <div class="mt-6 flex flex-wrap gap-3">
           <WhatsAppCTA
             origem="home-hero"
-            message="Olá! Visitei a página inicial do Guaciara Instituto e preciso de apoio com amamentação em Campinas."
+            message="Olá! Visitei a página inicial da Guaciara Fonoaudióloga e preciso de apoio com amamentação em Campinas."
             label="Agendar Avaliação pelo WhatsApp"
           />
           <WhatsAppCTA
@@ -164,7 +170,7 @@ const mainServices = [
     </div>
 
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <AnswerFirst summary="No Guaciara Instituto de Fonoaudiologia, em Campinas, a Dra. Guaciara Fornaciari (CRFa 2-6112-6) realiza avaliação global do recém-nascido, consultoria em amamentação, Teste da Linguinha e acompanhamento pós-frenotomia, unindo olhar clínico preciso, laudo detalhado e acolhimento humano à mãe e ao bebê." />
+      <AnswerFirst summary="A Dra. Guaciara Fornaciari (CRFa 2-6112-6), Guaciara Fonoaudióloga em Campinas, realiza avaliação global do recém-nascido, consultoria em amamentação, Teste da Linguinha e acompanhamento pós-frenotomia, unindo olhar clínico preciso, laudo detalhado e acolhimento humano à mãe e ao bebê." />
       <nav class="mt-4 text-sm text-ink-muted" aria-label="Qual página abre cada busca">
         <a href="/fonoaudiologa-amamentacao-campinas/" class="font-semibold text-clay underline">Fonoaudióloga em amamentação</a>
         explica o papel da avaliação.
@@ -265,7 +271,12 @@ const mainServices = [
       <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {mainServices.map((service) => (
           <a href={service.href} class="card-soft group overflow-hidden transition hover:-translate-y-0.5">
-            <PhotoFrame foto={service.foto} variant="soft" className="h-44 rounded-none" />
+            <PhotoFrame
+              foto={service.foto}
+              variant="soft"
+              fit={service.foto === "freio-lingua" ? "contain" : "cover"}
+              className="h-56 rounded-none"
+            />
             <div class="p-6">
               <h3 class="text-lg font-semibold text-ink group-hover:text-clay">{service.title}</h3>
               <p class="mt-2 text-sm leading-relaxed text-ink-muted">{service.desc}</p>
@@ -323,14 +334,18 @@ const mainServices = [
       </div>
     </div>
 
-    <div class="card-soft p-6 sm:p-8">
-      <p class="text-xs font-bold uppercase tracking-wider text-clay">Outras Áreas do Instituto</p>
-      <div class="mt-2 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
-        <p class="max-w-2xl text-sm text-ink-muted sm:text-base">
-          Além do cuidado com amamentação e recém-nascidos, o {siteConfig.brandName} acompanha a
-          família na <a href="/introducao-alimentar-campinas/" class="font-semibold text-clay underline">introdução alimentar</a> e no
-          <a href="/linguagem-e-desenvolvimento-infantil/" class="font-semibold text-clay underline">desenvolvimento da fala e linguagem infantil</a>.
-        </p>
+    <div class="card-soft overflow-hidden">
+      <div class="grid items-center gap-0 md:grid-cols-[220px_1fr]">
+        <PhotoFrame foto="introducao-alimentar" variant="soft" className="h-52 rounded-none md:h-full" />
+        <div class="p-6 sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-clay">Outros atendimentos</p>
+          <h2 class="mt-1 text-2xl font-semibold text-ink">Introdução alimentar e desenvolvimento infantil</h2>
+          <p class="mt-2 text-sm text-ink-muted sm:text-base">
+            Além do cuidado com amamentação e recém-nascidos, a {siteConfig.brandName} acompanha a
+            família na <a href="/introducao-alimentar-campinas/" class="font-semibold text-clay underline">introdução alimentar</a> e no
+            <a href="/linguagem-e-desenvolvimento-infantil/" class="font-semibold text-clay underline">desenvolvimento da fala e linguagem infantil</a>.
+          </p>
+        </div>
       </div>
     </div>
 
@@ -342,6 +357,7 @@ const mainServices = [
         <li><a href="/contato/" class="font-semibold text-clay underline">Endereço, horários e agendamento</a></li>
         <li><a href="/blog/" class="font-semibold text-clay underline">Guia e artigos de amamentação</a></li>
         <li><a href="/blog/guia-completo-amamentacao-em-campinas/" class="font-semibold text-clay underline">Guia completo de amamentação em Campinas</a></li>
+        <li><a href="/blog/mentoria-e-supervisao-amamentacao/" class="font-semibold text-clay underline">Mentoria e supervisão para consultoras e fonoaudiólogas</a></li>
         <li><a href="/mapa-do-site/" class="font-semibold text-clay underline">Mapa do site</a></li>
       </ul>
     </section>
@@ -359,7 +375,7 @@ const mainServices = [
       <div class="mt-6">
         <WhatsAppCTA
           origem="home-bottom"
-          message="Olá! Visitei o site do Guaciara Instituto e gostaria de agendar uma avaliação de amamentação em Campinas."
+          message="Olá! Visitei o site da Guaciara Fonoaudióloga e gostaria de agendar uma avaliação de amamentação em Campinas."
         />
       </div>
     </section>

@@ -8,7 +8,7 @@ export const serviceCatalog = [
     href: "/fonoaudiologa-amamentacao-campinas/",
   },
   {
-    name: "Consultoria em Amamentação em Campinas",
+    name: "Consultora de Amamentação em Campinas",
     href: "/consultoria-amamentacao-campinas/",
   },
   {

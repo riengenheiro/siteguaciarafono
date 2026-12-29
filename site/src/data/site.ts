@@ -1,5 +1,5 @@
 export const siteConfig = {
-  brandName: "Guaciara Instituto de Fonoaudiologia",
+  brandName: "Guaciara Fonoaudióloga",
   tagline: "Fonoaudiologia e Amamentação em Campinas",
   professionalName: "Dra. Guaciara Fornaciari Marcos Alexandre",
   legalName: "Guaciara Fornaciari Marcos Alexandre",
@@ -9,7 +9,7 @@ export const siteConfig = {
   education: "Graduada em Fonoaudiologia pela PUC-Campinas (2004)",
   experienceYears: "20+",
 
-  domain: "https://guaciarainstituto.com.br",
+  domain: "https://amamentacao.doutoraescola.com.br",
 
   whatsappNumber: "5519994327519",
   whatsappDisplay: "(19) 99432-7519",
@@ -120,7 +120,7 @@ export function mapsEmbedUrl(): string {
 
 /** Mantém o title da aba em até 60 caracteres, com a marca quando couber. */
 export function seoTitle(headline: string): string {
-  const full = `${headline} | Guaciara Instituto`;
+  const full = `${headline} | Guaciara Fonoaudióloga`;
   if ([...full].length <= 60) return full;
   const short = `${headline} | Guaciara`;
   if ([...short].length <= 60) return short;

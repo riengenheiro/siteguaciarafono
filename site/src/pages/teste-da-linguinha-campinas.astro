@@ -1,5 +1,6 @@
 ---
 import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
 import type { FaqItem } from "../components/FaqSection.astro";
 
 const faqs: FaqItem[] = [
@@ -9,7 +10,7 @@ const faqs: FaqItem[] = [
       "Não. Trata-se de uma avaliação clínica não invasiva, realizada com toque suave, respeitando o conforto e o ritmo do recém-nascido.",
   },
   {
-    question: "O Instituto emite laudo após o Teste da Linguinha?",
+    question: "A Dra. Guaciara emite laudo após o Teste da Linguinha?",
     answer:
       "Sim. Entregamos um laudo fonoaudiológico detalhado descrevendo os achados anatômicos e funcionais da sucção para o pediatra ou odontopediatra.",
   },
@@ -17,10 +18,10 @@ const faqs: FaqItem[] = [
 ---
 
 <ServicePageLayout
-  title="Teste da Linguinha em Campinas | Guaciara Instituto"
-  description="Avaliação funcional e anatômica do frênulo lingual do bebê (Teste da Linguinha) em Campinas com laudo embasado no Guaciara Instituto."
+  title="Teste da Linguinha em Campinas | Guaciara Fonoaudióloga"
+  description="Avaliação funcional e anatômica do frênulo lingual do bebê (Teste da Linguinha) em Campinas com laudo da Dra. Guaciara Fornaciari."
   h1="Teste da Linguinha em Campinas"
-  answerFirst="No Guaciara Instituto de Fonoaudiologia, em Campinas, o Teste da Linguinha avalia tanto a anatomia do frênulo lingual quanto o funcionamento real da língua durante a mamada. O exame identifica restrições que causam dor, estalos ou baixo ganho de peso e gera um laudo clínico detalhado para a equipe médica."
+  answerFirst="Na Guaciara Fonoaudióloga, em Campinas, o Teste da Linguinha avalia tanto a anatomia do frênulo lingual quanto o funcionamento real da língua durante a mamada. O exame identifica restrições que causam dor, estalos ou baixo ganho de peso e gera um laudo clínico detalhado para a equipe médica."
   breadcrumbs={[
     { name: "Início", href: "/" },
     { name: "Teste da Linguinha em Campinas" },
@@ -28,7 +29,7 @@ const faqs: FaqItem[] = [
   faqs={faqs}
   waOrigem="teste-linguinha"
   waMessage="Olá! Vi a página de Teste da Linguinha em Campinas no site e gostaria de agendar para meu bebê."
-  foto="dra-atendimento"
+  foto="exame-luva"
 >
   <h2 class="text-2xl font-semibold text-ink">Sinais que merecem o Teste da Linguinha</h2>
   <p>
@@ -46,6 +47,18 @@ const faqs: FaqItem[] = [
     A lei do Teste da Linguinha pede a triagem neonatal. Aqui a avaliação também olha a função da
     língua durante a mamada, porque anatomia e sucção nem sempre contam a mesma história.
   </p>
+
+  <h2 class="text-2xl font-semibold text-ink">Como o freio aparece na avaliação</h2>
+  <p>
+    Estas imagens clínicas mostram o frênulo lingual com a língua elevada. Elas ilustram o tipo de
+    observação feita no Teste da Linguinha e não substituem a consulta, porque a função durante a
+    mamada também precisa ser vista.
+  </p>
+  <div class="grid gap-4 sm:grid-cols-3">
+    <PhotoFrame foto="dra-atendimento" variant="soft" className="aspect-square" />
+    <PhotoFrame foto="blog-lingua-presa" variant="soft" className="aspect-square" />
+    <PhotoFrame foto="exame-luva" variant="soft" className="aspect-square" />
+  </div>
 
   <h2 class="text-2xl font-semibold text-ink">Por que avaliar anatomia e função juntas?</h2>
   <p>

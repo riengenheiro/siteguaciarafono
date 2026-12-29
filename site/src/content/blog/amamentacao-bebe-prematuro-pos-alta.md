@@ -26,4 +26,4 @@ O bebê prematuro chega em casa com a sucção ainda em amadurecimento. A reserv
 
 ## Acompanhamento integrado com o pediatra
 
-No Guaciara Instituto, a família que sai da maternidade passa por uma [avaliação global do bebê em Campinas](/fonoaudiologa-amamentacao-campinas/). O plano respeita o cansaço do prematuro, combina a mamada com o ganho de peso acompanhado pelo pediatra e evita metas que a criança ainda não consegue sustentar.
+Na Guaciara Fonoaudióloga, a família que sai da maternidade passa por uma [avaliação global do bebê em Campinas](/fonoaudiologa-amamentacao-campinas/). O plano respeita o cansaço do prematuro, combina a mamada com o ganho de peso acompanhado pelo pediatra e evita metas que a criança ainda não consegue sustentar.

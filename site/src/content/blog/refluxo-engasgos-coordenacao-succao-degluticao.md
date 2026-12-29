@@ -24,4 +24,4 @@ Engasgar na mamada não significa, sozinho, que o bebê tenha refluxo. A língua
 2. **Aerofagia (engolir ar demais):** causada por perda de vácuo na pega ou estalos na língua, aumentando a pressão gástrica e as regurgitações;
 3. **Fluxo de leite excessivo ou bico inadequado:** quando há uso de mamadeira com furo grande para a idade do bebê.
 
-Nosso olhar clínico no [Guaciara Instituto em Campinas](/fonoaudiologa-amamentacao-campinas/) analisa todo o ciclo da mamada e entrega orientações detalhadas e laudo para apoiar a conduta do pediatra ou neuropediatra.
+Nosso olhar clínico na [Guaciara Fonoaudióloga em Campinas](/fonoaudiologa-amamentacao-campinas/) analisa todo o ciclo da mamada e entrega orientações detalhadas e laudo para apoiar a conduta do pediatra ou neuropediatra.

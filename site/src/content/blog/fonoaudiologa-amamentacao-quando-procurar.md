@@ -30,6 +30,6 @@ As primeiras semanas após a alta da maternidade são intensas: o corpo materno 
 * Bebê que dorme após poucos minutos sem parecer satisfeito, ou que chora irritado no seio;
 * Engasgos frequentes, escape de leite pelos cantos da boca ou baixo ganho de peso.
 
-## Como funciona o cuidado no Guaciara Instituto
+## Como funciona o cuidado na Guaciara Fonoaudióloga
 
 Na nossa [avaliação fonoaudiológica em amamentação em Campinas](/fonoaudiologa-amamentacao-campinas/), observamos o bebê de forma global — postura, reflexos orais, frênulo lingual e eficiência da mamada. Quando necessário, também emitimos laudo detalhado para alinhamento direto com o pediatra que acompanha a família.

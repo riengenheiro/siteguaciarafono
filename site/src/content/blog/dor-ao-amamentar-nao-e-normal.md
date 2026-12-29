@@ -5,7 +5,7 @@ description: "Entenda por que sentir dor ou fissuras ao amamentar indica a neces
 pubDate: "2026-12-17"
 category: "Primeiros Dias"
 answerFirst: "Sentir dor contínua ou apresentar fissuras mamilares ao amamentar não faz parte do processo esperado. Na maioria dos casos, a causa está ligada à pega rasa, posicionamento inadequado ou alterações na função de sucção e no frênulo lingual do bebê — fatores que podem ser avaliados por uma fonoaudióloga com atuação em amamentação."
-waMessage: "Olá! Li o artigo sobre dor ao amamentar no site do Guaciara Instituto e gostaria de agendar uma avaliação em Campinas."
+waMessage: "Olá! Li o artigo sobre dor ao amamentar no site da Guaciara Fonoaudióloga e gostaria de agendar uma avaliação em Campinas."
 faqs:
   - question: "É normal sentir desconforto nos primeiros dias de amamentação?"
     answer: "Uma leve sensibilidade nos primeiros segundos da mamada pode ocorrer na fase de adaptação, mas dor intensa, prolongada, sangramento ou fissuras indicam necessidade de ajuste técnico na pega e avaliação da sucção."
@@ -29,6 +29,6 @@ A dor que permanece durante a mamada inteira é um sinal biomecânico, e não um
 
 ## O que a avaliação fonoaudiológica analisa?
 
-No **Guaciara Instituto de Fonoaudiologia**, em Campinas, a avaliação não olha apenas para a boca isoladamente: observamos o **bebê por inteiro**, a postura materna, os reflexos orais, o movimento da língua e a eficiência da transferência de leite durante a mamada real.
+Com a **Guaciara Fonoaudióloga**, em Campinas, a avaliação não olha apenas para a boca isoladamente: observamos o **bebê por inteiro**, a postura materna, os reflexos orais, o movimento da língua e a eficiência da transferência de leite durante a mamada real.
 
 Com base nessa análise clínica, a família recebe orientações práticas imediatas e, quando necessário, um **laudo técnico detalhado** para dialogar com o pediatra ou odontopediatra.

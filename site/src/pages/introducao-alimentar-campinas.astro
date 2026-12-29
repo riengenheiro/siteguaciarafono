@@ -1,6 +1,19 @@
 ---
 import ServicePageLayout from "../layouts/ServicePageLayout.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
 import type { FaqItem } from "../components/FaqSection.astro";
+import type { FotoKey } from "../data/fotos";
+
+const galeria: FotoKey[] = [
+  "ia-pao",
+  "ia-maos",
+  "ia-maca",
+  "ia-fruta",
+  "ia-carrinho",
+  "ia-babador",
+  "ia-amarelo",
+  "ia-sorriso",
+];
 
 const faqs: FaqItem[] = [
   {
@@ -12,10 +25,10 @@ const faqs: FaqItem[] = [
 ---
 
 <ServicePageLayout
-  title="Introdução Alimentar em Campinas | Guaciara Instituto"
+  title="Introdução Alimentar em Campinas | Guaciara Fonoaudióloga"
   description="Avaliação e orientação fonoaudiológica na introdução alimentar e dificuldades alimentares infantis em Campinas."
   h1="Introdução Alimentar e Dificuldades Alimentares em Campinas"
-  answerFirst="A transição do aleitamento materno para os primeiros alimentos envolve coordenação motora oral e conforto sensorial. No Guaciara Instituto, em Campinas, acompanhamos bebês e famílias na introdução alimentar e no manejo respeitoso de seletividade ou recusa alimentar, sempre em diálogo com o pediatra da criança."
+  answerFirst="A transição do aleitamento materno para os primeiros alimentos envolve coordenação motora oral e conforto sensorial. Na Guaciara Fonoaudióloga, em Campinas, acompanhamos bebês e famílias na introdução alimentar e no manejo respeitoso de seletividade ou recusa alimentar, sempre em diálogo com o pediatra da criança."
   breadcrumbs={[
     { name: "Início", href: "/" },
     { name: "Introdução Alimentar" },
@@ -23,7 +36,7 @@ const faqs: FaqItem[] = [
   faqs={faqs}
   waOrigem="introducao-alimentar"
   waMessage="Olá! Gostaria de agendar orientação fonoaudiológica para introdução alimentar em Campinas."
-  foto="detalhe-maos"
+  foto="introducao-alimentar"
 >
   <h2 class="text-2xl font-semibold text-ink">Continuidade do cuidado após a amamentação</h2>
   <p>
@@ -37,4 +50,14 @@ const faqs: FaqItem[] = [
     engasgos, recusa de texturas ou seletividade. A orientação acompanha mastigação, deglutição e
     a transição, sem pressa e em diálogo com o pediatra.
   </p>
+  <h2 class="text-2xl font-semibold text-ink">Bebês na introdução alimentar</h2>
+  <p>
+    Estas fotos mostram bebês explorando alimentos com as mãos, no cadeirão e no ritmo de cada
+    família. Elas ilustram o momento da transição e não substituem a avaliação individual.
+  </p>
+  <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    {galeria.map((foto) => (
+      <PhotoFrame foto={foto} variant="soft" className="aspect-[3/4]" />
+    ))}
+  </div>
 </ServicePageLayout>

@@ -18,6 +18,11 @@ Coloque os arquivos nesta pasta, com estes nomes (extensão `.jpg`, `.jpeg`, `.p
 | `blog-primeiros-dias` | Capas do blog (Primeiros Dias) |
 | `blog-lingua-presa` | Capas do blog (Língua Presa) |
 | `blog-transicao` | Capas do blog (Transição Alimentar) |
+| `mentoria-supervisao` | Capa do módulo Mentoria e Supervisão |
+| `mentoria-consultoras` | Mentoria para consultoras de amamentação |
+| `mentoria-fonoaudiologas` | Mentoria para fonoaudiólogas |
+| `supervisao-consultoras` | Supervisão para consultoras |
+| `supervisao-fonoaudiologas` | Supervisão para fonoaudiólogas |
 
 Enquanto o arquivo não existir, o site mostra moldura em arco com ilustração editorial — sem fingir ser foto de paciente.
 

@@ -8,6 +8,7 @@ interface Props {
   eager?: boolean;
   variant?: "arch" | "soft";
   className?: string;
+  fit?: "cover" | "contain";
 }
 
 const {
@@ -16,6 +17,7 @@ const {
   eager = false,
   variant = "arch",
   className = "",
+  fit = "cover",
 } = Astro.props;
 
 const { meta, image } = resolveFoto(foto);
@@ -38,7 +40,23 @@ const frameClass =
       loading={eager ? "eager" : "lazy"}
       decoding="async"
       fetchpriority={eager ? "high" : "auto"}
-      class="h-full w-full object-cover"
+      class={
+        fit === "contain"
+          ? "h-full w-full object-contain bg-white"
+          : `h-full w-full object-cover ${
+              foto === "hero-mae-bebe"
+                ? "object-[center_38%]"
+                : foto === "introducao-alimentar" || foto.startsWith("ia-")
+                  ? "object-[center_36%]"
+                  : foto === "gestante"
+                    ? "object-[center_28%]"
+                  : foto === "exame-luva"
+                    ? "object-[center_72%]"
+                    : ["retrato-dra", "detalhe-olhar", "atendimento-online"].includes(foto)
+                      ? "object-top"
+                      : ""
+            }`
+      }
     />
   ) : (
     <div class="photo-placeholder" role="img" aria-label={placeholderLabel}>

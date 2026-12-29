@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const dist = path.resolve("dist");
-const domain = "https://guaciarainstituto.com.br";
+const domain = "https://amamentacao.doutoraescola.com.br";
 const indexNowKey = "c83aca930c7414b8c755811a36deef8b";
 
 function walk(dir) {
@@ -139,6 +139,7 @@ const requiredFiles = [
   "sitemap-0.xml",
   "rss.xml",
   `${indexNowKey}.txt`,
+  "BingSiteAuth.xml",
   "og-default.png",
 ];
 for (const name of requiredFiles) {
@@ -154,6 +155,9 @@ report(/Disallow:\s*\//.test(robots), "[robots bloqueia o site]");
 
 const keyFile = fs.readFileSync(path.join(dist, `${indexNowKey}.txt`), "utf8").trim();
 report(keyFile !== indexNowKey, "[chave IndexNow diferente do nome do arquivo]");
+
+const bingAuth = fs.readFileSync(path.join(dist, "BingSiteAuth.xml"), "utf8");
+report(!bingAuth.includes("0BF11D56781B82D19DF5895F625653FB"), "[BingSiteAuth.xml sem o codigo de verificacao]");
 
 const sitemap = fs.readFileSync(path.join(dist, "sitemap-0.xml"), "utf8");
 const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]);

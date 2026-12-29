@@ -1,4 +1,4 @@
-const PRODUCTION_ORIGIN = "https://guaciarainstituto.com.br";
+const PRODUCTION_ORIGIN = "https://amamentacao.doutoraescola.com.br";
 
 function isSitemapPath(pathname) {
   return pathname === "/sitemap-index.xml" || pathname.startsWith("/sitemap-");

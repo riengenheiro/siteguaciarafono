@@ -28,4 +28,4 @@ Mastite com febre, mal-estar ou uma área quente e vermelha na mama é situaçã
 
 ## Como a fonoaudiologia atua na prevenção de novos quadros
 
-Após o controle médico agudo, muitas mães nos procuram no Guaciara Instituto perguntando por que o leite continua acumulando sempre no mesmo quadrante. Na [consultoria em amamentação em Campinas](/consultoria-amamentacao-campinas/), avaliamos se o bebê está conseguindo drenar a mama de maneira uniforme ou se há pega rasa/alteração lingual dificultando o esvaziamento.
+Após o controle médico agudo, muitas mães nos procuram na Guaciara Fonoaudióloga perguntando por que o leite continua acumulando sempre no mesmo quadrante. Na [consultoria em amamentação em Campinas](/consultoria-amamentacao-campinas/), avaliamos se o bebê está conseguindo drenar a mama de maneira uniforme ou se há pega rasa/alteração lingual dificultando o esvaziamento.

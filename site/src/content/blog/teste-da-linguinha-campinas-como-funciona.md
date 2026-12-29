@@ -1,6 +1,6 @@
 ---
 title: "Teste da Linguinha em Campinas: o que é avaliado além da aparência da língua"
-seoTitle: "Como funciona o Teste da Linguinha | Guaciara"
+seoTitle: "Teste da Linguinha em Campinas | Guaciara"
 description: "Saiba como funciona a avaliação fonoaudiológica do frênulo lingual em recém-nascidos e por que a função durante a mamada é decisiva."
 pubDate: "2026-12-17"
 category: "Língua Presa"
@@ -24,8 +24,8 @@ Olhar apenas por baixo da língua com o bebê chorando não basta para diagnosti
 * **No bebê:** estalos frequentes durante a mamada ("barulho de beijo"), escape de leite pelos cantos da boca, lábios virados para dentro, cansaço rápido, mamadas muito longas ou ganho de peso abaixo do esperado.
 * **Na mãe:** dor aguda ou contínua ao amamentar, fissuras recorrentes, mamilo achatado ("em forma de batom") após a mamada e sensação de esvaziamento incompleto da mama.
 
-## Como funciona o atendimento no Guaciara Instituto
+## Como funciona o atendimento na Guaciara Fonoaudióloga
 
 Realizamos uma avaliação clínica minuciosa da anatomia oral e da **função da língua em atividade real de mamada**, integrando a observação global do recém-nascido. Ao final, entregamos orientação clara à família e, quando aplicável, laudo detalhado para o pediatra ou odontopediatra responsável.
 
-Para agendar, veja como funciona o [Teste da Linguinha em Campinas](/teste-da-linguinha-campinas/) no Guaciara Instituto.
+Para agendar, veja como funciona o [Teste da Linguinha em Campinas](/teste-da-linguinha-campinas/) na Guaciara Fonoaudióloga.

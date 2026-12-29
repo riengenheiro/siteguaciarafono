@@ -29,7 +29,7 @@ const MAIN_SERVICES = new Set([
 ]);
 
 export default defineConfig({
-  site: 'https://guaciarainstituto.com.br',
+  site: 'https://amamentacao.doutoraescola.com.br',
   trailingSlash: 'always',
   compressHTML: true,
   integrations: [

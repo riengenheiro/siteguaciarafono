@@ -1,6 +1,6 @@
 ---
 title: "Como saber se a pega do bebê está correta: guia visual e sinais práticos"
-seoTitle: "Pega correta na amamentação | Guaciara Instituto"
+seoTitle: "Pega correta na amamentação | Guaciara Fonoaudióloga"
 description: "Aprenda a observar boca, lábios, queixo e postura para identificar uma pega profunda e confortável durante a amamentação."
 pubDate: "2026-12-17"
 category: "Primeiros Dias"

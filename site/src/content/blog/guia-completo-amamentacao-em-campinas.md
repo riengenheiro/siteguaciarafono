@@ -5,12 +5,12 @@ description: "Bancos de leite, maternidades e o que organizar na gestação em C
 pubDate: "2026-12-17"
 category: "Gestação"
 draft: false
-answerFirst: "Este guia reúne a rede de apoio em Campinas: o que organizar na gestação, os bancos de leite humano e os sinais para pedir ajuda depois da alta. A consulta com a fonoaudióloga e o agendamento da consultoria ficam em páginas separadas do Guaciara Instituto (CRFa 2-6112-6)."
+answerFirst: "Este guia reúne a rede de apoio em Campinas: o que organizar na gestação, os bancos de leite humano e os sinais para pedir ajuda depois da alta. A consulta com a fonoaudióloga e o agendamento da consultoria ficam em páginas separadas da Guaciara Fonoaudióloga (CRFa 2-6112-6)."
 waMessage: "Olá! Li o Guia Completo de Amamentação em Campinas e gostaria de informações sobre atendimento."
 faqs:
-  - question: "Quais regiões de Campinas e RMC o Guaciara Instituto atende?"
+  - question: "Quais regiões de Campinas e RMC a Guaciara Fonoaudióloga atende?"
     answer: "Atendemos famílias de toda Campinas (como Cambuí, Taquaral, Nova Campinas, Barão Geraldo, Swiss Park e Alphaville) além de cidades vizinhas como Valinhos, Vinhedo, Paulínia e Indaiatuba."
-  - question: "O Instituto fornece documentação para reembolso de plano de saúde?"
+  - question: "Vocês fornecem documentação para reembolso de plano de saúde?"
     answer: "Sim, todos os atendimentos particulares contam com emissão de nota fiscal e relatório fonoaudiológico para solicitação de reembolso junto ao convênio."
 ---
 

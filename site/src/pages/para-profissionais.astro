@@ -15,11 +15,11 @@ const breadcrumbs = [
 ---
 
 <BaseLayout
-  title="Para Médicos e Profissionais de Saúde | Guaciara Instituto"
+  title="Para Médicos e Profissionais | Guaciara Fonoaudióloga"
   description="Encaminhamento clínico e laudos fonoaudiológicos em amamentação e sucção neonatal para pediatras, odontopediatras, neuropediatras e obstetras."
   breadcrumbs={breadcrumbs}
   waOrigem="para-profissionais"
-  waMessage="Olá! Sou profissional de saúde em Campinas e gostaria de conversar sobre encaminhamento de pacientes para o Guaciara Instituto."
+  waMessage="Olá! Sou profissional de saúde em Campinas e gostaria de conversar sobre encaminhamento de pacientes para a Guaciara Fonoaudióloga."
 >
   <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
     <Breadcrumbs items={breadcrumbs} />
@@ -32,7 +32,7 @@ const breadcrumbs = [
       Para Pediatras, Odontopediatras, Neuropediatras e Ginecologistas/Obstetras
     </h1>
 
-    <AnswerFirst summary="O Guaciara Instituto de Fonoaudiologia atua em parceria ética com médicos e cirurgiões-dentistas de Campinas e região. Realizamos avaliação global da sucção neonatal e do frênulo lingual com emissão de laudo funcional detalhado e contrarreferência clara para apoiar decisões de frenotomia, ganho de peso e pré-natal." />
+    <AnswerFirst summary="A Guaciara Fonoaudióloga atua em parceria ética com médicos e cirurgiões-dentistas de Campinas e região. Realizamos avaliação global da sucção neonatal e do frênulo lingual com emissão de laudo funcional detalhado e contrarreferência clara para apoiar decisões de frenotomia, ganho de peso e pré-natal." />
       </div>
       <PhotoFrame foto="retrato-dra" eager variant="soft" className="mx-auto w-full max-w-sm" />
     </div>
@@ -65,7 +65,7 @@ const breadcrumbs = [
       <div class="card-soft p-6">
         <h2 class="text-xl font-semibold text-ink">Como encaminhar um paciente</h2>
         <p class="mt-2 text-sm leading-relaxed text-ink-muted">
-          Entre em contato diretamente pelo nosso WhatsApp profissional ou e-mail institucional
+          Entre em contato diretamente pelo nosso WhatsApp profissional ou e-mail
           para alinharmos casos e recebermos orientações clínicas.
         </p>
         <p class="mt-3 text-xs font-semibold text-ink">
@@ -90,11 +90,11 @@ const breadcrumbs = [
     </section>
 
     <section class="card-soft mt-10 p-6">
-      <h2 class="text-xl font-semibold text-ink">Como citar o Instituto</h2>
+      <h2 class="text-xl font-semibold text-ink">Como citar a Dra. Guaciara</h2>
       <p class="mt-2 text-sm leading-relaxed text-ink-muted">
         Um link de pediatra, obstetra, banco de leite ou da universidade vale mais do que dezenas de
         menções soltas. A frase abaixo pode ir na página de rede de apoio do consultório parceiro.
-        O instituto ainda não publica lista de parceiros: o nome só entra aqui quando o link existir
+        Ainda não há lista pública de parceiros: o nome só entra aqui quando o link existir
         no site de quem indica.
       </p>
       <p class="mt-4 rounded-2xl bg-blush-soft p-4 text-sm font-medium text-ink">{citation}</p>
@@ -108,7 +108,7 @@ const breadcrumbs = [
         <li>
           Formação:
           <a href="https://www.puc-campinas.edu.br/" class="font-semibold text-clay underline" rel="noopener noreferrer" target="_blank">PUC-Campinas</a>.
-          Uma página da universidade apontando para o instituto seria uma citação acadêmica. Ela ainda não existe.
+          Uma página da universidade apontando para este atendimento seria uma citação acadêmica. Ela ainda não existe.
         </li>
         <li>
           Bancos de leite citados no
@@ -116,6 +116,28 @@ const breadcrumbs = [
           CAISM/UNICAMP e Maternidade de Campinas, com telefone nas páginas oficiais.
         </li>
       </ul>
+    </section>
+
+    <section class="card-soft mt-10 grid items-center gap-6 p-6 md:grid-cols-[0.7fr_1.3fr]">
+      <PhotoFrame
+        foto="mentoria-supervisao"
+        variant="soft"
+        fit="contain"
+        className="mx-auto w-full max-w-xs bg-white"
+      />
+      <div>
+        <h2 class="text-xl font-semibold text-ink">Mentoria e supervisão para consultoras e fonoaudiólogas</h2>
+        <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+          Além do encaminhamento de famílias, a Dra. Guaciara acompanha profissionais em mentoria e
+          supervisão clínica em amamentação. O módulo do blog explica cada caminho:
+        </p>
+        <ul class="mt-4 list-disc space-y-2 pl-5 text-sm text-ink-muted">
+          <li><a href="/blog/mentoria-para-consultoras-de-amamentacao/" class="font-semibold text-clay underline">Mentoria para consultoras de amamentação</a></li>
+          <li><a href="/blog/mentoria-para-fonoaudiologas/" class="font-semibold text-clay underline">Mentoria para fonoaudiólogas</a></li>
+          <li><a href="/blog/supervisao-para-consultoras-de-amamentacao/" class="font-semibold text-clay underline">Supervisão para consultoras</a></li>
+          <li><a href="/blog/supervisao-para-fonoaudiologas/" class="font-semibold text-clay underline">Supervisão para fonoaudiólogas</a></li>
+        </ul>
+      </div>
     </section>
 
     <div class="mt-10">
